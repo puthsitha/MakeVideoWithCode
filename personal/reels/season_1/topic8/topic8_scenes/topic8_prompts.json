@@ -1,0 +1,241 @@
+{
+  "topic_num": 8,
+  "title": "ឈ្លោះគ្នាបែបណា កុំឱ្យបែកបាក់ (Team vs. Problem — How Healthy Couples Argue)",
+  "category": "Couple Relationship Psychology",
+  "style": "DEMIC-inspired 2D flat vector motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 70,
+  "character_references": [
+    "../../character_sheets/khmer_reel_character_sheet.jpg",
+    "../../character_sheets/khmer_reel_female_character_sheet.jpg"
+  ],
+  "voice_samples": {
+    "male": "assets/voices/stories/chavchet_male.wav",
+    "female": "assets/voices/stories/khunneary_female.wav"
+  },
+  "hard_cut_scenes": [
+    "04_rewind_pause"
+  ],
+  "badge_theme": {
+    "default_bg": [30, 28, 38, 215],
+    "warm_bg": [126, 48, 56, 218],
+    "alert_bg": [180, 38, 32, 220],
+    "warm_scenes": [
+      "05_glass_of_water",
+      "06_switch_sides",
+      "07_listening_heals",
+      "08_stronger_bond",
+      "09_outro"
+    ],
+    "alert_scenes": []
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 4,
+      "khmer_text": [
+        "គូស្នេហ៍ណាក៏ធ្លាប់ឈ្លោះគ្នាដែរ...",
+        "តែឈ្លោះបែបណា កុំឱ្យបែកបាក់? 💔"
+      ],
+      "badge_positions": [
+        [540, 230],
+        [540, 1680]
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.15,
+      "vo_text": "គូស្នេហ៍ណាក៏ធ្លាប់ឈ្លោះគ្នាដែរ... តែឈ្លោះបែបណា ទើបមិនធ្វើឱ្យបែកបាក់?",
+      "sfx": "Sharp electric crackle zap, deep floor crack rumble",
+      "bgm": "Tense rhythmic pizzicato and moody lo-fi piano chord opens immediately",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 high-impact visual hook scene against a dramatic split cool-slate and muted-crimson background. The couple stands face-to-face on opposite left and right sides with furrowed eyebrows and tense angry postures, shooting jagged bright-red cartoon lightning bolts directly at each other across a pulsing spiky crimson-red cartoon problem ball hovering in the center between them. Beneath their feet, a sharp dark jagged crack splits open across the floor right between them. Generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Dynamic 2D DEMIC motion-graphics hook animation. Jagged red cartoon lightning bolts crackle and arc rapidly back and forth between the tense couple across the pulsing spiky red problem ball in the center; the dark jagged floor crack creeps wider beneath them with tiny dust puffs as both characters bristle angrily. Snappy subtle push-in camera, no text."
+    },
+    {
+      "id": "01_small_spark",
+      "file": "scene_01_small_spark.jpg",
+      "status": "pending",
+      "start": 4,
+      "end": 10,
+      "khmer_text": [
+        "រឿងតូចមួយ អាចក្លាយជាភ្លើងធំ ⚡"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ដំបូងគ្រាន់តែយល់ច្រឡំរឿងតូចមួយសោះ តែបើមិនប្រយ័ត្ន វាអាចឆេះឡើងក្លាយជាភ្លើងធំបានភ្លាម។",
+      "sfx": "Small pop-sizzle spark, subtle tense wooden creak",
+      "bgm": "Light cozy living room acoustic pluck shifting into subtle tension",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair with minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 cozy modern Cambodian apartment living room scene with a small wooden coffee table, potted indoor plant, and warm cream walls beginning to dim slightly at the edges. Sitting across the coffee table from each other with two ceramic mugs untouched, a tiny misunderstanding has just sparked into a small glowing spiky orange-red cartoon problem ball floating right above the center of the table with tiny crackling embers. Both characters' eyebrows furrow quickly with annoyed, startled expressions as they lean forward slightly. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Smooth 2D storytelling animation. Right above the wooden living room table, the small spiky orange-red problem ball pops into existence, pulses, and begins swelling slightly larger while tiny hot orange sparks crackle off its spikes; both characters' brows furrow sharply and their shoulders tense up as the warm room lighting subtly shifts cooler and moodier, no text."
+    },
+    {
+      "id": "02_me_vs_you",
+      "file": "scene_02_me_vs_you.jpg",
+      "status": "pending",
+      "start": 10,
+      "end": 17,
+      "khmer_text": [
+        "ពេលខឹង យើងច្រើនតែចង់ឈ្នះគ្នា 😤"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "ពេលកំពុងខឹង យើងច្រើនតែភ្លេចគិត ហើយប្រើពាក្យសម្តីមុតស្រួចចាក់បេះដូងគ្នា ព្រោះតែចង់ឈ្នះរៀងខ្លួន។",
+      "sfx": "Rapid electric speech zaps, sharp heart impact thuds, widening floor crack",
+      "bgm": "Driving tense low strings and rhythmic staccato percussion",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair with minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 dramatic escalated argument scene in moody dusky crimson-grey lighting. Both characters have risen up facing each other aggressively across the center, pointing accusing fingers directly at one another with flushed cheeks and angry shouting expressions. Jagged bright-red cartoon lightning speech-sparks fly back and forth between them, striking directly against the small glowing red cartoon hearts floating over each of their chests and leaving hairline cracks. Between their shoes, a dark jagged floor crack splits noticeably wider while the spiky red problem ball swells larger overhead. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "High-energy 2D DEMIC animation. Both characters gesture sharply with accusing fingers as jagged red lightning speech-sparks shoot back and forth; each bolt strikes the other's glowing chest heart with a quick recoil flash and growing hairline crack, while the dark floor crack rips wider down the middle and the spiky red ball pulses larger, no text."
+    },
+    {
+      "id": "03_both_lose",
+      "file": "scene_03_both_lose.jpg",
+      "status": "pending",
+      "start": 17,
+      "end": 24,
+      "khmer_text": [
+        "ឈ្នះសម្តី... តែចាញ់អារម្មណ៍ទាំងពីរនាក់ 🌧️"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ចុងក្រោយ ទោះអ្នកណាឈ្នះសម្តីក៏ដោយ តែបញ្ហាធំនៅដដែល ហើយអ្នកដែលឈឺចិត្តនិងចាញ់ពិតប្រាកដ គឺយើងទាំងពីរនាក់។",
+      "sfx": "Distant muted thunder rumble, gentle lonely rain patter, heavy sigh",
+      "bgm": "Sparse melancholic piano chords with quiet ambient wind",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair with minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 heavy emotional aftermath scene in desaturated cold slate-blue and overcast grey tones. Separated by the wide dark floor crack, the couple stands turned completely back-to-back near opposite edges of the frame, both hugging their own arms tightly with downcast sad eyes and slumped shoulders beneath their own small dark cartoon storm clouds drizzling faint rain. Looming huge, heavy, and completely untouched right in the center between their backs is the oversized dark spiky red problem ball. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Quiet, poignant 2D animation. Soft grey rain drizzles steadily from the individual dark storm clouds hovering over the couple standing back-to-back hugging their arms; both exhale slowly with drooping shoulders while the huge untouched spiky red problem ball throbs heavily and ominously in the wide gap between them. Slow gentle zoom-out, no text."
+    },
+    {
+      "id": "04_rewind_pause",
+      "file": "scene_04_rewind_pause.jpg",
+      "status": "pending",
+      "start": 24,
+      "end": 31,
+      "khmer_text": [
+        "ឈប់សិន! ដកដង្ហើមវែងៗពេលកំពុងក្តៅចិត្ត 🌬️"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.25,
+      "vo_text": "ឈប់សិន! បើដឹងថាខ្លួនឯងកំពុងក្តៅចិត្ត សូមផ្អាកមួយភ្លែត ហើយដកដង្ហើមវែងៗឱ្យអារម្មណ៍ស្ងប់សិន។",
+      "sfx": "Crisp tape rewind zip, clean pause click chime, slow deep calming exhale",
+      "bgm": "Sudden clean silence on pause, then airy serene synth pad and gentle piano note",
+      "image_prompt": "Use the attached male character reference sheet to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 crisp minimalist turning-point scene on a clean, airy white-mint pastel background (#ECF9F5). Hovering neatly in the upper-center above him is a bold, clean geometric yellow circular Pause icon containing ONLY two simple rounded vertical pause bars (zero text). In the center-lower frame, the young Cambodian man stands calmly with his eyes peacefully closed and one hand resting gently over his chest, taking a slow deep calming breath; faint wispy red anger steam rising from his shoulders smoothly transforms mid-air into gentle swirling ribbons of cool sky-blue fresh air and calm soft mint sparkles. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Crisp 2D DEMIC turning-point animation. Starting with a snappy clean visual pause pulse from the bold yellow circular double-bar Pause icon overhead, the young Cambodian man closes his eyes peacefully, lifts his chest on a slow deep inhale, and lowers his shoulders on a long exhale as wispy red heat steam around his head dissolves cleanly into cool flowing pastel-blue air ribbons and gentle mint sparkles, no text."
+    },
+    {
+      "id": "05_glass_of_water",
+      "file": "scene_05_glass_of_water.jpg",
+      "status": "pending",
+      "start": 31,
+      "end": 38,
+      "khmer_text": [
+        "ទុកពេលឱ្យចិត្តត្រជាក់សិន មុននិយាយគ្នា 💧"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ទុកពេលឱ្យចិត្តត្រជាក់សិន មុននឹងនិយាយគ្នាវិញ។ គ្រាន់តែយកទឹកត្រជាក់មួយកែវមកហុចឱ្យគ្នា ក៏ជួយបន្ធូរកំដៅចិត្តបានច្រើនដែរ។",
+      "sfx": "Soft footsteps, gentle clink of cool water glass set on wood, light refreshing water chime",
+      "bgm": "Warm hopeful acoustic guitar fingerpicking enters gently",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair with minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 warm softening Cambodian living room scene transitioning from cool tint back into gentle soft cream daylight. Seated quietly on the sofa by the wooden coffee table, the young Cambodian woman looks up with slightly surprised, softening eyes as the young Cambodian man walks softly over holding two clear glasses of cool refreshing water with tiny sparkling ice cubes and condensation droplets. He leans gently forward setting one cool glass of water in front of her on the table with soft apologetic caring eyes and a gentle reassuring half-smile. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Heartfelt 2D Cambodian storytelling animation. The young Cambodian man walks softly forward and gently sets a sparkling cool glass of water onto the wooden coffee table in front of her; subtle cool blue sparkle rings ripple off the water glass as he offers a soft apologetic gaze; the woman blinks in gentle surprise, her tense shoulders relax, and a faint warm glow softens the living room light, no text."
+    },
+    {
+      "id": "06_switch_sides",
+      "file": "scene_06_switch_sides.jpg",
+      "status": "pending",
+      "start": 38,
+      "end": 46,
+      "khmer_text": [
+        "មិនមែន អូន vs បង ទេ... តែជា យើង vs បញ្ហា ❤️"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "ចាំទុកណា! ពេលមានរឿង មិនមែនជាការប្រកួតរវាងអូននិងបងទេ... តែជាពួកយើងទាំងពីរនាក់ រួមដៃគ្នាទល់មុខនឹងបញ្ហា។",
+      "sfx": "Warm footstep arc, inspiring soft chime chord, united subtle glow hum",
+      "bgm": "Uplifting warm piano and hopeful strings lift smoothly",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair with minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 iconic DEMIC visual-metaphor scene on a clean warm pastel-cream and soft-peach backdrop. Instead of facing against each other, the young Cambodian man has walked around to stand closely shoulder-to-shoulder on the EXACT SAME SIDE right beside the young Cambodian woman on the left half of the composition, his hand gently reassuring on her shoulder while both share a calm, united determined expression with a warm soft golden aura encircling them together. Positioned separately across from BOTH of them on the right side is the spiky crimson-red cartoon problem ball, now isolated as their shared challenge in front of them—visually showing the couple united as one team facing the problem together. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Iconic 2D DEMIC visual-metaphor animation. The young Cambodian man completes his calm walk around to stand warmly shoulder-to-shoulder beside the woman on the left side; a gentle warm golden unity halo blooms softly around both of them as they turn together with calm steady resolve to face the isolated spiky red problem ball sitting alone on the right, which visibly stops growing and quivers slightly, no text."
+    },
+    {
+      "id": "07_listening_heals",
+      "file": "scene_07_listening_heals.jpg",
+      "status": "pending",
+      "start": 46,
+      "end": 54,
+      "khmer_text": [
+        "ស្តាប់គ្នាដោយចិត្តស្ងប់ បញ្ហានឹងរួមតូច ✨"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ពេលយើងអង្គុយជិតគ្នា ស្តាប់គ្នាដោយចិត្តស្ងប់ មិនស្តីបន្ទោសគ្នា បញ្ហាដែលធ្លាប់ធំដូចភ្នំ នឹងរួមតូចទៅបន្តិចម្តងៗ រហូតរលាយបាត់។",
+      "sfx": "Soft warm bubble chimes, gentle magical unraveling rustle, bright tiny sparkle pop",
+      "bgm": "Warm melodic acoustic guitar, light glockenspiel, and tender strings",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair with minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 warm cozy sunlit living room scene. Sitting closely side-by-side on the sofa with their two glasses of water on the coffee table in front of them, the couple talks gently and listens attentively with soft empathetic smiles and open relaxed body language. Floating peacefully between their heads are smooth rounded pastel-mint and pastel-peach blank speech bubbles containing only tiny gentle heart icons (no lightning, zero text). Directly above the table in front of them, the spiky red problem ball is visibly shrinking down and untangling into soft glowing golden threads that pop into harmless shimmering warm sparkles. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Soothing 2D storytelling animation. Seated warmly side-by-side, the couple takes turns nodding empathetically as smooth pastel-mint and pastel-peach heart-bubbles drift gently between them; in front of them, the spiky red problem ball smoothly untangles, shrinks down smaller and smaller, and pops cleanly into a shower of harmless warm golden sparkles floating upward, no text."
+    },
+    {
+      "id": "08_stronger_bond",
+      "file": "scene_08_stronger_bond.jpg",
+      "status": "pending",
+      "start": 54,
+      "end": 62,
+      "khmer_text": [
+        "ក្រោយភ្លៀង មេឃកាន់តែស្រឡះ 🌈"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "ប្រៀបដូចមេឃក្រោយភ្លៀងអ៊ីចឹង! ការឈ្លោះគ្នាដែលដោះស្រាយដោយក្តីស្រឡាញ់ នឹងជួយឱ្យយើងកាន់តែយល់ចិត្តគ្នា និងរឹងមាំជាងមុន។",
+      "sfx": "Golden crystalline healing chime, warm gentle laugh shimmer",
+      "bgm": "Radiant heartwarming strings and acoustic guitar swell",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair with minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 radiant golden-hour living room scene bathed in warm sunlit amber rays with a soft subtle pastel rainbow glint peeking through the window behind them. On the floor beneath their feet, the former dark jagged crack is sealing completely shut with glowing luminous golden kintsugi-style light seams radiating warm sparkles. Standing closely side-by-side, both characters laugh softly with rosy cheeks and lean their heads gently together in deep affection, while a brighter, larger, stronger glowing crimson-gold cartoon heart hovers radiantly above them. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Radiant heartwarming 2D animation. Luminous golden kintsugi light flows along the floor crack, sealing it completely shut with shimmering golden motes rising upward; the couple laughs softly and leans their heads gently together with warm rosy smiles while the radiant glowing crimson-gold heart overhead pulses brightly with soft sunlit rays, no text."
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 62,
+      "end": 70,
+      "khmer_text": [
+        "កុំចង់ឈ្នះមនុស្សដែលអ្នកស្រឡាញ់ ❤️",
+        "Tag ដៃគូរបស់អ្នក ដើម្បីចាំទុកជាមួយគ្នា 👇"
+      ],
+      "badge_positions": [
+        [540, 360],
+        [540, 540]
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "កុំព្យាយាមឈ្នះមនុស្សដែលអ្នកស្រឡាញ់ ព្រោះក្តីសុខពិតប្រាកដ គឺការដើរទៅមុខជាមួយគ្នា។ កុំភ្លេចថែកដៃគូរបស់អ្នក ដើម្បីចាំទុកជាមួយគ្នាផងណា!",
+      "sfx": "Soft double pop chime for caption reveal, warm gentle heartbeat pulse",
+      "bgm": "Warm acoustic guitar chord resolves peacefully and fades gently out",
+      "image_prompt": "Use BOTH attached male and female character reference sheets to keep the EXACT same young Cambodian man (neat short black hair, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) and young Cambodian woman (shoulder-length dark hair with minimalist gold hair clip, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 clean minimal warm pastel-cream and soft-apricot background with a HUGE uncluttered open upper half reserved strictly for bold Khmer takeaway captions. Positioned neatly in the lower half of the frame, the young Cambodian couple stands happily shoulder-to-shoulder facing forward with gentle warm smiles and relaxed affectionate posture, beneath a bright glowing crimson-gold cartoon heart hovering just above their heads surrounded by delicate floating golden sparkles. Balanced, airy vertical Facebook Reels outro composition. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Gentle loopable 2D Reels outro animation. Against the clean open warm pastel-cream upper backdrop, the smiling couple in the lower half sways lightly shoulder-to-shoulder with soft natural blinks and affectionate warm smiles while the glowing crimson-gold heart above their heads pulses warmly surrounded by drifting golden sparkles. Steady calm camera hold for clean caption readability, no text."
+    }
+  ]
+}

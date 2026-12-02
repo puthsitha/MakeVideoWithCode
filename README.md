@@ -34,9 +34,10 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 ├── personal/                        # Niche 1: Self-Improvement, Motivation & Social Living
 │   ├── reels/                       # 9:16 Short-Form Vertical Videos (1080×1920)
 │   │   ├── season_1/
+│   │   │   ├── _core/               # Shared Personal Reels Season 1 engine (Topics 6–10 VO + 9:16 assembler)
 │   │   │   ├── character_sheets/    # Character reference sheets for reels
 │   │   │   ├── topic0_filial_duty/  # Prototype 120s 9:16 procedural motion-graphics & QA pipeline
-│   │   │   ├── topic1/ … topic5/    # Khmer social-living & motivation reels + scene assets
+│   │   │   ├── topic1/ … topic10/   # Complete 10-episode Khmer social-living & motivation reels season
 │   │   └── season_2/                # Upcoming Personal Reels Season 2
 │   └── youtube/                     # 16:9 Long-Form Videos (1920×1080)
 │       ├── season_1/
@@ -115,6 +116,11 @@ Mirrors all 9 Tech YouTube Season 1 episodes (`topic2`–`topic10`) with matchin
 | **Topic #3** | `topic3/` | លេងទូរស័ព្ទ ៥ នាទីសោះ... (*Just 5 Minutes on the Phone...*) | Single-voice Khmer VO + reel assembler |
 | **Topic #4** | `topic4/` | លុយតូចៗដែលស៊ីលុយធំ (*Small Expenses That Drain Big Money*) | Single-voice Khmer VO + reel assembler |
 | **Topic #5** | `topic5/` | ក្តីស្រឡាញ់មិនមែនទាល់តែរបស់ថ្លៃ (*Love Doesn't Have to Be Expensive*) | Dual-voice (`kid_boy` / `kid_girl`) Khmer VO + reel assembler |
+| **Topic #6** | `topic6/` | សម្បកក្រៅអ្នកមាន vs អ្នកមានពិតប្រាកដ (*Looking Rich vs. Being Rich*, 70s) | Side-by-side Male v1 vs. v2, `king_male` VO + shared `_core/season1_engine.py` |
+| **Topic #7** | `topic7/` | កុំប្រៀបធៀបជីវិតខ្លួនឯងនឹងអ្នកដទៃ (*Stop Comparing Your Behind-the-Scenes*, 68s) | Male v2, `chavchet_male` VO + shared `_core/season1_engine.py` |
+| **Topic #8** | `topic8/` | ឈ្លោះគ្នាបែបណា កុំឱ្យបែកបាក់ (*Team vs. Problem: Healthy Couple Fights*, 70s) | Dual-voice (`chavchet_male` / `khunneary_female`) + shared `_core/season1_engine.py` |
+| **Topic #9** | `topic9/` | ការផ្លាស់ប្តូរ ១% ជារៀងរាល់ថ្ងៃ (*Why 1% Every Day Beats Overnight Change*, 68s) | Side-by-side Male v1 vs. v2, `king_male` VO + shared `_core/season1_engine.py` |
+| **Topic #10** | `topic10/` | ទម្ងន់ដែលអ្នកផ្ទះមិនបានឃើញ (*The Silent Weight of Working Far from Home*, 76s) | Season 1 Finale — Dual-voice (`chavchet_male` / `mom_female_old`) + `_core/season1_engine.py` |
 
 ---
 

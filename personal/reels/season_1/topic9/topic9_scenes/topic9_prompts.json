@@ -1,0 +1,241 @@
+{
+  "topic_num": 9,
+  "title": "ការផ្លាស់ប្តូរ ១% ជារៀងរាល់ថ្ងៃ (Why 1% Every Day Beats Trying to Change Overnight)",
+  "category": "Self-Improvement & Habits",
+  "style": "DEMIC-inspired 2D flat vector motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 68,
+  "character_references": [
+    "../../character_sheets/khmer_reel_character_sheet.jpg",
+    "../../character_sheets/khmer_reel_character_sheet_v2.jpg"
+  ],
+  "voice_samples": {
+    "main": "assets/voices/stories/king_male.wav"
+  },
+  "hard_cut_scenes": [
+    "02_day3_burnout"
+  ],
+  "badge_theme": {
+    "default_bg": [30, 28, 38, 215],
+    "warm_bg": [22, 72, 54, 215],
+    "alert_bg": [180, 38, 32, 220],
+    "warm_scenes": [
+      "06_day60_momentum",
+      "07_day90_over_wall",
+      "08_compound_lesson",
+      "09_outro"
+    ],
+    "alert_scenes": [
+      "02_day3_burnout"
+    ]
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 4,
+      "khmer_text": [
+        "ហេតុអ្វីតាំងចិត្តខ្លាំង តែធ្វើបានតែ ៣ ថ្ងៃ?",
+        "សាកក្បួន ១% រៀងរាល់ថ្ងៃមើល៍ 💡"
+      ],
+      "badge_positions": [
+        [540, 230],
+        [540, 1680]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.15,
+      "vo_text": "ហេតុអ្វីតាំងចិត្តខ្លាំង តែធ្វើបានតែបីថ្ងៃ? សាកក្បួនមួយភាគរយរៀងរាល់ថ្ងៃមើល៍!",
+      "sfx": "Fast sprint whoosh, comedic bonk impact with dizzy birds, gentle glowing brick tap-chime",
+      "bgm": "Curious punchy pizzicato lo-fi beat opens immediately",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same two young Cambodian men in modern DEMIC 2D flat-vector motion-graphics style with crisp dark-brown outlines and flat cel shading. Vertical 9:16 horizontal split-screen divided cleanly across the center by a bold dark-brown divider bar, with both halves facing an identical towering smooth stone-grey wall crowned at the top edge with a bright glowing golden star goal flag. TOP HALF (warm energetic coral-cream sky): Character A (Male v1: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button shirt, navy trousers, white sneakers) sprints wildly at full speed and crashes flat face-first against the smooth towering wall with comedic impact lines and circling yellow dizzy stars around his head. BOTTOM HALF (calm airy mint-cream sky): Character B (Male v2: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers) kneels calmly with a gentle confident smile, neatly placing one single small glowing mint-green brick flat at the base of the towering wall. Generous open space at the very top and very bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Snappy 2D contrast hook animation. Top half: Character A sprints fiercely and slams flat against the towering smooth wall with a comedic squash-and-bounce as dizzy yellow stars orbit his head. Bottom half: Character B calmly sets down one neat glowing mint-green brick at the wall's base, emitting a soft emerald sparkle ripple while the golden goal star gleams overhead, no text."
+    },
+    {
+      "id": "01_day1_hype",
+      "file": "scene_01_day1_hype.jpg",
+      "status": "pending",
+      "start": 4,
+      "end": 10,
+      "khmer_text": [
+        "ថ្ងៃទី ១៖ តាំងចិត្តប្តូរជីវិតមួយពព្រិចភ្នែក 🔥"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ថ្ងៃទីមួយ ភ្លើងតាំងចិត្តឆេះសន្ធោសន្ធៅ! ចង់អានសៀវភៅរាប់គំនរ លើកដុំដែកធំៗ ហើយប្តូរជីវិតក្នុងមួយពព្រិចភ្នែក។",
+      "sfx": "Blazing fire whoosh, dramatic heroic power-up chime, heavy dumbbell thud, chorus of alarm bells",
+      "bgm": "High-energy pumped motivational percussion groove",
+      "image_prompt": "Use the attached Male v1 character reference sheet to keep the EXACT same young Cambodian man (Character A: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button shirt, navy trousers, white sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 energetic warm-orange and golden-yellow sunburst room scene. Standing triumphantly in the center with fiery cartoon flame aura behind his shoulders, Character A flexes both arms proudly with a huge overconfident grin. Piled absurdly high all around him are gigantic tottering stacks of thick blank colorful hardcover books, oversized chunky dark-grey gym dumbbells, and a ring of ten bouncing cartoon alarm clocks with blank white faces and simple clock hands (zero numbers on any clock face or book). Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "High-energy comedic 2D animation. Fiery cartoon flames flicker dramatically behind Character A as he flexes both biceps proudly with sparkling eyes; towering stacks of blank books wobble slightly and the ten blank-faced cartoon alarm clocks bounce and vibrate energetically around his feet, no text."
+    },
+    {
+      "id": "02_day3_burnout",
+      "file": "scene_02_day3_burnout.jpg",
+      "status": "pending",
+      "start": 10,
+      "end": 16,
+      "khmer_text": [
+        "ថ្ងៃទី ៣៖ ហត់ពេក... បោះបង់ចោល! 😵‍💫"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.25,
+      "vo_text": "តែដល់ថ្ងៃទីបី អស់កម្លាំងដួលរាបដល់ដី! រាងកាយហត់ពេក ខួរក្បាលតានតឹង ទីបំផុតក៏បោះបង់ចោលទាំងស្រុង។",
+      "sfx": "Record scratch hard stop, heavy tumbling book crash, deflated balloon hiss, low blinking battery beep",
+      "bgm": "Abrupt comedic power-down silence followed by sparse exhausted bass plucks",
+      "image_prompt": "Use the attached Male v1 character reference sheet to keep the EXACT same young Cambodian man (Character A: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button shirt, navy trousers, white sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 muted cool slate-grey and pale-lavender deflated indoor room scene. Character A lies completely collapsed face-up and splayed flat on the floor buried underneath toppled piles of heavy blank books and oversized dark-grey dumbbells, with exhausted swirling spiral cartoon eyes, tongue slightly out, and tiny wisps of tired steam rising off his clothes. Floating directly above him is a glowing red empty battery icon blinking its last tiny red bar (no percentage text or numbers), surrounded by scattered silent blank alarm clocks. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Comedic hard-cut 2D burnout animation. One final blank book slides softly off the pile with a tiny dust puff as Character A lies completely flattened on the floor with dizzy spiral eyes spinning slowly; faint exhaustion steam drifts upward while the red empty battery icon above him blinks dimly on and off, no text."
+    },
+    {
+      "id": "03_one_tiny_brick",
+      "file": "scene_03_one_tiny_brick.jpg",
+      "status": "pending",
+      "start": 16,
+      "end": 23,
+      "khmer_text": [
+        "ចំណែកម្នាក់ទៀត៖ ធ្វើតែ ១% ប៉ុណ្ណោះក្នុងមួយថ្ងៃ 🧱"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ចំណែកម្នាក់ទៀត មិនប្រញាប់ទេ។ គាត់ជ្រើសរើសធ្វើតែមួយភាគរយក្នុងមួយថ្ងៃ ដូចជាអានសៀវភៅដប់នាទី ហាត់ភាសាបន្តិច ឬពត់ខ្លួនមួយភ្លែត។",
+      "sfx": "Refreshing calm breeze whoosh, soft crisp brick click, three delicate magical sparkle pops",
+      "bgm": "Fresh serene acoustic lo-fi groove enters gently",
+      "image_prompt": "Use the attached Male v2 character reference sheet to keep the EXACT same young Cambodian man (Character B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 bright fresh pastel morning-mint and soft-cream outdoor path beside the base of a colossal smooth light-grey stone wall rising toward the top edge. Kneeling effortlessly with a warm peaceful smile, Character B sets down just ONE neat small glowing mint-green brick cleanly on the ground. Floating gently in three soft pastel circular bubbles above the single glowing brick are minimalist vector icons: a tiny open blank book, a cute blank speech-bubble conversation icon, and a simple stretching silhouette icon—representing light everyday habits. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Calm uplifting 2D storytelling animation. Character B smiles serenely and lowers one glowing mint-green brick neatly onto the path with a gentle emerald shimmer; above the brick, three pastel circular bubbles with a tiny open book, blank speech bubble, and stretching icon float and pulse softly in gentle sequence, no text."
+    },
+    {
+      "id": "04_day15_invisible",
+      "file": "scene_04_day15_invisible.jpg",
+      "status": "pending",
+      "start": 23,
+      "end": 30,
+      "khmer_text": [
+        "ដំបូងដូចជាគ្មានអ្វីផ្លាស់ប្តូរទេ... ⏳"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ឈានដល់ថ្ងៃទីដប់ប្រាំ ជណ្តើរឥដ្ឋតូចរបស់គាត់មើលទៅនៅទាបខ្លាំងណាស់ អ្នកដទៃដើរកាត់ក៏សើចចំអក តែគាត់នៅតែញញឹមដាក់ឥដ្ឋបន្ថែមមួយដុំទៀត។",
+      "sfx": "Soft footsteps passing, dismissive shrug puff, steady confident brick tap, soft ticking sandglass",
+      "bgm": "Steady patient lo-fi beat with subtle warm marimba pulse",
+      "image_prompt": "Use the attached Male v2 character reference sheet to keep the EXACT same young Cambodian man (Character B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 wide-angle pastel sky-blue and pale-grey perspective scene emphasizing scale. A colossal towering smooth grey wall stretches dramatically high up toward the top of frame where a tiny bright golden star shines far away. At the lower right base, Character B's neat little staircase of glowing mint-green bricks is only knee-high—looking tiny compared to the massive wall. On the lower left foreground, a minimalist cool-grey silhouette bystander walks past glancing back with a dismissive shrug and a faint cartoon doubt bubble, yet Character B remains completely unbothered, smiling calmly as he places one more glowing green brick neatly onto his little step. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Poignant steady 2D animation. A minimalist grey silhouette bystander strolls across the foreground shrugging dismissively with a fleeting shrug cloud; unfazed beside the massive towering wall, Character B calmly smiles and sets another glowing mint-green brick cleanly onto his small knee-high staircase with a reassuring tiny gleam, no text."
+    },
+    {
+      "id": "05_daily_rhythm",
+      "file": "scene_05_daily_rhythm.jpg",
+      "status": "pending",
+      "start": 30,
+      "end": 37,
+      "khmer_text": [
+        "តែភាពទៀងទាត់ មានអំណាចធំជាងអ្វីដែលអ្នកគិត ✨"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ទោះថ្ងៃក្តៅ ឬភ្លៀងធ្លាក់ គាត់នៅតែរក្សាចង្វាក់រាល់ថ្ងៃ។ ឥដ្ឋនីមួយៗផ្ទុកដោយទម្លាប់ល្អ ហើយភាពទៀងទាត់នេះមានអំណាចធំជាងអ្វីដែលអ្នកគិត។",
+      "sfx": "Satisfying rhythmic brick click-clack-click, gentle rain-to-sunshine chime, soft sparkling light-ups",
+      "bgm": "Rhythmic building acoustic-electronic groove picking up bright momentum",
+      "image_prompt": "Use the attached Male v2 character reference sheet to keep the EXACT same young Cambodian man (Character B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 stylized DEMIC visual-montage background smoothly split diagonally from warm golden sunny sky with smiling sun rays on the left to cool soft rainy blue clouds with delicate diagonal rain streaks on the right. Moving diagonally upward along a rising glowing mint-and-emerald brick staircase hugging the tall wall, Character B steadily places glowing bricks with focused cheerful rhythm (holding a tiny clear umbrella lightly under the rain patch while keeping his exact outfit intact). Embossed as clean luminous minimalist vector icons on the side faces of the rising bricks are a glowing tiny open book icon, a tiny running-shoe icon, and a tiny skill-gear icon lighting up warmly in sequence. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Satisfying rhythmic 2D montage animation. Golden sunbeams shimmer on one side while light pastel raindrops drift softly on the other; Character B smoothly adds brick after brick up the rising staircase in an effortless steady beat, and each newly placed brick illuminates its clean tiny book, running-shoe, or gear icon with bright golden-mint sparkles, no text."
+    },
+    {
+      "id": "06_day60_momentum",
+      "file": "scene_06_day60_momentum.jpg",
+      "status": "pending",
+      "start": 37,
+      "end": 44,
+      "khmer_text": [
+        "ដល់ថ្ងៃទី ៦០ ជណ្តើរចាប់ផ្តើមខ្ពស់ឡើង 🚀"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ដល់ថ្ងៃទីហុកសិប អ្វីៗចាប់ផ្តើមបង្ហាញផ្លែផ្កា! ជណ្តើរឥដ្ឋពណ៌បៃតងលាយមាសឡើងផុតពាក់កណ្តាលជញ្ជាំង ហើយគាត់ដើរឡើងយ៉ាងស្រាលខ្លួន។",
+      "sfx": "Uplifting chime sweep, brisk light footsteps, shimmering golden sparkle trail",
+      "bgm": "Inspiring melodic swell with upbeat clapping rhythm",
+      "image_prompt": "Use the attached Male v2 character reference sheet to keep the EXACT same young Cambodian man (Character B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 bright uplifting pastel-gold and fresh-sky-blue scene with soft drifting white clouds. Now the neat glowing emerald-green and warm-gold brick staircase climbs impressively past halfway up the tall smooth wall, curving smoothly upward toward the bright glowing golden star now much closer near the upper edge. Character B strides briskly and effortlessly upward along the glowing mid-high steps with radiant confidence and a bright joyful smile, leaving a magical ribbon of floating golden sparkles and mint light particles trailing gracefully behind every footstep. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Uplifting dynamic 2D animation. Camera glides smoothly upward following Character B as he walks briskly and effortlessly up the tall glowing emerald-and-gold brick staircase past soft drifting clouds; warm golden sparkles and mint shimmer trails swirl joyfully behind each step as the top of the wall draws closer, no text."
+    },
+    {
+      "id": "07_day90_over_wall",
+      "file": "scene_07_day90_over_wall.jpg",
+      "status": "pending",
+      "start": 44,
+      "end": 53,
+      "khmer_text": [
+        "ថ្ងៃទី ៩០ ឆ្លងផុតជញ្ជាំងដោយមិននឹកស្មាន! 🏆"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "លុះដល់ថ្ងៃទីកៅសិប គាត់ឈានជើងឆ្លងផុតជញ្ជាំងដ៏ខ្ពស់នេះបានយ៉ាងស្រួល ឈរកាន់ផ្កាយជោគជ័យក្រោមពន្លឺថ្ងៃរះ ហើយងាកមើលជណ្តើរឥដ្ឋតូចៗដែលគាត់បានសាងដោយផ្ទាល់ដៃ។",
+      "sfx": "Triumphant golden chime fanfare, warm breeze swell, radiant star sparkle shimmer",
+      "bgm": "Warm soaring triumphant acoustic-orchestral lo-fi peak",
+      "image_prompt": "Use the attached Male v2 character reference sheet to keep the EXACT same young Cambodian man (Character B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 breathtaking golden sunrise vista with radiant amber, soft peach, and pastel-gold sunburst rays opening wide beyond the crest of the towering wall. Having stepped smoothly right over the very top edge of the towering wall, Character B stands joyfully on the sunlit summit holding the bright glowing golden goal star warmly in his hands, looking gently back down with proud gratitude over the impressive, neat winding staircase of countless tiny glowing emerald-and-gold bricks stretching all the way down to the distant ground below. Floating warm sparkles and soft golden clouds frame the victorious horizon. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Triumphant heartwarming 2D climax animation. Character B steps smoothly onto the sunlit crest of the towering wall lifting the radiant golden star gently as golden sunrise rays expand across the sky; warm sparkles float upward while he looks back down with a proud peaceful smile along the glowing staircase of tiny bricks below, no text."
+    },
+    {
+      "id": "08_compound_lesson",
+      "file": "scene_08_compound_lesson.jpg",
+      "status": "pending",
+      "start": 53,
+      "end": 61,
+      "khmer_text": [
+        "កុំមើលងាយជំហានតូចៗដែលធ្វើរាល់ថ្ងៃ 📈"
+      ],
+      "badge_positions": [
+        [540, 240]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "មេរៀនដ៏ធំគឺ ការប្រឹងភ្លាមៗដូចភ្លើងចំបើងងាយរលត់ណាស់ តែការរីកចម្រើនមួយភាគរយរៀងរាល់ថ្ងៃ នឹងប្រមូលផ្តុំជាកម្លាំងមហាសាលដែលគ្មានអ្វីរារាំងបាន។",
+      "sfx": "Quick fizzle-out hiss on red spike, smooth soaring ascending harmonic chime on golden curve",
+      "bgm": "Warm inspirational soaring chord progression",
+      "image_prompt": "Use BOTH attached character reference sheets for clean small-scale DEMIC visual-metaphor figures with crisp dark-brown 2D flat vector outlines and flat cel shading. Vertical 9:16 ultra-clean pastel cream-and-mint infographic metaphor canvas with ZERO axis labels, ZERO numbers, and ZERO text anywhere. Two contrasting stylized vector curves share a clean horizontal baseline: on the lower left, a jagged fiery-red spike shoots up steeply then crashes straight down flat into a little puff of grey burnout smoke, where a tiny slumped Character A (Male v1: pastel-blue short-sleeve button shirt, navy trousers, white sneakers) sits tiredly beside the flat red tail; sweeping calmly from the same start point, a thick luminous emerald-green-to-radiant-gold compound curve lined subtly with tiny glowing brick segments starts low and gently curves upward into an unstoppable soaring arc shooting high into a sky full of bright golden stars, where smiling Character B (Male v2: rounded glasses, sage-green overshirt over cream tee, charcoal chinos, cream sneakers) strides joyfully along the glowing golden crest pointing toward the stars. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Crisp iconic DEMIC 2D motion-graphics animation. On the left, the jagged red spike flashes up briefly and drops flat with a small puff of grey smoke as tiny Character A slumps softly; simultaneously, the smooth emerald-and-gold brick-lined compound curve traces gracefully forward and accelerates soaring upward into radiant twinkling golden stars with Character B striding proudly along the rising golden crest, no text."
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 61,
+      "end": 68,
+      "khmer_text": [
+        "ធ្វើតិច តែធ្វើរាល់ថ្ងៃ ឈ្នះធ្វើច្រើនតែមួយថ្ងៃ 💡",
+        "ថ្ងៃនេះអ្នកចង់ចាប់ផ្តើម ១% លើរឿងអ្វី? Comment 👇"
+      ],
+      "badge_positions": [
+        [540, 360],
+        [540, 540]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.15,
+      "vo_text": "ធ្វើតិចតែធ្វើរាល់ថ្ងៃ ឈ្នះធ្វើច្រើនតែមួយថ្ងៃ។ ចុះថ្ងៃនេះអ្នកចង់ចាប់ផ្តើមមួយភាគរយលើរឿងអ្វី? ខំមិនប្រាប់ផងណា!",
+      "sfx": "Soft double caption pop, warm resolving acoustic chime",
+      "bgm": "Warm resolving melody fades smoothly out",
+      "image_prompt": "Use the attached Male v2 character reference sheet to keep the EXACT same young Cambodian man (Character B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 airy clean pastel mint-cream outro background with a huge unobstructed open upper half reserved for bold Khmer takeaway captions. Positioned neatly in the lower half, Character B stands proudly atop a tidy three-step mini glowing emerald-and-gold brick pedestal, beaming warmly and giving a confident friendly thumbs-up while a tiny glowing golden star and delicate golden sparkles float softly around his shoulders. Balanced minimal vertical Reels outro composition. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Gentle loopable 2D outro animation. Standing proudly atop the neat glowing emerald-and-gold mini brick step in the lower half, Character B blinks warmly and gives a friendly bouncy thumbs-up while soft golden sparkles and a tiny golden star drift peacefully around him; calm steady camera hold keeping the upper half completely clear, no text."
+    }
+  ]
+}

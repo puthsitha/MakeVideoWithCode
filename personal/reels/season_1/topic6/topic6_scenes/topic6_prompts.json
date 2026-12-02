@@ -1,0 +1,217 @@
+{
+  "topic_num": 6,
+  "title": "សម្បកក្រៅអ្នកមាន vs អ្នកមានពិតប្រាកដ (Looking Rich vs. Being Rich)",
+  "category": "Financial Education",
+  "style": "DEMIC-inspired 2D flat vector motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 70,
+  "character_references": [
+    "../../character_sheets/khmer_reel_character_sheet.jpg",
+    "../../character_sheets/khmer_reel_character_sheet_v2.jpg"
+  ],
+  "voice_samples": {
+    "main": "assets/voices/stories/king_male.wav"
+  },
+  "hard_cut_scenes": [
+    "05_emergency_storm"
+  ],
+  "badge_theme": {
+    "default_bg": [30, 28, 38, 215],
+    "warm_bg": [22, 72, 54, 215],
+    "alert_bg": [180, 38, 32, 220],
+    "warm_scenes": [
+      "06_calm_shelter",
+      "07_lesson_shift",
+      "08_quiet_wealth",
+      "09_outro"
+    ],
+    "alert_scenes": [
+      "05_emergency_storm"
+    ]
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 4,
+      "khmer_text": [
+        "សម្បកក្រៅអ្នកមាន...",
+        "vs អ្នកមានពិតប្រាកដ 💡"
+      ],
+      "badge_positions": [
+        [540, 230],
+        [540, 1680]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.15,
+      "vo_text": "សម្បកក្រៅអ្នកមាន... និងអ្នកមានពិតប្រាកដ ខុសគ្នាឆ្ងាយណាស់!",
+      "sfx": "Camera flash pop, heavy metallic chain drag, warm scooter purr and emerald sparkle chime",
+      "bgm": "Punchy curious rhythmic lo-fi beat opens immediately",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same two young Cambodian men (Friend A: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers; Friend B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 horizontal split-screen contrast divided cleanly across the center by a bold dark-brown divider line. TOP HALF (glossy golden-magenta flashy spotlight background): Friend A wears dark sunglasses with a boastful grin, flexing a gleaming blank smartphone and carrying multiple blank unbranded designer shopping bags with sparkles around him, while a hidden heavy dark-charcoal iron debt chain drags heavily behind his ankles in the shadows. BOTTOM HALF (warm sunlit pastel-mint morning road background): Friend B smiles calmly and contentedly riding a modest clean commuter scooter while a radiant glowing emerald-green money tree studded with tiny golden coin leaves rises proudly behind him. Generous clear space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Crisp 2D split-screen contrast animation. Top half: flashy sparkles pop off Friend A's smartphone and blank shopping bags as he swaggers forward while the heavy dark iron debt chain drags heavily behind his heels. Bottom half: Friend B cruises smoothly on his modest scooter as the glowing emerald money tree blooms taller and sparkles softly behind him. Clean 2D physics, no text."
+    },
+    {
+      "id": "01_same_salary",
+      "file": "scene_01_same_salary.jpg",
+      "status": "pending",
+      "start": 4,
+      "end": 10,
+      "khmer_text": [
+        "ប្រាក់ខែដូចគ្នា តែជម្រើសខុសគ្នា 💸"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "មិត្តភក្តិពីរនាក់ ធ្វើការកន្លែងតែមួយ ប្រាក់ខែដូចគ្នាបេះបិទ តែជម្រើសជីវិតខុសគ្នាដាច់។",
+      "sfx": "Synchronized double smartphone ding-ding, soft keyboard tap, crisp coin chime",
+      "bgm": "Light inquisitive office-groove lo-fi beat",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same two young Cambodian men (Friend A on the left: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers; Friend B on the right: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 bright modern Phnom Penh office interior with clean pastel-cream walls and a wide sunny window overlooking soft city silhouettes. Sitting side-by-side at matching tidy wooden office desks with identical silver laptops, both friends hold up their smartphones simultaneously as identical glowing emerald-green notification bubbles containing matching golden coin-stack icons pop up above both screens (pure graphic icons only, no digits or letters). Friend A grins excitedly with starry eyes; Friend B smiles calmly with thoughtful poise. Generous open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Snappy 2D storytelling animation. Both office friends glance down at their smartphones simultaneously as identical glowing green coin-stack notification bubbles bounce upward above both phones in exact sync; Friend A's eyes sparkle eagerly with an excited grin while Friend B gives a calm satisfied nod, no text."
+    },
+    {
+      "id": "02_friend_a_flex",
+      "file": "scene_02_friend_a_flex.jpg",
+      "status": "pending",
+      "start": 10,
+      "end": 17,
+      "khmer_text": [
+        "ទិញបង់រំលស់ដើម្បីបង្អួតគេ 📱"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "អ្នកទីមួយ ចូលចិត្តភាពហ៊ឺហា ទិញទូរស័ព្ទថ្មីបង់រំលស់ ស្លៀកពាក់ម៉ាកល្បី ផឹកកាហ្វេថ្លៃៗ ដើម្បីថតបង្អួតគេ។",
+      "sfx": "Rapid camera shutter flashes, social-media like pops, subtle heavy metallic chain clank",
+      "bgm": "Flashy upbeat rhythmic beat with subtle low bass tension underneath",
+      "image_prompt": "Use the attached Male v1 character reference sheet to keep the EXACT same young Cambodian man (Friend A: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 glossy trendy pastel-peach and magenta café-boutique backdrop with bright white camera-flash starbursts and floating red heart-like icons. Wearing flashy dark tinted sunglasses with a smug boastful grin, Friend A poses proudly holding up a gleaming blank latest-model smartphone in one hand and an unbranded fancy tall iced coffee cup with whipped cream, while several blank unbranded luxury shopping bags and shiny new watch/clothing tags hang off his other arm. Down near his white sneakers, a heavy dark-charcoal iron shadow chain with glowing red installment-tag links begins coiling ominously around his ankles, completely unnoticed by him. Generous open space at top and bottom for captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Energetic 2D motion-graphics animation. Bright white camera flashes and red heart-like icons pop repeatedly around Friend A as he poses proudly tilting his shiny smartphone and luxury iced coffee cup; down by his white sneakers, dark iron shadow chain links steadily clank and coil heavier around his ankles, no text."
+    },
+    {
+      "id": "03_friend_b_simple",
+      "file": "scene_03_friend_b_simple.jpg",
+      "status": "pending",
+      "start": 17,
+      "end": 24,
+      "khmer_text": [
+        "រស់នៅសាមញ្ញ តែសន្សំ និងវិនិយោគស្ងាត់ៗ 🌱"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ចំណែកអ្នកទីពីរ រស់នៅសាមញ្ញ ជិះម៉ូតូធម្មតា ញ៉ាំបាយម្ហូបប្រចាំថ្ងៃ ហើយស្ងាត់ៗសន្សំ និងវិនិយោគរាល់ខែ។",
+      "sfx": "Warm coin drop clinks into glass vault, gentle leaf sprout pop, calm breeze",
+      "bgm": "Warm peaceful acoustic lo-fi groove with gentle plucking",
+      "image_prompt": "Use the attached Male v2 character reference sheet to keep the EXACT same young Cambodian man (Friend B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 bright sunny pastel-mint and warm cream everyday Phnom Penh home-terrace scene. Smiling calmly and contentedly, Friend B stands beside his clean modest commuter motorbike parked neatly in the soft background and a floating pastel vignette icon of a wholesome everyday Cambodian bowl of rice and soup. With relaxed focus, he quietly drops crisp green banknotes and shiny golden coins into a glowing translucent emerald-green glass savings vault sitting on a simple wooden stand, from which a vibrant tiny emerald-green money plant with glowing golden coin leaves sprouts cheerfully upward. Generous open space at top and bottom for captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Calm uplifting 2D storytelling animation. Friend B gently drops shiny golden coins and crisp banknotes into the glowing emerald glass vault; with each drop, soft green light pulses inside the vault and the tiny money plant unfurls a fresh glowing golden-emerald leaf while warm sunlight motes drift softly, no text."
+    },
+    {
+      "id": "04_hidden_weight",
+      "file": "scene_04_hidden_weight.jpg",
+      "status": "pending",
+      "start": 24,
+      "end": 31,
+      "khmer_text": [
+        "ខាងក្រៅហ៊ឺហា ខាងក្នុងពោរពេញដោយបំណុល ⛓️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "មើលពីក្រៅ អ្នកទីមួយញញឹមហ៊ឺហា តែខាងក្នុងពោរពេញដោយបំណុល។ ឯអ្នកទីពីរ គេងលក់ស្រួល ទាំងទ្រព្យកើនរាល់ថ្ងៃ។",
+      "sfx": "Selfie camera click, heavy ominous chain creak, soft peaceful night cricket and chime",
+      "bgm": "Contrasting moody suspense swell alternating with gentle lullaby pad",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same two young Cambodian men (Friend A: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers; Friend B: textured swept short black hair, thin dark-brown rounded glasses resting neatly on his bedside nightstand, warm light-brown skin tone, sage-green short-sleeve overshirt or simple cream sleep tee), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 horizontal split-screen X-ray comparison divided cleanly across the middle by a dark-brown line. TOP HALF (cool dim slate-purple evening background): Friend A forces a glittering wide smile holding up his glowing smartphone for a selfie in front of him, while a translucent glowing cyan X-ray cutaway behind his back exposes blue sweat drops rolling down his temple as massive heavy grey iron debt chains and glowing red blank installment bill envelopes weigh down his hunched shoulders. BOTTOM HALF (peaceful starry deep-teal bedroom with warm emerald nightlight): Friend B sleeps soundly with a serene smile tucked under a soft cozy blanket while his glowing emerald-green money tree beside the bed grows tall and lush with radiant golden coin leaves. Generous open space at top and bottom for captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Expressive 2D X-ray contrast animation. Top half: Friend A holds a stiff smiling selfie pose as his phone flashes while behind his back heavy dark iron chains rattle heavier, red blank bill envelopes stack up, and a blue sweat drop slides down his temple. Bottom half: Friend B breathes gently in peaceful sleep as his glowing emerald money tree sways softly and grows taller with twinkling golden sparkles, no text."
+    },
+    {
+      "id": "05_emergency_storm",
+      "file": "scene_05_emergency_storm.jpg",
+      "status": "pending",
+      "start": 31,
+      "end": 39,
+      "khmer_text": [
+        "ពេលមានបញ្ហាបន្ទាន់កើតឡើង... ⛈️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.25,
+      "vo_text": "បីឆ្នាំក្រោយមក ព្យុះបញ្ហាបន្ទាន់ក៏បក់មកដល់ ទាំងជំងឺ ឬបាត់បង់ការងារ។ សម្បកក្រៅហ៊ឺហាក៏បែកខ្ទេច លិចក្រោមគំនរបំណុល!",
+      "sfx": "Sharp thunderclap BOOM, glass-facade shatter crack, pouring storm rain, heavy clanging chains",
+      "bgm": "Sudden tense dramatic low strings and thunderous percussion hit",
+      "image_prompt": "Use the attached Male v1 character reference sheet to keep the EXACT same young Cambodian man (Friend A: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 dramatic stormy dark slate-navy background. Overhead, a gigantic swirling charcoal-black thundercloud unleashes jagged bright yellow-red lightning bolts alongside glowing red emergency icons (a clean red medical-cross icon and a cracked briefcase icon, pure graphic icons only). Torrential slanted rain pours down across the scene. In the lower center, Friend A's glossy golden façade shell—cracked dark sunglasses, soggy collapsed blank shopping bags, and shattered fake sparkle shards—breaks apart around him as he drops to his knees looking panicked and overwhelmed, dragged downward by huge heavy dark-iron debt chains and swirling red blank bill envelopes. Generous open space at top and bottom for bold alert captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Dramatic high-impact 2D storm animation. Sudden bright yellow-red lightning bolts strike down from the swirling thundercloud with a crisp screen shake; pouring rain slashes diagonally as Friend A's flashy sunglasses and shopping bags crack apart in comic shards while giant dark iron chains pull heavier around his shoulders, no text."
+    },
+    {
+      "id": "06_calm_shelter",
+      "file": "scene_06_calm_shelter.jpg",
+      "status": "pending",
+      "start": 39,
+      "end": 46,
+      "khmer_text": [
+        "អ្នកមានពិតប្រាកដ មានខែលការពារជីវិត 🛡️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "តែក្រោមព្យុះភ្លៀងតែមួយ អ្នកទីពីរនៅស្ងប់ស្ងាត់ និងសុវត្ថិភាព ព្រោះប្រាក់សន្សំជាខែលការពារជីវិតដ៏រឹងមាំ។",
+      "sfx": "Muffled rain pattering safely on canopy leaves, gentle protective shield hum, warm tea steam whoosh",
+      "bgm": "Storm tension softens immediately into reassuring warm piano and strings",
+      "image_prompt": "Use the attached Male v2 character reference sheet to keep the EXACT same young Cambodian man (Friend B: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 striking shelter-in-the-storm scene. Across the upper and outer edges, the exact same dark stormy sky and pouring diagonal rain rage on, but the center glows with warm golden-emerald sanctuary light. Standing tall and unshakeable is Friend B's gigantic fully grown lush emerald-green savings-and-investment tree studded with glowing golden coin fruits, wrapped in a subtle translucent glowing emerald shield-dome aura that deflects raindrops cleanly away. Underneath the thick dry leafy canopy, Friend B sits completely calm, dry, and peaceful on a cozy wooden bench sipping a steaming warm mug of tea with a gentle relieved smile. Generous open space at top and bottom for captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Reassuring heartwarming 2D animation. Heavy diagonal storm rain pours around the outer frame and bounces harmlessly off the glowing translucent emerald shield dome above the huge leafy tree canopy; underneath, warm golden light glows steadily as Friend B calmly sips his steaming cup of tea with relaxed blinking eyes, no text."
+    },
+    {
+      "id": "07_lesson_shift",
+      "file": "scene_07_lesson_shift.jpg",
+      "status": "pending",
+      "start": 46,
+      "end": 54,
+      "khmer_text": [
+        "លុយដែលអ្នកចាយ គឺលុយដែលបាត់ទៅ"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "កុំភ្លេចណា! របស់ថ្លៃៗដែលអ្នកចាយអួតគេ គឺជាលុយដែលបាត់ទៅហើយ មិនមែនជាទ្រព្យដែលនៅក្នុងដៃអ្នកទេ។",
+      "sfx": "Bright lightbulb DING, clean wooden scale tilt creak, solid heavy golden brick thud",
+      "bgm": "Clear uplifting acoustic guitar melody kicks in cleanly",
+      "image_prompt": "Use the attached Male v1 character reference sheet to keep the EXACT same young Cambodian man (Friend A: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers, crisp dark-brown 2D flat vector outlines, flat cel shading in modern DEMIC motion-graphics style). Vertical 9:16 crisp bright warm cream-and-soft-gold turning-point graphic background. Standing thoughtfully in the lower-left center, Friend A lowers and removes his flashy dark tinted sunglasses with a clear-eyed humble realization expression as a glowing golden cartoon lightbulb shines brightly above his head. Floating large and clear in the center of the frame is a sleek flat-vector golden balance scale tipped decisively to the right: on the raised light left pan sits a flashy shiny ribboned luxury gift box with its lid popped open revealing it is completely hollow and empty; on the heavy grounded right pan sits a solid gleaming golden bullion brick stamped with a simple green leaf emblem weighing the scale firmly down. Generous open space at top and bottom for captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Clean insightful 2D motion-graphics animation. Friend A gently removes his dark sunglasses as the glowing yellow lightbulb pops brightly above his head; the golden balance scale tips decisively downward on the right under the heavy gleaming golden brick while the hollow flashy gift box bounces lightly up on the empty left pan, no text."
+    },
+    {
+      "id": "08_quiet_wealth",
+      "file": "scene_08_quiet_wealth.jpg",
+      "status": "pending",
+      "start": 54,
+      "end": 63,
+      "khmer_text": [
+        "លុយដែលអ្នកសល់ ទើបជាទ្រព្យពិតប្រាកដ ✨"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ទ្រព្យសម្បត្តិពិតប្រាកដ គឺជាលុយដែលអ្នកសល់ និងវិនិយោគទុក។ រស់នៅសាមញ្ញ គ្មានបំណុល ចិត្តស្ងប់សុខ នោះហើយជាអ្នកមានពិតប្រាកដ។",
+      "sfx": "Cheerful coin drop chimes, gentle blooming sparkle swell, happy warm birdsong",
+      "bgm": "Warm triumphant feel-good acoustic lo-fi melody swells brightly",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same two young Cambodian men (Friend A on the left: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers, wearing no sunglasses and beaming with a genuine relaxed smile; Friend B on the right: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 radiant sunny pastel-gold and fresh mint-green outdoor park scene with soft sunlit clouds. Completely free of any debt chains, both friends stand happily side-by-side holding simple unbranded everyday drinks as they smile proudly beside two glowing translucent glass savings vaults growing vibrant lush emerald-green money trees laden with shimmering golden coin leaves. Warm sunlight rays and gentle golden sparkles float peacefully through the air. Generous open space at top and bottom for captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Warm inspiring 2D storytelling animation. Both friends smile genuinely and clink their simple drinks cheerfully beside their two glowing glass vaults; lush emerald money trees sway gracefully in the sunny breeze as golden coin leaves shimmer and soft warm sparkles drift upward across the bright mint-gold sky, no text."
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 63,
+      "end": 70,
+      "khmer_text": [
+        "កុំក្រដោយសារចង់ឱ្យគេមើលថាមាន 💡",
+        "អ្នកជ្រើសរើសបែប A ឬ បែប B? Comment 👇"
+      ],
+      "badge_positions": [
+        [540, 360],
+        [540, 540]
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.15,
+      "vo_text": "កុំក្រដោយសារចង់ឱ្យគេមើលថាមាន។ តើអ្នកជ្រើសរើសបែបអេ ឬបែបប៊ី? ខំមិនប្រាប់ផងណា!",
+      "sfx": "Soft double pop for takeaway captions, warm resolving chime",
+      "bgm": "Warm resolving acoustic melody fades smoothly out",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same two young Cambodian men (Friend A on the left: neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers; Friend B on the right: textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines, and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 clean minimal airy pastel mint-white background with a HUGE clear completely open uncluttered upper half reserved for bold Khmer takeaway captions. Positioned neatly in the lower half, Friend A and Friend B stand side-by-side smiling warmly and giving friendly confident thumbs-up gestures next to a radiant glowing emerald-green money tree sprouting shimmering golden coin leaves and gentle floating golden sparkles. Balanced airy vertical Reels outro layout. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Gentle loopable 2D outro animation. In the lower half of the clean mint-white frame, both smiling friends blink warmly and give friendly bouncy thumbs-up gestures beside the gently swaying emerald money tree as soft golden sparkles drift upward, calm steady camera hold for clear caption readability, no text."
+    }
+  ]
+}
