@@ -44,6 +44,9 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 ├── tech/                            # Niche 2: Mobile Development (Flutter, React Native, iOS, Android)
 │   ├── reels/                       # 9:16 Short-Form Tech Reels (1080×1920)
 │   │   ├── season_1/
+│   │   │   ├── _core/               # Shared 9:16 engine (blur-reveal, strikethrough/checkbox, themes, audio, thumbs)
+│   │   │   ├── build_all.py         # Single-load batch builder for Season 1 Tech Reels
+│   │   │   └── topic2/ … topic10/   # All 9 Tech Season 1 Reels (matching YouTube order & voices)
 │   │   └── season_2/
 │   └── youtube/                     # 16:9 Long-Form Tech YouTube Series (1920×1080)
 │       ├── season_1/
@@ -82,7 +85,26 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 
 ---
 
-### 2. Personal — Reels (`1080×1920`, `9:16`)
+### 2. Tech — Reels (`1080×1920`, `9:16`)
+
+#### Season 1 (`tech/reels/season_1/`)
+Mirrors all 9 Tech YouTube Season 1 episodes (`topic2`–`topic10`) with matching topics, voices, and distinct visual themes, adapted strictly for the vertical Reels Safe Area (`X: 84..948`, `Y: 216..1580`), `1080×1920` `2027`-badged vertical thumbnails, progressive **Gaussian blur-reveal** on not-yet-described sections, randomized **animated strike-through / emerald checkbox (`✓`)** checklist completions, and **ordered next-episode outros** (`#2 → #3 → … → #10 → Season 2 #11`).
+
+| Episode | Folder | Voice Sample(s) | Checklist Styles | Next Episode Teased |
+| :--- | :--- | :--- | :--- | :--- |
+| **EP 02** | `topic2/` | `chavchet_male` | `checkbox`, `checkbox` | EP 03 ($100 Android Lag) |
+| **EP 03** | `topic3/` | `khunneary_female` + `chavchet_male` | `checkbox`, `strikethrough` | EP 04 (KHQR Under The Hood) |
+| **EP 04** | `topic4/` | `cg_voice_sample` | `checkbox`, `strikethrough` | EP 05 (5 Interview Mistakes) |
+| **EP 05** | `topic5/` | `mom_female_old` + `angry_male_old` | `strikethrough`, `checkbox` | EP 06 (iOS Without \$2K Mac) |
+| **EP 06** | `topic6/` | `chavchet_male` + `khunneary_female` | `checkbox`, `strikethrough` | EP 07 (Stop Todo Apps) |
+| **EP 07** | `topic7/` | `khunneary_female` | `strikethrough`, `strikethrough` | EP 08 (Store Rejections Top 7) |
+| **EP 08** | `topic8/` | `4T5_Male` | `checkbox`, `checkbox` | EP 09 (State Management) |
+| **EP 09** | `topic9/` | `tena_male` + `pu_nouy_male` | `checkbox`, `strikethrough` | EP 10 (AI Coding 10X) |
+| **EP 10** | `topic10/` | `sdach_game_male` | `strikethrough`, `strikethrough` | Season 2 EP 11 (Offline-First) |
+
+---
+
+### 3. Personal — Reels (`1080×1920`, `9:16`)
 
 #### Season 1 (`personal/reels/season_1/`)
 | Episode | Folder | Title (Khmer / English) | Pipeline |
@@ -157,6 +179,19 @@ EP=tech/youtube/season_1/topic10
 ```
 
 *(Older Season 1 episodes such as `topic2`–`topic7` use topic-prefixed script filenames—check the `README.md` inside each episode folder for its exact commands.)*
+
+### Re-rendering a Tech Reel (`1080×1920`)
+Run any single episode standalone, or rebuild the entire season in one model load:
+```bash
+# Single episode (e.g. topic9)
+EP=tech/reels/season_1/topic9
+.venv/bin/python "$EP/generate_vo.py"
+.venv/bin/python "$EP/generate_thumbnail.py"
+.venv/bin/python "$EP/render_1080p.py"
+
+# Or batch-build all Season 1 Tech Reels (topic2..topic10)
+.venv/bin/python tech/reels/season_1/build_all.py
+```
 
 ### Re-rendering a Personal Reel (`1080×1920`)
 Example for `personal/reels/season_1/topic1/`:
