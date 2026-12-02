@@ -41,6 +41,8 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │   │   └── season_2/                # Upcoming Personal Reels Season 2
 │   └── youtube/                     # 16:9 Long-Form Videos (1920×1080)
 │       ├── season_1/
+│       │   ├── topic1/              # Ep 1: ដើមខែសេដ្ឋី ចុងខែមីកញ្ចប់ (50/30/20 Personal Finance, 1080p)
+│       │   └── topic2/              # Ep 2: អង្គុយជិតគ្នា តែចិត្តនៅឆ្ងាយ (Phubbing & Emotional Presence, 1080p)
 │       └── season_2/
 ├── tech/                            # Niche 2: Mobile Development (Flutter, React Native, iOS, Android)
 │   ├── reels/                       # 9:16 Short-Form Tech Reels (1080×1920)
@@ -89,7 +91,7 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 ### 2. Tech — Reels (`1080×1920`, `9:16`)
 
 #### Season 1 (`tech/reels/season_1/`)
-Mirrors all 9 Tech YouTube Season 1 episodes (`topic2`–`topic10`) with matching topics, voices, and distinct visual themes, adapted strictly for the vertical Reels Safe Area (`X: 84..948`, `Y: 216..1580`), `1080×1920` `2027`-badged vertical thumbnails, progressive **Gaussian blur-reveal** on not-yet-described sections, randomized **animated strike-through / emerald checkbox (`✓`)** checklist completions, and **ordered next-episode outros** (`#2 → #3 → … → #10 → Season 2 #11`).
+Mirrors all 9 Tech YouTube Season 1 episodes (`topic2`–`topic10`) with matching topics, voices, and distinct visual themes, adapted strictly for the vertical Reels Safe Area (`X: 84..948`, `Y: 216..1580`), `1080×1920` `2027`-badged vertical thumbnails, progressive **Gaussian blur-reveal** on not-yet-described sections, randomized **animated strike-through / emerald checkbox (`✓`)** checklist completions, and **ordered next-episode outros** (`#2 → #3 → … → #10 → Season 2 #11`). Ready-to-post titles, descriptions, hashtags, and YouTube Shorts tags are documented in [`tech/reels/season_1/REELS_METADATA.md`](tech/reels/season_1/REELS_METADATA.md).
 
 | Episode | Folder | Voice Sample(s) | Checklist Styles | Next Episode Teased |
 | :--- | :--- | :--- | :--- | :--- |
@@ -105,7 +107,17 @@ Mirrors all 9 Tech YouTube Season 1 episodes (`topic2`–`topic10`) with matchin
 
 ---
 
-### 3. Personal — Reels (`1080×1920`, `9:16`)
+### 3. Personal — YouTube (`1920×1080`, `16:9`)
+
+#### Season 1 (`personal/youtube/season_1/`)
+| Episode | Folder | Title (Khmer / English) | Visual Style / Engine | Voice Sample(s) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Topic #1** | `topic1/` | ដើមខែសេដ្ឋី ចុងខែមីកញ្ចប់! រូបមន្តគ្រប់គ្រងលុយ ៥០/៣០/២០ សម្រាប់អ្នកធ្វើការនៅកម្ពុជា (*Payday Rich, Month-End Noodles — 50/30/20 Finance System*, 5:26) | Warm Ivory Editorial Paper & Ledger Studio (`engine_finance.py`) | `chavchet_male` + `king_male` |
+| **Topic #2** | `topic2/` | អង្គុយជិតគ្នា តែចិត្តនៅឆ្ងាយ! របៀបស្តារក្តីស្រឡាញ់ឡើងវិញក្នុងសម័យទូរស័ព្ទ (*Sitting Close, Hearts Far Apart — Phubbing & Emotional Presence*, 5:11) | Warm Dusk Rose-Cream Cafe Editorial Studio (`engine_relationship.py`) | `chavchet_male` + `khunneary_female` |
+
+---
+
+### 4. Personal — Reels (`1080×1920`, `9:16`)
 
 #### Season 1 (`personal/reels/season_1/`)
 | Episode | Folder | Title (Khmer / English) | Pipeline |
