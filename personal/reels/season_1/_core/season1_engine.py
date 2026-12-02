@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import platform
+import re
 import shutil
 import subprocess
 import tempfile
@@ -33,6 +34,7 @@ HF_MLX_REPO_ID = "mlx-community/VoxCPM2-8bit"
 SEASON_DIR = Path(__file__).resolve().parents[1]   # personal/reels/season_1
 ROOT_DIR = Path(__file__).resolve().parents[4]     # VideoCode workspace root
 KHMER_RENDER_BIN = ROOT_DIR / "bin" / "khmer_text_render"
+KHMER_RENDER_FLEX_BIN = ROOT_DIR / "bin" / "khmer_text_render_flex"
 FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
 
 
@@ -229,6 +231,7 @@ def generate_topic_vo(topic_num: int) -> int:
     sf.write(str(vo_timeline_path), timeline, samplerate=sr, subtype="PCM_16")
     timing_report_path.write_text(json.dumps(timings, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"[DONE] Topic {topic_num} Khmer VO saved -> {vo_timeline_path} ({total_dur:.1f}s @ {sr}Hz)")
+    generate_topic_subtitles(topic_num)
     return sr
 
 
@@ -476,6 +479,10 @@ def render_topic_reel(topic_num: int) -> None:
     out_dir = ep_dir / "output"
     scene_dir = ep_dir / f"topic{topic_num}_scenes"
     clips_dir = scene_dir / "clips"
+    if not clips_dir.exists() or not any(clips_dir.glob("*.mp4")):
+        alt_clips_dir = ep_dir / "clips"
+        if alt_clips_dir.exists() and any(alt_clips_dir.glob("*.mp4")):
+            clips_dir = alt_clips_dir
     text_cache_dir = out_dir / f"topic{topic_num}_text_pngs"
     vo_path = out_dir / f"topic{topic_num}_vo_khmer.wav"
     out_video = out_dir / f"topic{topic_num}_reel_final.mp4"
@@ -579,3 +586,537 @@ def render_topic_reel(topic_num: int) -> None:
             raise RuntimeError(f"FFmpeg failed during Topic {topic_num} reel render")
 
     print(f"[DONE] Combined all {len(scenes)} Topic {topic_num} clips into: {out_video}")
+    generate_topic_publishing_kit(topic_num)
+
+
+# ==================== PUBLISHING KIT (THUMBNAIL, SUBTITLES, METADATA) ====================
+
+def _split_title_km_en(raw_title: str) -> Tuple[str, str]:
+    m = re.match(r"^(.*?)\s*\(([^()]+)\)\s*$", raw_title.strip())
+    if m:
+        return m.group(1).strip(), m.group(2).strip()
+    return raw_title.strip(), ""
+
+
+def _fmt_srt_time(seconds: float) -> str:
+    ms_total = max(0, int(round(seconds * 1000)))
+    hrs, rem = divmod(ms_total, 3_600_000)
+    mins, rem = divmod(rem, 60_000)
+    secs, ms = divmod(rem, 1000)
+    return f"{hrs:02d}:{mins:02d}:{secs:02d},{ms:03d}"
+
+
+def _fmt_mmss(seconds: float) -> str:
+    sec_i = max(0, int(round(seconds)))
+    return f"{sec_i // 60:02d}:{sec_i % 60:02d}"
+
+
+def _split_khmer_sentences(text: str) -> List[str]:
+    cleaned = re.sub(r"\s+", " ", text.strip())
+    if not cleaned:
+        return []
+    parts = [p.strip() for p in re.split(r"(?<=[។!?])\s+", cleaned) if p.strip()]
+    if len(parts) <= 1:
+        return [cleaned]
+    merged: List[str] = []
+    for p in parts:
+        if merged and len(merged[-1]) < 22:
+            merged[-1] = f"{merged[-1]} {p}"
+        else:
+            merged.append(p)
+    return merged
+
+
+def generate_topic_subtitles(topic_num: int) -> Path:
+    ep_dir = topic_dir(topic_num)
+    out_dir = ep_dir / "output"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    srt_path = out_dir / f"topic{topic_num}_subtitles.srt"
+    timing_report_path = out_dir / f"topic{topic_num}_vo_timings.json"
+
+    cues: List[Tuple[float, float, str]] = []
+    if timing_report_path.exists():
+        timings = json.loads(timing_report_path.read_text(encoding="utf-8"))
+        for t in timings:
+            start_s = float(t["slot_start"]) + float(t.get("lead_in", 0.0))
+            end_s = min(float(t["slot_end"]), start_s + float(t["fitted_sec"]))
+            if end_s <= start_s:
+                end_s = float(t["slot_end"])
+            cues.append((start_s, end_s, str(t["text"])))
+    else:
+        manifest = load_manifest(topic_num)
+        for s in manifest["scenes"]:
+            start_s = float(s["start"]) + float(s.get("vo_lead_in", 0.15))
+            end_s = max(start_s + 0.5, float(s["end"]) - 0.15)
+            cues.append((start_s, end_s, str(s.get("vo_text", ""))))
+
+    blocks: List[str] = []
+    cue_idx = 1
+    for start_s, end_s, text in cues:
+        sents = _split_khmer_sentences(text)
+        if not sents:
+            continue
+        if len(sents) == 1:
+            blocks.append(f"{cue_idx}\n{_fmt_srt_time(start_s)} --> {_fmt_srt_time(end_s)}\n{sents[0]}\n")
+            cue_idx += 1
+        else:
+            total_chars = sum(max(1, len(x)) for x in sents)
+            dur = max(0.4, end_s - start_s)
+            cur = start_s
+            for i, sent in enumerate(sents):
+                seg_dur = dur * (max(1, len(sent)) / total_chars)
+                nxt = end_s if i == len(sents) - 1 else min(end_s, cur + seg_dur)
+                blocks.append(f"{cue_idx}\n{_fmt_srt_time(cur)} --> {_fmt_srt_time(nxt)}\n{sent}\n")
+                cue_idx += 1
+                cur = nxt
+
+    srt_path.write_text("\n".join(blocks), encoding="utf-8")
+    print(f"[DONE] Topic {topic_num} subtitles saved -> {srt_path} ({cue_idx - 1} cues)")
+    return srt_path
+
+
+def _render_khmer_flex(
+    text: str,
+    cache_dir: Path,
+    cache_name: str,
+    font_size: int = 54,
+    max_width: int = 960,
+    hex_color: str = "FFFFFF",
+    align: str = "center",
+    shadow: int = 1,
+    font_name: str = "Battambang-Black",
+    stroke_width: float = 0.0,
+    stroke_hex: str = "14161E",
+) -> Image.Image:
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    out_png = cache_dir / f"{cache_name}.png"
+    if KHMER_RENDER_FLEX_BIN.exists():
+        cmd = [
+            str(KHMER_RENDER_FLEX_BIN),
+            text,
+            str(font_size),
+            str(max_width),
+            hex_color.lstrip("#"),
+            str(out_png),
+            align,
+            str(shadow),
+            font_name,
+        ]
+        if stroke_width > 0:
+            cmd.extend([f"{stroke_width:.1f}", stroke_hex.lstrip("#")])
+        subprocess.check_call(cmd, stdout=subprocess.DEVNULL)
+    else:
+        subprocess.check_call(
+            [str(KHMER_RENDER_BIN), text, str(font_size), str(max_width), hex_color.lstrip("#"), str(out_png)],
+            stdout=subprocess.DEVNULL,
+        )
+    im = Image.open(out_png).convert("RGBA")
+    bbox = im.getbbox()
+    if bbox:
+        pad = 6
+        x0 = max(0, bbox[0] - pad)
+        y0 = max(0, bbox[1] - pad)
+        x1 = min(im.width, bbox[2] + pad)
+        y1 = min(im.height, bbox[3] + pad)
+        im = im.crop((x0, y0, x1, y1))
+    return im
+
+
+def _category_khmer_label(category: str) -> str:
+    low = category.lower()
+    if "financ" in low or "money" in low:
+        return "ហិរញ្ញវត្ថុ"
+    if "couple" in low or "relation" in low or "love" in low:
+        return "ទំនាក់ទំនង"
+    if "family" in low or "filial" in low:
+        return "គ្រួសារ និងជីវិត"
+    return "អភិវឌ្ឍខ្លួន"
+
+
+def generate_topic_thumbnail(topic_num: int) -> Path:
+    ep_dir = topic_dir(topic_num)
+    out_dir = ep_dir / "output"
+    scene_dir = ep_dir / f"topic{topic_num}_scenes"
+    cache_dir = out_dir / f"topic{topic_num}_thumb_cache"
+    out_thumb = out_dir / f"topic{topic_num}_thumbnail.png"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    manifest = load_manifest(topic_num)
+    scenes = manifest["scenes"]
+    hook_scene = scenes[0]
+    hook_img_path = scene_dir / hook_scene["file"]
+    if not hook_img_path.exists():
+        raise FileNotFoundError(f"Hook artwork not found for thumbnail: {hook_img_path}")
+
+    bgr = cv2.imread(str(hook_img_path))
+    if bgr is None:
+        raise RuntimeError(f"Could not read hook image: {hook_img_path}")
+    rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+    sh, sw = rgb.shape[:2]
+    sc = max(W / sw, H / sh)
+    nw, nh = int(round(sw * sc)), int(round(sh * sc))
+    resized = cv2.resize(rgb, (nw, nh), interpolation=cv2.INTER_LANCZOS4)
+    x0, y0 = (nw - W) // 2, (nh - H) // 2
+    base_rgb = resized[y0 : y0 + H, x0 : x0 + W].astype(np.float32)
+
+    # Subtle top & bottom dark scrims for strong cover readability
+    yy = np.linspace(0.0, 1.0, H, dtype=np.float32)[:, None, None]
+    top_scrim = np.clip((0.18 - yy) / 0.18, 0.0, 1.0) ** 1.4 * 0.48
+    bot_scrim = np.clip((yy - 0.80) / 0.20, 0.0, 1.0) ** 1.4 * 0.62
+    darken = np.clip(top_scrim + bot_scrim, 0.0, 0.70)
+    base_rgb = base_rgb * (1.0 - darken)
+    canvas = Image.fromarray(np.clip(base_rgb, 0, 255).astype(np.uint8), mode="RGB").convert("RGBA")
+    draw = ImageDraw.Draw(canvas)
+
+    theme = manifest.get("badge_theme", {})
+    default_bg = tuple(int(c) for c in theme.get("default_bg", [24, 24, 34, 235]))
+    warm_bg = tuple(int(c) for c in theme.get("warm_bg", [22, 92, 66, 240]))
+    pill_bg = (default_bg[0], default_bg[1], default_bg[2], 238)
+    cat_bg = (warm_bg[0], warm_bg[1], warm_bg[2], 242)
+
+    title_km, title_en = _split_title_km_en(str(manifest.get("title", f"Topic {topic_num}")))
+    cat_km = _category_khmer_label(str(manifest.get("category", "")))
+
+    # Top episode & category pills
+    ep_txt = _render_khmer_flex(
+        f"SEASON 1 • EP {topic_num:02d}",
+        cache_dir,
+        "pill_ep",
+        font_size=28,
+        max_width=460,
+        hex_color="FFE854",
+        shadow=0,
+        font_name="Battambang-Black",
+    )
+    cat_txt = _render_khmer_flex(
+        cat_km,
+        cache_dir,
+        "pill_cat",
+        font_size=28,
+        max_width=420,
+        hex_color="FFFFFF",
+        shadow=0,
+        font_name="Battambang-Bold",
+    )
+
+    pad_x, pad_y = 32, 16
+    ew, eh = ep_txt.width + pad_x * 2, ep_txt.height + pad_y * 2
+    cw, ch = cat_txt.width + pad_x * 2, max(eh, cat_txt.height + pad_y * 2)
+    eh = ch
+    gap = 18
+    total_w = ew + gap + cw
+    px0 = (W - total_w) // 2
+
+    is_horizontal_split = "horizontal split-screen" in str(hook_scene.get("image_prompt", "")).lower()
+    py0 = 44 if is_horizontal_split else 210
+
+    draw.rounded_rectangle([px0, py0, px0 + ew, py0 + eh], radius=eh // 2, fill=pill_bg, outline=(255, 232, 84, 240), width=3)
+    canvas.alpha_composite(ep_txt, (px0 + (ew - ep_txt.width) // 2, py0 + (eh - ep_txt.height) // 2))
+    cx0 = px0 + ew + gap
+    draw.rounded_rectangle([cx0, py0, cx0 + cw, py0 + ch], radius=ch // 2, fill=cat_bg, outline=(255, 255, 255, 190), width=3)
+    canvas.alpha_composite(cat_txt, (cx0 + (cw - cat_txt.width) // 2, py0 + (ch - cat_txt.height) // 2))
+
+    # Headline layout: compact center banner on split-screen divider, or top-safe hero card on full-frame scenes
+    if is_horizontal_split and " vs " in title_km.lower():
+        parts = re.split(r"\s+vs\s+", title_km, maxsplit=1, flags=re.IGNORECASE)
+        line1_txt = parts[0].strip()
+        line2_txt = f"VS {parts[1].strip()}"
+        im1 = _render_khmer_flex(
+            line1_txt,
+            cache_dir,
+            "title_l1",
+            font_size=56,
+            max_width=920,
+            hex_color="FFE854",
+            shadow=1,
+            font_name="Battambang-Black",
+        )
+        im2 = _render_khmer_flex(
+            line2_txt,
+            cache_dir,
+            "title_l2",
+            font_size=54,
+            max_width=920,
+            hex_color="FFFFFF",
+            shadow=1,
+            font_name="Battambang-Black",
+        )
+        line_gap = 12
+        pad_bx, pad_by = 48, 22
+        card_w = min(W - 64, max(im1.width, im2.width) + pad_bx * 2)
+        card_h = im1.height + im2.height + line_gap + pad_by * 2
+        bx0 = (W - card_w) // 2
+        # Anchor right across the split seam (~Y=925) so neither top nor bottom character's face is covered
+        by0 = 925 - (card_h // 2)
+        draw.rounded_rectangle([bx0 + 6, by0 + 10, bx0 + card_w + 6, by0 + card_h + 10], radius=30, fill=(8, 8, 16, 175))
+        draw.rounded_rectangle([bx0, by0, bx0 + card_w, by0 + card_h], radius=30, fill=(22, 22, 34, 242), outline=(255, 232, 84, 255), width=5)
+        canvas.alpha_composite(im1, ((W - im1.width) // 2, by0 + pad_by))
+        canvas.alpha_composite(im2, ((W - im2.width) // 2, by0 + pad_by + im1.height + line_gap))
+    else:
+        im_title = _render_khmer_flex(
+            title_km,
+            cache_dir,
+            "title_main",
+            font_size=60 if len(title_km) <= 28 else 52,
+            max_width=900,
+            hex_color="FFE854",
+            shadow=1,
+            font_name="Battambang-Black",
+        )
+        card_w = min(W - 72, im_title.width + 80)
+        card_h = im_title.height + 44
+        bx0 = (W - card_w) // 2
+        by0 = (925 - card_h // 2) if is_horizontal_split else (py0 + eh + 24)
+        draw.rounded_rectangle([bx0 + 6, by0 + 10, bx0 + card_w + 6, by0 + card_h + 10], radius=30, fill=(8, 8, 16, 165))
+        draw.rounded_rectangle([bx0, by0, bx0 + card_w, by0 + card_h], radius=30, fill=(22, 22, 34, 238), outline=(255, 232, 84, 250), width=5)
+        canvas.alpha_composite(im_title, ((W - im_title.width) // 2, by0 + (card_h - im_title.height) // 2))
+
+    # Bottom clean subtitle / English hook strip
+    footer_label = title_en if title_en else (hook_scene.get("khmer_text", [""])[-1] or "")
+    if footer_label:
+        foot_im = _render_khmer_flex(
+            footer_label,
+            cache_dir,
+            "thumb_footer",
+            font_size=34 if len(footer_label) <= 38 else 28,
+            max_width=920,
+            hex_color="FFFFFF",
+            shadow=1,
+            font_name="Battambang-Bold",
+        )
+        fw, fh = min(W - 88, foot_im.width + 64), foot_im.height + 28
+        fx0 = (W - fw) // 2
+        fy0 = 1790 if is_horizontal_split else 1660
+        draw.rounded_rectangle([fx0, fy0, fx0 + fw, fy0 + fh], radius=fh // 2, fill=(20, 22, 32, 230), outline=(255, 255, 255, 140), width=3)
+        canvas.alpha_composite(foot_im, ((W - foot_im.width) // 2, fy0 + (fh - foot_im.height) // 2))
+
+    canvas.convert("RGB").save(str(out_thumb), format="PNG", optimize=True)
+    print(f"[DONE] Topic {topic_num} thumbnail saved -> {out_thumb} ({W}x{H})")
+    return out_thumb
+
+
+def _default_tags_for_category(category: str, title_km: str, title_en: str) -> Tuple[List[str], List[str]]:
+    low = category.lower()
+    if "financ" in low or "money" in low:
+        hashtags = [
+            "#ហិរញ្ញវត្ថុផ្ទាល់ខ្លួន",
+            "#អ្នកមានពិតប្រាកដ",
+            "#សន្សំលុយ",
+            "#គ្រប់គ្រងលុយ",
+            "#គំនិតអភិវឌ្ឍខ្លួន",
+            "#KhmerReels",
+            "#PersonalFinanceKhmer",
+            "#FinancialMindset",
+        ]
+        tags = [
+            title_km,
+            title_en,
+            "ហិរញ្ញវត្ថុផ្ទាល់ខ្លួន",
+            "វិធីសន្សំលុយ",
+            "គ្រប់គ្រងប្រាក់ខែ",
+            "អ្នកមានពិតប្រាកដ",
+            "សម្បកក្រៅអ្នកមាន",
+            "គំនិតអ្នកមាន",
+            "អប់រំហិរញ្ញវត្ថុ",
+            "Khmer Personal Finance",
+            "Looking Rich vs Being Rich",
+            "Khmer Motivation Reels",
+            "Cambodia Finance Tips",
+        ]
+    elif "couple" in low or "relation" in low or "love" in low:
+        hashtags = [
+            "#ទំនាក់ទំនងគូស្នេហ៍",
+            "#ស្នេហាពិត",
+            "#ជីវិតគូ",
+            "#ការយោគយល់គ្នា",
+            "#គំនិតជីវិត",
+            "#KhmerReels",
+            "#RelationshipAdviceKhmer",
+            "#HealthyLove",
+        ]
+        tags = [
+            title_km,
+            title_en,
+            "ទំនាក់ទំនងគូស្នេហ៍",
+            "ជីវិតគូ",
+            "ស្នេហាពិត",
+            "ការយោគយល់គ្នា",
+            "ដំណោះស្រាយគូស្នេហ៍",
+            "Khmer Relationship Advice",
+            "Khmer Motivation Reels",
+            "Cambodia Life Lessons",
+        ]
+    elif "family" in low or "filial" in low:
+        hashtags = [
+            "#គ្រួសារ",
+            "#កូនឆ្ងាយផ្ទះ",
+            "#កតញ្ញូ",
+            "#ជីវិតអ្នកធ្វើការ",
+            "#គំនិតជីវិត",
+            "#KhmerReels",
+            "#KhmerFamily",
+            "#LifeInCambodia",
+        ]
+        tags = [
+            title_km,
+            title_en,
+            "គ្រួសារ",
+            "កូនឆ្ងាយផ្ទះ",
+            "ជីវិតអ្នកធ្វើការ",
+            "ក្តីស្រឡាញ់គ្រួសារ",
+            "Khmer Family Story",
+            "Khmer Motivation Reels",
+            "Cambodia Life Lessons",
+        ]
+    else:
+        hashtags = [
+            "#អភិវឌ្ឍខ្លួន",
+            "#គំនិតជីវិត",
+            "#លើកទឹកចិត្ត",
+            "#ជីវិតប្រចាំថ្ងៃ",
+            "#ផ្លាស់ប្តូរខ្លួនឯង",
+            "#KhmerReels",
+            "#SelfImprovementKhmer",
+            "#MindsetCambodia",
+        ]
+        tags = [
+            title_km,
+            title_en,
+            "អភិវឌ្ឍខ្លួន",
+            "គំនិតជីវិត",
+            "ការលើកទឹកចិត្ត",
+            "ទម្លាប់ល្អ",
+            "Khmer Self Improvement",
+            "Khmer Motivation Reels",
+            "Cambodia Mindset",
+        ]
+    dedup_tags = [t.strip() for t in dict.fromkeys(tags) if t and t.strip()]
+    return hashtags, dedup_tags
+
+
+def generate_topic_metadata(topic_num: int) -> Path:
+    ep_dir = topic_dir(topic_num)
+    out_dir = ep_dir / "output"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    md_path = out_dir / f"topic{topic_num}_metadata.md"
+
+    manifest = load_manifest(topic_num)
+    meta = manifest.get("metadata", {})
+    raw_title = str(manifest.get("title", f"Topic {topic_num}"))
+    title_km, title_en = _split_title_km_en(raw_title)
+    category = str(manifest.get("category", "Self-Improvement"))
+    dur_s = int(round(float(manifest.get("duration_sec", 0))))
+    scenes = manifest["scenes"]
+
+    hook_vo = str(scenes[0].get("vo_text", "")).strip()
+    outro_vo = str(scenes[-1].get("vo_text", "")).strip()
+    outro_badges = scenes[-1].get("khmer_text", [])
+    cta_line = str(outro_badges[-1]).strip() if outro_badges else outro_vo
+    takeaway_line = str(outro_badges[0]).strip() if outro_badges else title_km
+
+    # Key insight sentences from middle & closing scenes
+    mid_summary_parts = [
+        str(s.get("vo_text", "")).strip()
+        for s in scenes[1:-1]
+        if str(s.get("vo_text", "")).strip()
+    ]
+    story_summary = " ".join(mid_summary_parts[:2])
+    closing_lesson = mid_summary_parts[-1] if len(mid_summary_parts) >= 3 else ""
+
+    default_hashtags, default_tags = _default_tags_for_category(category, title_km, title_en)
+    hashtags: List[str] = list(meta.get("hashtags", default_hashtags))
+    tags: List[str] = list(meta.get("tags", default_tags))
+
+    title_options: List[str] = list(
+        meta.get(
+            "title_options",
+            [
+                f"{title_km} 💡",
+                f"{takeaway_line}",
+                f"{title_km} | {title_en}" if title_en else title_km,
+            ],
+        )
+    )
+
+    chapter_lines: List[str] = []
+    for s in scenes:
+        ts = _fmt_mmss(float(s["start"]))
+        badge_list = s.get("khmer_text", [])
+        label = " ".join(str(x).strip() for x in badge_list if str(x).strip()) or str(s["id"])
+        chapter_lines.append(f"{ts} {label}")
+
+    custom_desc = meta.get("description")
+    if custom_desc:
+        description_block = str(custom_desc).strip()
+    else:
+        paragraphs = [
+            f"{hook_vo}",
+            "",
+            f"{story_summary}",
+        ]
+        if closing_lesson:
+            paragraphs.extend(["", f"✨ {closing_lesson}"])
+        paragraphs.extend(
+            [
+                "",
+                "📌 ខ្លឹមសារសង្ខេបតាមវិនាទី (Highlights):",
+                *chapter_lines,
+                "",
+                f"💬 {cta_line}",
+                f"❤️ កុំភ្លេចចុច Like, Save ទុកមើល និង Follow ដើម្បីតាមដានភាគបន្ទាប់ក្នុង Season 1!",
+                "",
+                " ".join(hashtags),
+            ]
+        )
+        description_block = "\n".join(paragraphs)
+
+    lines = [
+        f"# Personal Reels Season 1 — Topic #{topic_num} Publishing Metadata",
+        "",
+        "## Topic",
+        f"- **Episode:** Season 1 • Topic #{topic_num}",
+        f"- **Khmer Title:** {title_km}",
+        f"- **English Title:** {title_en or 'N/A'}",
+        f"- **Category:** {category}",
+        f"- **Format:** `1080×1920` (`9:16`, `24fps`, `{_fmt_mmss(dur_s)}`)",
+        "",
+        "### Title Options (Copy-Paste)",
+        *[f"{i}. `{opt}`" for i, opt in enumerate(title_options, start=1)],
+        "",
+        "---",
+        "",
+        "## Description (Copy-Paste)",
+        "",
+        "```text",
+        description_block,
+        "```",
+        "",
+        "---",
+        "",
+        "## Hashtags",
+        "",
+        "```text",
+        " ".join(hashtags),
+        "```",
+        "",
+        "---",
+        "",
+        "## Tags (YouTube Shorts / Reels / TikTok)",
+        "",
+        "```text",
+        ", ".join(tags),
+        "```",
+        "",
+    ]
+
+    md_path.write_text("\n".join(lines), encoding="utf-8")
+    print(f"[DONE] Topic {topic_num} metadata saved -> {md_path}")
+    return md_path
+
+
+def generate_topic_publishing_kit(topic_num: int) -> Dict[str, Path]:
+    return {
+        "thumbnail": generate_topic_thumbnail(topic_num),
+        "subtitles": generate_topic_subtitles(topic_num),
+        "metadata": generate_topic_metadata(topic_num),
+    }
