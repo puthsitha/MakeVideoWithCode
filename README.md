@@ -1,44 +1,118 @@
-# Khmer 9:16 Video Production Pipeline
+# Khmer Video Production Studio (`VideoCode`)
 
-An automated vertical (`1080x1920`, `9:16`) Khmer video production toolkit combining zero-shot Khmer voice cloning (VoxCPM2), procedural BGM & frame-synced SFX synthesis, native macOS Khmer typography rendering, procedural 2D/3D stick-character animation, AI Image-to-Video (I2V) batch generation, automated QA gating, and an interactive browser preview player.
+An automated Khmer-language video production workspace for both **short-form vertical Reels (`1080×1920`, `9:16`)** and **long-form landscape YouTube videos (`1920×1080`, `16:9`, `30 fps`)**.
+
+The studio combines:
+- **Zero-shot Khmer voice cloning** via local Apple Silicon MLX `VoxCPM2-8bit` (single-host and dual-host dialogues using samples in `assets/voices/`)
+- **Native macOS CoreText / AppKit Khmer typography rendering** (`bin/khmer_text_render` & `bin/khmer_text_render_flex` with `Battambang` / `Khmer MN`) for accurate Khmer shaping and subscripts
+- **Custom procedural animation engines** (whiteboard, stickman explainer, modern stickman documentary, 3D articulated mannequin diorama, Vox cut-paper editorial, under-the-hood ink diagrams, cartoon shorts, and I2V clip assembly)
+- **Procedural background music & Foley SFX** with automatic speech-synced ducking and `-16 LUFS` loudness mastering
+- **Automated thumbnails & external `subtitles.srt` generation**
 
 ---
 
-## Pipelines Included
+## Project Structure
 
-### 1. Filial Duty vs Your Own Dreams (*កាតព្វកិច្ចកូន ឬ ក្តីសុបិនខ្លួនឯង*)
-- **Format:** `1080x1920` (`9:16`), `30 fps`, `120.0s`
-- **Visuals:** Procedural draw-path motion graphics, 3D cel-shaded expressive stick characters (`stickman_3d.py`), animated stickers (`sticker_layer.py`), and kinetic Khmer typography.
-- **Audio:** Zero-shot Khmer narration (`VoxCPM2`), 3-act procedural BGM, and frame-synced emotion/UI SFX with automatic voice ducking.
-- **Preview & QA:** Synced `subtitles.srt`, browser studio player (`index.html`), and frame-by-frame QA gate (`qa_gate.py`).
+Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reels/` vs `youtube/`) → **season** (`season_1/`, `season_2/`) → **episode** (`topicN/`):
 
-### 2. Topic 1 Reel — Payday Rich, Month-End Noodles (*ដើមខែសេដ្ឋី ចុងខែមីកញ្ចប់*)
-- **Format:** `1080x1920` (`9:16`), `24 fps`, `75.0s` (13 scenes)
-- **Visuals:** Batch Image-to-Video (I2V) clip generation via Google Veo, fal.ai, or Runway (`generate_topic1_i2v.py`), plus a local 2D cartoon-physics fallback animator (`animate_topic1_scenes.py`).
-- **Audio:** Zero-shot Khmer voiceover cloned from `assets/chavchet_male.wav` (`topic1_generate_vo.py`), procedural BGM/SFX (`topic1_generate_audio.py`), and automatic ducking over native clip audio.
+```text
+.
+├── assets/
+│   ├── fonts/                       # Battambang-{Regular,Bold,Black}.ttf
+│   ├── logos/                       # Official tech PNG/SVG logos (Flutter, Dart, React, Swift, Android, Kotlin, TypeScript)
+│   └── voices/
+│       ├── fun/                     # Expressive & comedy voice samples (pu_nouy_male, sdach_game_male, kid_boy, ...)
+│       ├── singers/                 # Singer-style voice samples (4T5_Male, tena_male)
+│       └── stories/                 # Storytelling & narration voices (chavchet_male, khunneary_female, aba_male, ...)
+├── bin/                             # Compiled macOS Khmer text renderers (gitignored)
+│   ├── khmer_text_render
+│   └── khmer_text_render_flex
+├── tools/
+│   ├── render_khmer_text.swift      # Legacy AppKit Khmer caption renderer
+│   ├── render_khmer_text_flex.swift # Flexible CoreText Khmer PNG renderer (font, size, wrap, alignment, shadow)
+│   └── setup_env.sh                 # System dependency checker
+├── personal/                        # Niche 1: Self-Improvement, Motivation & Social Living
+│   ├── reels/                       # 9:16 Short-Form Vertical Videos (1080×1920)
+│   │   ├── season_1/
+│   │   │   ├── character_sheets/    # Character reference sheets for reels
+│   │   │   ├── topic0_filial_duty/  # Prototype 120s 9:16 procedural motion-graphics & QA pipeline
+│   │   │   ├── topic1/ … topic5/    # Khmer social-living & motivation reels + scene assets
+│   │   └── season_2/                # Upcoming Personal Reels Season 2
+│   └── youtube/                     # 16:9 Long-Form Videos (1920×1080)
+│       ├── season_1/
+│       └── season_2/
+├── tech/                            # Niche 2: Mobile Development (Flutter, React Native, iOS, Android)
+│   ├── reels/                       # 9:16 Short-Form Tech Reels (1080×1920)
+│   │   ├── season_1/
+│   │   └── season_2/
+│   └── youtube/                     # 16:9 Long-Form Tech YouTube Series (1920×1080)
+│       ├── season_1/
+│       │   └── topic2/ … topic10/   # Season 1 episodes (scripts, engines, episode READMEs)
+│       └── season_2/
+│           └── SEASON2_PLAN.md      # Season 2 Roadmap (Topics #11–#20)
+├── video-skill-links.txt            # Catalog of visual storytelling & video engine skills
+├── package.json                     # Node utility scripts
+├── .env.example                     # Optional API keys for cloud I2V generation
+└── .gitignore                       # Ignores secrets, .venv, bin/, output/, and rendered media
+```
+
+> **Note on `output/` folders:** Rendered videos, WAV audio stems, thumbnails, and frame caches are written inside each episode's local `output/` directory when you run its scripts, and are kept out of the clean repository (gitignored and safe to delete anytime to save disk space).
+
+---
+
+## Content Catalog
+
+### 1. Tech — YouTube (`1920×1080`, `16:9`)
+
+#### Season 1 (`tech/youtube/season_1/`)
+| Episode | Folder | Topic | Visual Style / Skill | Voice Sample(s) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Topic #2** | `topic2/` | បញ្ហាអក្សរខ្មែរដាច់ជើង & បាក់បន្ទាត់ក្នុង Mobile App | Clean Technical Diagram & Typography Demo | `chavchet_male` |
+| **Topic #3** | `topic3/` | Why Your App Runs Smooth on Your Phone, But Lags on a \$100 Android | Dual-Host Tech Performance Explainer | Dual-Host Khmer VO |
+| **Topic #4** | `topic4/` | Building a Real KHQR / Bank Payment Flow in Mobile Apps | `under-the-hood` (Cream Dot-Grid & Hand-Drawn Ink) | Narration VO |
+| **Topic #5** | `topic5/` | 5 Mistakes That Make Junior Mobile Devs Fail Technical Interviews | `vox-editorial` (Cut-Paper Archival Documentary) | Narration VO |
+| **Topic #6** | `topic6/` | Can You Become an iOS Developer in Cambodia Without a \$2,000 MacBook? | `memes-video-director` + `cartoon-shorts-skill` | `chavchet_male` + `khunneary_female` |
+| **Topic #7** | `topic7/` | Stop Building Todo Apps: Build This 1 Portfolio App to Get Hired | `whiteboard-video-skill` (Dry-Erase Whiteboard Studio) | `khunneary_female` |
+| **Topic #8** | `topic8/` | Google Play & App Store Rejected My App?! Top 7 Reasons Juniors Get Blocked | `stickman-animation-video-generator-prompt` (Warm Kraft Sketchbook) | `4T5_Male` |
+| **Topic #9** | `topic9/` | Stop Guessing State Management: BLoC vs Riverpod vs Zustand vs ViewModel | `modern-stickman-documentary-engine` (Midnight Obsidian-Emerald) | `tena_male` + `pu_nouy_male` |
+| **Topic #10** | `topic10/` | AI Coding (Cursor / Copilot / Gemini) Is Making Junior Mobile Devs Worse?! | `vidraft-3d-mannequin-documentary-video-engine` (3D Mannequin Diorama) | `sdach_game_male` |
+
+#### Season 2 (`tech/youtube/season_2/`)
+- Full 10-episode production roadmap (**Topics #11–#20**): see [`tech/youtube/season_2/SEASON2_PLAN.md`](tech/youtube/season_2/SEASON2_PLAN.md).
+
+---
+
+### 2. Personal — Reels (`1080×1920`, `9:16`)
+
+#### Season 1 (`personal/reels/season_1/`)
+| Episode | Folder | Title (Khmer / English) | Pipeline |
+| :--- | :--- | :--- | :--- |
+| **Topic #0** | `topic0_filial_duty/` | កាតព្វកិច្ចកូន ឬ ក្តីសុបិនខ្លួនឯង (*Filial Duty vs Your Own Dreams*, 120s) | Procedural 2.5D/3D stickman, BGM/SFX, `index.html` player & `qa_gate.py` |
+| **Topic #1** | `topic1/` | ដើមខែសេដ្ឋី ចុងខែមីកញ្ចប់ (*Payday Rich, Month-End Noodles*, 75s) | I2V (`Veo`/`fal.ai`/`Runway`) or local 2D animator + Khmer VO |
+| **Topic #2** | `topic2/` | អង្គុយជិតគ្នា តែចិត្តនៅឆ្ងាយ (*Sitting Close, Hearts Far Apart*, 72s) | Dual-voice Khmer VO + video clip reel assembler |
+| **Topic #3** | `topic3/` | លេងទូរស័ព្ទ ៥ នាទីសោះ... (*Just 5 Minutes on the Phone...*) | Single-voice Khmer VO + reel assembler |
+| **Topic #4** | `topic4/` | លុយតូចៗដែលស៊ីលុយធំ (*Small Expenses That Drain Big Money*) | Single-voice Khmer VO + reel assembler |
+| **Topic #5** | `topic5/` | ក្តីស្រឡាញ់មិនមែនទាល់តែរបស់ថ្លៃ (*Love Doesn't Have to Be Expensive*) | Dual-voice (`kid_boy` / `kid_girl`) Khmer VO + reel assembler |
 
 ---
 
 ## Prerequisites
 
-- **OS:** macOS (Apple Silicon recommended for MLX voice cloning and native AppKit Khmer text rendering; Linux/CUDA also supported for PyTorch `voxcpm`)
-- **System Tools:** `ffmpeg` / `ffprobe`, Node.js & `npm`, Python 3.10+, Swift compiler (`swiftc` on macOS for Khmer text rendering)
-- **Python Packages:** `numpy`, `scipy`, `soundfile`, `opencv-python`, `Pillow`, `requests`, `huggingface_hub`, plus either `mlx-audio` (Apple Silicon) or `voxcpm` + `torch` (CUDA)
+- **OS:** macOS (Apple Silicon recommended for MLX `VoxCPM2-8bit` voice cloning and native CoreText/AppKit Khmer text rendering)
+- **System Tools:** `ffmpeg` & `ffprobe`, Python `3.10+`, Swift compiler (`swiftc`), Node.js & `npm` (optional)
+- **Python Packages:** `numpy`, `scipy`, `soundfile`, `opencv-python`, `Pillow`, `requests`, `huggingface_hub`, and `mlx-audio` (Apple Silicon) or `voxcpm` + `torch` (CUDA)
 
 ---
 
 ## Setup
 
-### 1. Verify system dependencies
+### 1. Check system dependencies
 ```bash
-npm run check
-# or
-bash setup_env.sh
+bash tools/setup_env.sh
 ```
 
-### 2. Install Node & Python dependencies
+### 2. Create the Python virtual environment
 ```bash
-npm install
 python3 -m venv .venv
 source .venv/bin/activate
 pip install numpy scipy soundfile opencv-python Pillow requests huggingface_hub
@@ -48,117 +122,61 @@ pip install mlx-audio
 # pip install voxcpm torch
 ```
 
-### 3. Build the Khmer text renderer (macOS)
-Compiles `render_khmer_text.swift` into `bin/khmer_text_render` (uses `KhmerMN-Bold` / `KhmerSangamMN` via AppKit for accurate Khmer shaping and subscripts):
+### 3. Build the macOS Khmer text renderers
 ```bash
 mkdir -p bin
-swiftc render_khmer_text.swift -o bin/khmer_text_render
+swiftc tools/render_khmer_text.swift -o bin/khmer_text_render
+swiftc tools/render_khmer_text_flex.swift -o bin/khmer_text_render_flex
 ```
 
-### 4. Configure API keys (for Topic 1 I2V generation)
-Copy `.env.example` to `.env` and set **one** provider key:
+### 4. Configure optional API keys (for cloud I2V Reels)
+Only needed if generating new cloud Image-to-Video clips (e.g., `personal/reels/season_1/topic1/generate_topic1_i2v.py`):
 ```bash
 cp .env.example .env
 ```
-
-Supported providers in `.env`:
-| Variable | Provider |
-| :--- | :--- |
-| `GEMINI_API_KEY` | Google Veo (Gemini API) |
-| `FAL_KEY` | fal.ai (Kling / Hailuo / Veo) |
-| `RUNWAYML_API_SECRET` | Runway Gen-4 Turbo |
+Set one of `GEMINI_API_KEY` (Google Veo), `FAL_KEY` (fal.ai), or `RUNWAYML_API_SECRET` (Runway).
 
 ---
 
 ## Usage
 
-### Pipeline 1: *Filial Duty vs Your Own Dreams* (120s)
+### Re-rendering a Tech YouTube Episode (`1920×1080`)
+Each episode folder (for example, `tech/youtube/season_1/topic10/`) is self-contained and writes its outputs to its own `output/` subdirectory:
 
-1. **Generate Khmer narration** (zero-shot voice cloning via VoxCPM2):
-   ```bash
-   npm run audio
-   # or: .venv/bin/python generate_audio.py
-   ```
-2. **Generate BGM & SFX** and sync subtitles/preview player:
-   ```bash
-   .venv/bin/python generate_bgm.py
-   .venv/bin/python generate_sfx.py
-   .venv/bin/python sync_khmer_subtitles.py
-   ```
-3. **Render the 120s 1080p30 procedural motion-graphics video** (writes `output/final_video.mp4`):
-   ```bash
-   .venv/bin/python render_local_25d.py
-   ```
-   *(To re-merge audio tracks onto an existing render, run `.venv/bin/python merge_audio_video.py`. For the external generative-video CLI blueprint, see `npm run render` / `render_video.sh`.)*
-4. **Run the automated QA gate** (checks 1080×1920 @ 30fps, consistency, artifacting, grid alignment, and color LUT adherence; passes at `>= 8.0 / 10.0`):
-   ```bash
-   npm run qa
-   # or: .venv/bin/python qa_gate.py --video output/final_video.mp4
-   ```
-5. **Preview in browser:** Open `index.html` via a local static server (e.g., `python3 -m http.server`) to inspect the rendered video with synced Khmer subtitles.
+```bash
+EP=tech/youtube/season_1/topic10
 
----
+# 1. Synthesize Khmer voiceover, procedural BGM + Foley SFX, and subtitles.srt
+.venv/bin/python "$EP/generate_vo.py"
 
-### Pipeline 2: *Topic 1 Reel* (75s)
+# 2. Generate the 1280×720 YouTube thumbnail
+.venv/bin/python "$EP/generate_thumbnail.py"
 
-1. **Generate animated scene clips** into `topic1_scenes/clips/`:
-   - **Option A — Cloud I2V API** (requires key in `.env`):
-     ```bash
-     # Test a single scene first
-     .venv/bin/python generate_topic1_i2v.py --scenes 00_hook
-
-     # Generate all 13 scenes and assemble the final reel
-     .venv/bin/python generate_topic1_i2v.py --force --assemble
-     ```
-   - **Option B — Local 2D motion-graphics animator** (offline, no API key):
-     ```bash
-     .venv/bin/python animate_topic1_scenes.py --force
-     ```
-2. **Assemble the 75s reel** with Khmer caption overlays (`output/topic1_reel_final.mp4`):
-   ```bash
-   .venv/bin/python render_topic1_reel.py
-   ```
-3. **Synthesize & mix Khmer voiceover** (clones `assets/chavchet_male.wav`, ducks native audio under speech, and remuxes losslessly):
-   ```bash
-   .venv/bin/python topic1_generate_vo.py
-   ```
-   *(Optional standalone procedural BGM + SFX mix: `.venv/bin/python topic1_generate_audio.py`.)*
-
----
-
-## Project Structure
-
-```text
-.
-├── assets/                       # Reference voice samples (.wav) for zero-shot cloning
-├── bin/                          # Compiled native binaries (khmer_text_render, gitignored)
-├── output/                       # Generated audio, video renders, and caches (gitignored)
-├── topic1_scenes/                # Topic 1 keyframes, prompt manifests, VO script, & clips/
-├── index.html                    # Interactive 9:16 preview player
-├── package.json                  # npm scripts (check, audio, render, qa)
-├── setup_env.sh                  # System dependency checker
-├── render_khmer_text.swift       # macOS AppKit Khmer text-to-PNG renderer
-├── prompts.json                  # Scene manifest & LUT config for Pipeline 1
-├── script_with_emotions.md       # Pipeline 1 Khmer narration, emotion & SFX cue sheet
-├── subtitles.srt                 # Synced Khmer subtitles for Pipeline 1
-├── generate_audio.py             # VoxCPM2 Khmer narration generator (120s)
-├── generate_bgm.py               # Procedural 3-act BGM synthesizer (120s)
-├── generate_sfx.py               # Frame-synced Foley & emotion SFX generator (120s)
-├── merge_audio_video.py          # 3-layer ducked audio mixer & video remuxer
-├── motion_scenes.py              # Procedural draw-path scene renderer
-├── stickman.py                   # 2D articulated stick-character renderer
-├── stickman_3d.py                # 3D cel-shaded expressive stick-character engine
-├── sticker_layer.py              # Keyframe-animated GIF sticker compositor
-├── prepare_keyframes.py          # Oversampled 9:16 editorial keyframe generator
-├── render_local_25d.py           # Full 120s local motion-graphic video renderer
-├── render_video.sh               # Generative video CLI render & grade blueprint
-├── sync_khmer_subtitles.py       # Syncs subtitles.srt & index.html to audio timings
-├── qa_gate.py                    # Automated frame-by-frame QA scoring gate
-├── generate_topic1_i2v.py        # Batch I2V generator (Veo / fal.ai / Runway)
-├── animate_topic1_scenes.py      # Local 2D cartoon-FX per-scene animator
-├── render_topic1_reel.py         # Topic 1 75s video-clip reel assembler
-├── topic1_generate_audio.py      # Topic 1 procedural BGM & SFX generator
-├── topic1_generate_vo.py         # Topic 1 Khmer VO cloning & auto-ducked mixer
-├── .env.example                  # Template for I2V provider API keys
-└── .gitignore                    # Excludes secrets, venv, node_modules, bin, & renders
+# 3. Render the final 1920×1080 30fps H.264 + AAC master video
+.venv/bin/python "$EP/render_1080p.py"
 ```
+
+*(Older Season 1 episodes such as `topic2`–`topic7` use topic-prefixed script filenames—check the `README.md` inside each episode folder for its exact commands.)*
+
+### Re-rendering a Personal Reel (`1080×1920`)
+Example for `personal/reels/season_1/topic1/`:
+```bash
+EP=personal/reels/season_1/topic1
+
+# Generate local 2D motion clips (or use generate_topic1_i2v.py for cloud I2V)
+.venv/bin/python "$EP/animate_topic1_scenes.py" --force
+
+# Assemble the 1080×1920 reel and synthesize/mix Khmer VO
+.venv/bin/python "$EP/render_topic1_reel.py"
+.venv/bin/python "$EP/topic1_generate_vo.py"
+```
+
+---
+
+## Production Standards (Season 2+)
+
+- **Clean Viewport:** No top chapter/timestep bar, no bottom audio visualizer, and no burned-in bottom subtitle bar (always export `subtitles.srt` separately).
+- **Safe Area:** Keep all visual elements inside `X: 160..1760`, `Y: 96..984` on `1920×1080`.
+- **Voice-Synced Focus:** Active card glows, zoom, arrows, and character gestures stay synchronized to exact spoken segment timestamps (`focus_timeline`).
+- **Audio Mix:** Audible custom procedural background music with gentle speech ducking + Foley SFX, mastered to `-16 LUFS` (`AAC 256 kbps`, `48 kHz` stereo).
+- **Root Path Convention:** All scripts inside `<niche>/<format>/<season>/<topic>/` resolve the workspace root via `ROOT_DIR = Path(__file__).resolve().parents[4]`.
