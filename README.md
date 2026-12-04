@@ -42,8 +42,13 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │   └── youtube/                     # 16:9 Long-Form Videos (1920×1080)
 │       ├── season_1/
 │       │   ├── topic1/              # Ep 1: ដើមខែសេដ្ឋី ចុងខែមីកញ្ចប់ (50/30/20 Personal Finance, 1080p)
-│       │   └── topic2/              # Ep 2: អង្គុយជិតគ្នា តែចិត្តនៅឆ្ងាយ (Phubbing & Emotional Presence, 1080p)
+│       │   ├── topic2/              # Ep 2: អង្គុយជិតគ្នា តែចិត្តនៅឆ្ងាយ (Phubbing & Emotional Presence, 1080p)
+│       │   ├── topic3/              # Ep 3: លេងទូរស័ព្ទ ៥ នាទីសោះ... ដឹងខ្លួនឡើងម៉ោង ២ យប់ (Dopamine & Focus, 1080p)
+│       │   ├── topic4/              # Ep 4: លុយតូចៗដែលស៊ីលុយធំ (Micro-Leaks & Smart Swaps, 1080p)
+│       │   ├── topic5/              # Ep 5: ក្តីស្រឡាញ់មិនមែនទាល់តែរបស់ថ្លៃ (True Love vs Price Tags, 1080p)
+│       │   └── topic6/              # Ep 6: សម្បកក្រៅអ្នកមាន vs អ្នកមានពិតប្រាកដ (Looking vs Being Rich, 1080p)
 │       └── season_2/
+│           └── SEASON2_PLAN.md      # Season 2 Roadmap (Topics #11–#20)
 ├── tech/                            # Niche 2: Mobile Development (Flutter, React Native, iOS, Android)
 │   ├── reels/                       # 9:16 Short-Form Tech Reels (1080×1920)
 │   │   ├── season_1/
@@ -114,6 +119,13 @@ Mirrors all 9 Tech YouTube Season 1 episodes (`topic2`–`topic10`) with matchin
 | :--- | :--- | :--- | :--- | :--- |
 | **Topic #1** | `topic1/` | ដើមខែសេដ្ឋី ចុងខែមីកញ្ចប់! រូបមន្តគ្រប់គ្រងលុយ ៥០/៣០/២០ សម្រាប់អ្នកធ្វើការនៅកម្ពុជា (*Payday Rich, Month-End Noodles — 50/30/20 Finance System*, 5:26) | Warm Ivory Editorial Paper & Ledger Studio (`engine_finance.py`) | `chavchet_male` + `king_male` |
 | **Topic #2** | `topic2/` | អង្គុយជិតគ្នា តែចិត្តនៅឆ្ងាយ! របៀបស្តារក្តីស្រឡាញ់ឡើងវិញក្នុងសម័យទូរស័ព្ទ (*Sitting Close, Hearts Far Apart — Phubbing & Emotional Presence*, 5:11) | Warm Dusk Rose-Cream Cafe Editorial Studio (`engine_relationship.py`) | `chavchet_male` + `khunneary_female` |
+| **Topic #3** | `topic3/` | លេងទូរស័ព្ទ ៥ នាទីសោះ... ដឹងខ្លួនឡើងម៉ោង ២ យប់! របៀបឈ្នះទម្លាប់អូសអេក្រង់ & ស្តារការផ្តោតអារម្មណ៍ (*5-Min Scroll to 2 AM — Dopamine & Deep Focus*, 4:07) | Cool Twilight-Mint & Sage-Slate Focus Lab (`engine_focus.py`) | `king_male` + `aba_male` |
+| **Topic #4** | `topic4/` | លុយតូចៗដែលស៊ីលុយធំ! របៀបបិទរន្ធលេចធ្លាយលុយ & សល់ជាង \$2,000 ក្នុង ១ ឆ្នាំ (*Small Expenses Drain Big Money — Plugging Micro-Leaks*, 4:17) | Warm Terracotta-Sand & Espresso Craft Studio (`engine_leaks.py`) | `king_male` + `khunneary_female` |
+| **Topic #5** | `topic5/` | ក្តីស្រឡាញ់មិនមែនទាល់តែរបស់ថ្លៃ! ហេតុអ្វីកាដូថ្លៃមិនអាចទិញសុភមង្គលពិតបាន? (*Love Doesn't Have to Be Expensive — Thoughtful Presence vs Luxury Price Tags*, 4:16) | Honey-Linen & Botanical Sage Editorial Studio (`engine_love_value.py`) | `chavchet_male` + `khunneary_female` |
+| **Topic #6** | `topic6/` | សម្បកក្រៅអ្នកមាន vs អ្នកមានពិតប្រាកដ! ហេតុអ្វីអ្នកប្រើរបស់ប្រ៊េនខ្លះ ជាប់បំណុលពេញខ្លួន? (*Looking Rich vs. Being Rich — Stealth Wealth & Real Net Worth*, 3:54) | Cool Alabaster-Silver & Architectural Slate Studio (`engine_stealth_wealth.py`) | `aba_male` + `king_male` |
+
+#### Season 2 (`personal/youtube/season_2/`)
+- Full 10-episode production roadmap (**Topics #11–#20**): see [`personal/youtube/season_2/SEASON2_PLAN.md`](personal/youtube/season_2/SEASON2_PLAN.md).
 
 ---
 
