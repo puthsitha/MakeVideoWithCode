@@ -921,11 +921,10 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "វិធីសន្សំលុយ",
             "គ្រប់គ្រងប្រាក់ខែ",
             "អ្នកមានពិតប្រាកដ",
-            "សម្បកក្រៅអ្នកមាន",
-            "គំនិតអ្នកមាន",
+            "គ្រប់គ្រងលុយ",
             "អប់រំហិរញ្ញវត្ថុ",
             "Khmer Personal Finance",
-            "Looking Rich vs Being Rich",
+            "Khmer Money Management",
             "Khmer Motivation Reels",
             "Cambodia Finance Tips",
         ]
@@ -1000,6 +999,25 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
     return hashtags, dedup_tags
 
 
+def _load_vo_script_map(topic_num: int) -> Dict[str, str]:
+    """Parse Khmer spoken lines by scene ID from topic{N}_vo_script.md (fallback for Topics 1-5)."""
+    vo_md = topic_dir(topic_num) / f"topic{topic_num}_scenes" / f"topic{topic_num}_vo_script.md"
+    if not vo_md.exists():
+        return {}
+    mapping: Dict[str, str] = {}
+    for line in vo_md.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) >= 6:
+            sid = cells[1].strip("` ").strip()
+            spoken = cells[-1].strip()
+            if sid and spoken and sid not in ("Scene ID", "---", ":---"):
+                mapping[sid] = spoken
+    return mapping
+
+
 def generate_topic_metadata(topic_num: int) -> Path:
     ep_dir = topic_dir(topic_num)
     out_dir = ep_dir / "output"
@@ -1013,18 +1031,22 @@ def generate_topic_metadata(topic_num: int) -> Path:
     category = str(manifest.get("category", "Self-Improvement"))
     dur_s = int(round(float(manifest.get("duration_sec", 0))))
     scenes = manifest["scenes"]
+    vo_map = _load_vo_script_map(topic_num)
 
-    hook_vo = str(scenes[0].get("vo_text", "")).strip()
-    outro_vo = str(scenes[-1].get("vo_text", "")).strip()
+    def _scene_vo(s: dict) -> str:
+        return str(s.get("vo_text") or vo_map.get(str(s.get("id", "")), "")).strip()
+
+    hook_vo = _scene_vo(scenes[0])
+    outro_vo = _scene_vo(scenes[-1])
     outro_badges = scenes[-1].get("khmer_text", [])
     cta_line = str(outro_badges[-1]).strip() if outro_badges else outro_vo
     takeaway_line = str(outro_badges[0]).strip() if outro_badges else title_km
 
     # Key insight sentences from middle & closing scenes
     mid_summary_parts = [
-        str(s.get("vo_text", "")).strip()
+        _scene_vo(s)
         for s in scenes[1:-1]
-        if str(s.get("vo_text", "")).strip()
+        if _scene_vo(s)
     ]
     story_summary = " ".join(mid_summary_parts[:2])
     closing_lesson = mid_summary_parts[-1] if len(mid_summary_parts) >= 3 else ""
@@ -1048,7 +1070,7 @@ def generate_topic_metadata(topic_num: int) -> Path:
     for s in scenes:
         ts = _fmt_mmss(float(s["start"]))
         badge_list = s.get("khmer_text", [])
-        label = " ".join(str(x).strip() for x in badge_list if str(x).strip()) or str(s["id"])
+        label = " ".join(str(x).strip() for x in badge_list if str(x).strip()) or _scene_vo(s) or str(s["id"])
         chapter_lines.append(f"{ts} {label}")
 
     custom_desc = meta.get("description")
