@@ -10,9 +10,15 @@ from __future__ import annotations
 import argparse
 import json
 import subprocess
+import sys
 import time
 from pathlib import Path
 from typing import Dict, List
+
+ROOT_DIR = Path(__file__).resolve().parents[4]
+if str(ROOT_DIR / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "tools"))
+from watermark import apply_watermark, prepare_watermark
 
 from engine_finance import (
     FFMPEG,
@@ -97,6 +103,7 @@ def render_video(max_seconds: float | None = None) -> Path:
     trans_dur = 0.34
     cur_idx = 0
     t_start = time.time()
+    watermark = prepare_watermark(W, H, is_bgr=True)
 
     try:
         for fi in range(total_frames):
@@ -114,6 +121,7 @@ def render_video(max_seconds: float | None = None) -> Path:
                 draw_finance_scene(frame, p_scene, p_tl, t - p_st, t, exit_progress=p_u)
 
             draw_finance_scene(frame, scene, f_tl, local_t, t, exit_progress=0.0)
+            apply_watermark(frame, watermark)
             proc.stdin.write(frame.tobytes())
 
             if (fi + 1) % (FPS * 30) == 0 or fi + 1 == total_frames:

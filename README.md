@@ -19,7 +19,7 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 .
 ├── assets/
 │   ├── fonts/                       # Battambang-{Regular,Bold,Black}.ttf
-│   ├── logos/                       # Official tech PNG/SVG logos (Flutter, Dart, React, Swift, Android, Kotlin, TypeScript)
+│   ├── logos/                       # Transparent channel watermark (my_experience_logo.png) + official tech PNG/SVG logos
 │   └── voices/
 │       ├── fun/                     # Expressive & comedy voice samples (pu_nouy_male, sdach_game_male, kid_boy, ...)
 │       ├── singers/                 # Singer-style voice samples (4T5_Male, tena_male)
@@ -30,7 +30,8 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 ├── tools/
 │   ├── render_khmer_text.swift      # Legacy AppKit Khmer caption renderer
 │   ├── render_khmer_text_flex.swift # Flexible CoreText Khmer PNG renderer (font, size, wrap, alignment, shadow)
-│   └── setup_env.sh                 # System dependency checker
+│   ├── setup_env.sh                 # System dependency checker
+│   └── watermark.py                 # Shared Reel & YouTube transparent watermark overlay helper
 ├── personal/                        # Niche 1: Self-Improvement, Motivation & Social Living
 │   ├── reels/                       # 9:16 Short-Form Vertical Videos (1080×1920)
 │   │   ├── season_1/
@@ -38,7 +39,9 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │   │   │   ├── character_sheets/    # Character reference sheets for reels
 │   │   │   ├── topic0_filial_duty/  # Prototype 120s 9:16 procedural motion-graphics & QA pipeline
 │   │   │   ├── topic1/ … topic10/   # Complete 10-episode Khmer social-living & motivation reels season
-│   │   └── season_2/                # Upcoming Personal Reels Season 2
+│   │   └── season_2/
+│   │       ├── _core/               # Shared Personal Reels Season 2 engine (Topics 11–20 + watermark + publishing kit)
+│   │       └── topic11/ … topic20/  # Balanced 4-Pillar Season 2 kits (Finance, Career, Relationships, Mindset)
 │   └── youtube/                     # 16:9 Long-Form Videos (1920×1080)
 │       ├── season_1/
 │       │   ├── topic1/              # Ep 1: ដើមខែសេដ្ឋី ចុងខែមីកញ្ចប់ (50/30/20 Personal Finance, 1080p)
@@ -146,6 +149,22 @@ Mirrors all 9 Tech YouTube Season 1 episodes (`topic2`–`topic10`) with matchin
 | **Topic #9** | `topic9/` | ការផ្លាស់ប្តូរ ១% ជារៀងរាល់ថ្ងៃ (*Why 1% Every Day Beats Overnight Change*, 68s) | Side-by-side Male v1 vs. v2, `king_male` VO + shared `_core/season1_engine.py` |
 | **Topic #10** | `topic10/` | ទម្ងន់ដែលអ្នកផ្ទះមិនបានឃើញ (*The Silent Weight of Working Far from Home*, 76s) | Season 1 Finale — Dual-voice (`chavchet_male` / `mom_female_old`) + `_core/season1_engine.py` |
 
+#### Season 2 (`personal/reels/season_2/`)
+Balanced 4-Pillar Series (*Finance, Career & Work, Relationships & Family, Mindset & Habits*) — see [`personal/reels/season_2/SEASON2_PRODUCTION_GUIDE.md`](personal/reels/season_2/SEASON2_PRODUCTION_GUIDE.md).
+
+| Episode | Folder | Title (Khmer / English) | Pipeline |
+| :--- | :--- | :--- | :--- |
+| **Topic #11** | `topic11/` | លុយបន្ទាន់ ៦ ខែ — សន្សំមុនវិនិយោគ (*6-Month Emergency Fund*, 70s) | Male v2, `king_male` VO + shared `_core/season2_engine.py` |
+| **Topic #12** | `topic12/` | ធ្វើការហត់ តែប្រាក់ខែនៅដដែល? (*Increase Your Value*, 70s) | Male v1 vs. v2, `chavchet_male` VO + shared `_core/season2_engine.py` |
+| **Topic #13** | `topic13/` | ជំងឺ «ចាំថ្ងៃស្អែក» — ក្បួន ៥ នាទី (*5-Minute Rule*, 68s) | Male v1, `king_male` VO + shared `_core/season2_engine.py` |
+| **Topic #14** | `topic14/` | កុំយកកំហឹងពីកន្លែងធ្វើការ មកបង្ហូរលើមនុស្សនៅផ្ទះ (*Leave Work Anger Outside*, 70s) | Dual-voice (`chavchet_male` / `khunneary_female`) + `_core/season2_engine.py` |
+| **Topic #15** | `topic15/` | អន្ទាក់បង់រំលស់ ០% (*The 0% Installment Trap*, 70s) | Male v1 vs. v2, `king_male` VO + shared `_core/season2_engine.py` |
+| **Topic #16** | `topic16/` | ចេះនិយាយថា «ទេ» ដោយសុជីវធម៌ (*Saying 'No' Politely*, 68s) | Dual-voice (`khunneary_female` / `chavchet_male`) + `_core/season2_engine.py` |
+| **Topic #17** | `topic17/` | មិត្តភក្តិ ៥ នាក់ជុំវិញអ្នក កំណត់អនាគតអ្នក (*Your Circle Shapes Your Future*, 68s) | Male v2 + v1, `aba_male` VO + shared `_core/season2_engine.py` |
+| **Topic #18** | `topic18/` | កុំពឹងប្រាក់ខែតែមួយប្រភព (*Build a Second Income*, 70s) | Male v1 vs. v2, `king_male` VO + shared `_core/season2_engine.py` |
+| **Topic #19** | `topic19/` | ពាក្យតូចៗ ២ ដែលរក្សាស្នេហាឱ្យនៅយូរ (*Thank You & Sorry*, 70s) | Dual-voice (`chavchet_male` / `khunneary_female`) + `_core/season2_engine.py` |
+| **Topic #20** | `topic20/` | ពេលវេលាជាមួយឪពុកម្តាយ មិនរង់ចាំថ្ងៃអ្នកជោគជ័យទេ (*Time With Parents — Season 2 Finale*, 76s) | Season 2 Finale — Dual-voice (`chavchet_male` / `mom_female_old`) + `_core/season2_engine.py` |
+
 ---
 
 ## Prerequisites
@@ -244,4 +263,5 @@ EP=personal/reels/season_1/topic1
 - **Safe Area:** Keep all visual elements inside `X: 160..1760`, `Y: 96..984` on `1920×1080`.
 - **Voice-Synced Focus:** Active card glows, zoom, arrows, and character gestures stay synchronized to exact spoken segment timestamps (`focus_timeline`).
 - **Audio Mix:** Audible custom procedural background music with gentle speech ducking + Foley SFX, mastered to `-16 LUFS` (`AAC 256 kbps`, `48 kHz` stereo).
+- **Channel Watermark:** All vertical Reels (`1080×1920`) and landscape YouTube videos (`1920×1080`) automatically overlay `assets/logos/my_experience_logo.png` (transparent RGBA PNG, no background) in the top-right corner via `tools/watermark.py` (`opacity=0.72`, `116px` wide on Reels / `128px` wide on YouTube, subtle drop shadow for light/dark legibility).
 - **Root Path Convention:** All scripts inside `<niche>/<format>/<season>/<topic>/` resolve the workspace root via `ROOT_DIR = Path(__file__).resolve().parents[4]`.

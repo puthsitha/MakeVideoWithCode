@@ -18,6 +18,7 @@ import json
 import math
 import shutil
 import subprocess
+import sys
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -29,6 +30,9 @@ from PIL import Image, ImageDraw
 from themes import H, W, ReelTheme, build_background, draw_stickman_badge
 
 ROOT_DIR = Path(__file__).resolve().parents[4]
+if str(ROOT_DIR / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "tools"))
+from watermark import apply_watermark, prepare_watermark
 KHMER_BIN = ROOT_DIR / "bin/khmer_text_render_flex"
 LOGOS_DIR = ROOT_DIR / "assets/logos"
 FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
@@ -874,6 +878,8 @@ def render_reel_video(
         sid = str(sc_t["scene_id"])
         prebuilt[sid] = PrebuiltScene(spec_map[sid], episode, theme, cache_dir)
 
+    watermark = prepare_watermark(W, H, is_bgr=False)
+
     # Save 4 verification keyframes (one per scene — mid-scene showing upcoming blurred + active sharp + done strikethrough/checkbox!)
     preview_dir = out_dir / "preview_frames"
     preview_dir.mkdir(parents=True, exist_ok=True)
@@ -888,6 +894,7 @@ def render_reel_video(
         else:
             mid_local = (s1 - s0) * 0.5
         img_rgb = prebuilt[sid].render_frame(base_bg, theme, mid_local, tl, s0 + mid_local)
+        apply_watermark(img_rgb, watermark)
         Image.fromarray(img_rgb).save(preview_dir / f"scene_{s_idx:02d}_{sid}.png")
 
     if preview_only:
@@ -931,6 +938,7 @@ def render_reel_video(
             rem = max(0.0, (total_frames - 1 - f_idx) / 9.0)
             frame = (frame.astype(np.float32) * rem).astype(np.uint8)
 
+        apply_watermark(frame, watermark)
         proc.stdin.write(frame.tobytes())
 
     proc.stdin.close()

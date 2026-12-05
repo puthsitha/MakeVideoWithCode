@@ -15,6 +15,7 @@ import platform
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 from typing import Dict, List, Sequence, Tuple
@@ -33,6 +34,9 @@ HF_MLX_REPO_ID = "mlx-community/VoxCPM2-8bit"
 
 SEASON_DIR = Path(__file__).resolve().parents[1]   # personal/reels/season_1
 ROOT_DIR = Path(__file__).resolve().parents[4]     # VideoCode workspace root
+if str(ROOT_DIR / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "tools"))
+from watermark import apply_watermark, prepare_watermark
 KHMER_RENDER_BIN = ROOT_DIR / "bin" / "khmer_text_render"
 KHMER_RENDER_FLEX_BIN = ROOT_DIR / "bin" / "khmer_text_render_flex"
 FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
@@ -543,6 +547,7 @@ def render_topic_reel(topic_num: int) -> None:
 
         prev_last: np.ndarray | None = None
         trans_frames = 4
+        watermark = prepare_watermark(W, H, is_bgr=False)
 
         for s in scenes:
             sid = str(s["id"])
@@ -577,9 +582,10 @@ def render_topic_reel(topic_num: int) -> None:
                             op = min(1.0, (t_local - d_sec) / 0.14)
                             alpha_composite_np(frame, b_img, bx, by, scale=sc, opacity=op)
 
-                proc.stdin.write(frame.tobytes())
                 if f == n_frames - 1:
-                    prev_last = frame
+                    prev_last = frame.copy()
+                apply_watermark(frame, watermark)
+                proc.stdin.write(frame.tobytes())
 
         proc.stdin.close()
         if proc.wait() != 0:

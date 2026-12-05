@@ -1,0 +1,294 @@
+{
+  "topic_num": 14,
+  "title": "កុំយកកំហឹងពីកន្លែងធ្វើការ មកបង្ហូរលើមនុស្សនៅផ្ទះ (Don't Bring Work Anger Home to Loved Ones)",
+  "category": "Couple & Family Relationships",
+  "style": "DEMIC-inspired 2D flat vector motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 70,
+  "character_references": [
+    "../../../season_1/character_sheets/khmer_reel_character_sheet.jpg",
+    "../../../season_1/character_sheets/khmer_reel_female_character_sheet.jpg"
+  ],
+  "voice_samples": {
+    "male": "assets/voices/stories/chavchet_male.wav",
+    "female": "assets/voices/stories/khunneary_female.wav"
+  },
+  "hard_cut_scenes": [
+    "04_doorway_pause"
+  ],
+  "badge_theme": {
+    "default_bg": [
+      30,
+      28,
+      38,
+      215
+    ],
+    "warm_bg": [
+      126,
+      48,
+      56,
+      218
+    ],
+    "alert_bg": [
+      180,
+      38,
+      32,
+      220
+    ],
+    "warm_scenes": [
+      "05_hang_coat",
+      "06_share_softly",
+      "07_home_shelter",
+      "08_protect_peace",
+      "09_outro"
+    ],
+    "alert_scenes": [
+      "02_snap_home"
+    ]
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 4,
+      "khmer_text": [
+        "មនុស្សក្រៅផ្ទះយើងញញឹមដាក់...",
+        "តែមនុស្សនៅផ្ទះ បែរជាជួបមុខក្រញ៉ូវ? 💔"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.15,
+      "vo_text": "ហេតុអ្វីជាមួយអ្នកដទៃយើងសុភាពរាបសារ តែជាមួយមនុស្សជាទីស្រឡាញ់នៅផ្ទះ បែរជាងាយខឹងម៉្លេះ?",
+      "sfx": "Heavy front door creak, quiet emotional chord",
+      "bgm": "Moody poignant lo-fi piano opens immediately",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Split emotional doorway scene. On the left in cool dusk shadow outside, Male v1 carries a heavy glowing red storm-cloud briefcase; inside the warm cream doorway on the right, Female v1 waits happily holding a warm plate of dinner as dark red stress sparks leak under the door. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 pauses outside clutching the storm-charged briefcase with furrowed brows while Female v1 looks warmly toward the door inside. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          230
+        ],
+        [
+          540,
+          1680
+        ]
+      ]
+    },
+    {
+      "id": "01_work_pressure",
+      "file": "scene_01_work_pressure.jpg",
+      "status": "pending",
+      "start": 4,
+      "end": 11,
+      "khmer_text": [
+        "ថ្ងៃនឿយហត់ និងសម្ពាធពេញមួយថ្ងៃ 💼"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ពេញមួយថ្ងៃនៅកន្លែងធ្វើការ ត្រូវទទួលសម្ពាធពីមេ ភ្ញៀវរអ៊ូ និងកិច្ចការបន្ទាន់ តែយើងខាំមាត់ទ្រាំញញឹមរហូត។",
+      "sfx": "Furious ringing notifications, heavy sigh, low thunder hum",
+      "bgm": "Tense driving office lo-fi pulse",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Stressful dusk Phnom Penh office cubicle. Male v1 forces a stiff polite smile at his laptop while red exclamation bubbles, piled folders, and a dark spiky orange anger ball swirl quietly inside a thought bubble above him. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Red stress sparks build silently inside the thought cloud above Male v1 while he forces a tight tired smile at the screen. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "02_snap_home",
+      "file": "scene_02_snap_home.jpg",
+      "status": "pending",
+      "start": 11,
+      "end": 18,
+      "khmer_text": [
+        "មកដល់ផ្ទះ ស្រាប់តែផ្ទុះលើមនុស្សជិតស្និទ្ធ! 🔥"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "លុះមកដល់ផ្ទះ គ្រាន់តែដៃគូសួរនាំដោយបារម្ភ ឬរឿងតូចមួយមិនទាន់ចិត្ត កំហឹងដែលទប់ពេញមួយថ្ងៃក៏ផ្ទុះចេញភ្លាម!",
+      "sfx": "Sharp door slam, jarring red lightning crackle",
+      "bgm": "Sharp tense dramatic chord",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Dim tense apartment dining area. Male v1 yells sharply with angry brows and jagged red sparks flying toward Female v1, who recoils hurt and startled beside the warm dinner table holding two untouched plates. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Jagged red anger bolts burst outward from Male v1's stormy briefcase toward Female v1 as she flinches sadly with wounded eyes. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "03_silent_wound",
+      "file": "scene_03_silent_wound.jpg",
+      "status": "pending",
+      "start": 18,
+      "end": 25,
+      "khmer_text": [
+        "អ្នកខឹងរឿងការងារ តែអ្នកឈឺគឺគ្រួសារ 🌧️"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "កំហឹងនោះជារឿងនៅកន្លែងធ្វើការសោះ តែមនុស្សដែលត្រូវទទួលស្នាមរបួសចិត្ត បែរជាមនុស្សដែលស្រឡាញ់និងរង់ចាំអ្នកជាងគេ។",
+      "sfx": "Soft lonely plate clink, quiet rain drizzle",
+      "bgm": "Sparse melancholic piano notes",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Muted cool-grey dining room. Female v1 sits quietly alone by the untouched warm dinner with a faint crack on a glowing pastel heart above her, while Male v1 sits distant on the couch staring regretfully at his hands. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Female v1 lowers her gaze softly beside the cooling dinner while Male v1 rubs his forehead in quiet guilt. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "04_doorway_pause",
+      "file": "scene_04_doorway_pause.jpg",
+      "status": "pending",
+      "start": 25,
+      "end": 32,
+      "khmer_text": [
+        "មុនចូលផ្ទះ ផ្អាក ៣០ វិនាទីនៅមាត់ទ្វារ 🌬️"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.25,
+      "vo_text": "មុនបើកទ្វារចូលផ្ទះ សាកផ្អាកត្រឹមសាមសិបវិនាទីនៅមាត់ទ្វារ ដកដង្ហើមវែងៗ ហើយទុកបញ្ហាការងារនៅខាងក្រៅសិន។",
+      "sfx": "Clean chime pause, slow deep calming breath exhale",
+      "bgm": "Clean silence then warm airy acoustic pad",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Clean warm mint-cream doorway threshold scene. Male v1 stands calmly outside the home door with his eyes gently closed taking a deep breath; wispy red stress smoke lifts off his shoulders and dissolves into peaceful sky-blue air. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 closes his eyes for a slow deep breath as the red stress smoke fades smoothly into clean sky-blue air and gentle sparkles. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "05_hang_coat",
+      "file": "scene_05_hang_coat.jpg",
+      "status": "pending",
+      "start": 32,
+      "end": 39,
+      "khmer_text": [
+        "ទុកសម្ពាធការងារនៅលើកាបូប មិនមែនលើតុបាយ 👜"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ដាក់កាបូបធ្វើការចុះនៅមាត់ទ្វារ ប្រៀបដូចជាការដាក់បន្ទុកទុក្ខកង្វល់ចុះដែរ ដើម្បីចូលផ្ទះដោយចិត្តស្រាល។",
+      "sfx": "Soft bag thud on bench, warm key jingle, calm sigh",
+      "bgm": "Gentle warm acoustic guitar fingerpicking",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Cozy warm entryway inside the home. Male v1 neatly sets his work briefcase down on a small wooden bench beside an indoor plant, leaving a faint small grey cloud politely parked on the bag while stepping forward glowing with warm golden light. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 hangs up his bag and steps calmly into the warm golden room leaving the tiny grey work cloud neatly behind on the bench. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "06_share_softly",
+      "file": "scene_06_share_softly.jpg",
+      "status": "pending",
+      "start": 39,
+      "end": 47,
+      "khmer_text": [
+        "បើហត់ និយាយត្រង់ៗថា «ថ្ងៃនេះហត់ណាស់» 💬"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "បើចិត្តមិនទាន់ស្ងប់ កុំជះកំហឹង! គ្រាន់តែប្រាប់ដៃគូដោយត្រង់ៗថា «ថ្ងៃនេះការងារហត់ខ្លាំងណាស់ សុំសម្រាកបន្តិចសិន»។",
+      "sfx": "Soft gentle footsteps, warm ceramic cup set down, empathetic chime",
+      "bgm": "Warm tender piano and acoustic guitar",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Warm sunlit amber living room. Male v1 sits gently beside Female v1 on the sofa looking tired yet honest with open hands; Female v1 smiles warmly with empathy, placing a comforting hand on his shoulder while smooth pastel heart bubbles float between them. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 speaks gently and Female v1 nods with warm understanding, resting a caring hand on his shoulder as soft heart bubbles drift upward. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "07_home_shelter",
+      "file": "scene_07_home_shelter.jpg",
+      "status": "pending",
+      "start": 47,
+      "end": 54,
+      "khmer_text": [
+        "ផ្ទះជាកន្លែងសុវត្ថិភាព មិនមែនជាទីលានជះកំហឹង 🏡"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ផ្ទះគួរតែជាជម្រកដ៏កក់ក្តៅសម្រាប់ព្យាបាលភាពនឿយហត់របស់អ្នក មិនមែនជាកន្លែងបង្ហូរកំហឹងឡើយ។",
+      "sfx": "Warm home hearth chime, soft peaceful laughter",
+      "bgm": "Heartwarming lush strings and guitar",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Cozy golden-lit Cambodian home wrapped in a glowing warm rose-gold shelter outline while stormy evening wind stays harmlessly outside the window. The couple shares warm soup and smiles peacefully together at the dining table. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Warm golden light glows steadily inside the home shelter as Male v1 and Female v1 laugh softly over warm dinner. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "08_protect_peace",
+      "file": "scene_08_protect_peace.jpg",
+      "status": "pending",
+      "start": 54,
+      "end": 62,
+      "khmer_text": [
+        "កុំឱ្យសម្តីមួយម៉ាត់ ធ្វើឱ្យផ្ទះបាត់ក្តីសុខ ❤️"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "ការងារថ្ងៃនេះអាចផ្លាស់ប្តូរបាន តែអារម្មណ៍កក់ក្តៅរបស់គ្រួសារ គឺជាទ្រព្យដែលអ្នកត្រូវថែរក្សាជារៀងរាល់ថ្ងៃ។",
+      "sfx": "Warm crystalline heart chime, gentle evening birdsong",
+      "bgm": "Uplifting tender acoustic swell",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Radiant pastel cream-and-rose sunset porch. Male v1 and Female v1 stand side-by-side holding warm mugs looking calmly at the sunset while a bright glowing crimson-gold heart hovers warmly above them. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The couple leans gently together smiling in golden sunset light as the glowing heart overhead pulses softly with floating sparkles. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 62,
+      "end": 70,
+      "khmer_text": [
+        "ទុកសម្ពាធការងារនៅមាត់ទ្វារ នាំក្តីស្រឡាញ់ចូលផ្ទះ ❤️",
+        "តើអ្នកធ្លាប់ហត់ពីការងារ ហើយខឹងខុសមនុស្សទេ? Comment 👇"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.15,
+      "vo_text": "ទុកសម្ពាធការងារនៅមាត់ទ្វារ នាំតែក្តីស្រឡាញ់ចូលផ្ទះ។ តើអ្នកធ្លាប់ហត់ពីការងារ ហើយច្រឡំខឹងដាក់មនុស្សនៅផ្ទះទេ? ខំមិនប្រាប់ផងណា!",
+      "sfx": "Double pop chime, warm resolving acoustic chord",
+      "bgm": "Tender acoustic guitar fades smoothly out",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Minimal warm pastel cream-apricot outro with a huge open upper half for Khmer captions. In the lower half, Male v1 and Female v1 stand happily shoulder-to-shoulder smiling warmly at the viewer beneath a glowing crimson-gold heart. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Both characters sway softly with warm natural blinks and gentle smiles as golden sparkles drift upward around the glowing heart. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          360
+        ],
+        [
+          540,
+          540
+        ]
+      ]
+    }
+  ]
+}

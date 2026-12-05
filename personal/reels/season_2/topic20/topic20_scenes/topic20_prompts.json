@@ -1,0 +1,292 @@
+{
+  "topic_num": 20,
+  "title": "ពេលវេលាជាមួយឪពុកម្តាយ មិនរង់ចាំថ្ងៃអ្នកជោគជ័យទេ (Time With Parents Won't Wait — Season 2 Finale)",
+  "category": "Family & Filial Duty (Season 2 Finale)",
+  "style": "DEMIC-inspired 2D flat vector motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 76,
+  "character_references": [
+    "../../../season_1/character_sheets/khmer_reel_character_sheet.jpg",
+    "../../../season_1/character_sheets/khmer_reel_mom_sheet.jpg"
+  ],
+  "voice_samples": {
+    "son": "assets/voices/stories/chavchet_male.wav",
+    "mom": "assets/voices/stories/mom_female_old.wav"
+  },
+  "hard_cut_scenes": [
+    "04_silver_hair"
+  ],
+  "badge_theme": {
+    "default_bg": [
+      28,
+      32,
+      46,
+      218
+    ],
+    "warm_bg": [
+      110,
+      58,
+      26,
+      220
+    ],
+    "alert_bg": [
+      180,
+      38,
+      32,
+      220
+    ],
+    "warm_scenes": [
+      "05_not_stuff",
+      "06_dinner_together",
+      "07_simple_call",
+      "08_cherish_now",
+      "09_outro"
+    ],
+    "alert_scenes": []
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 5,
+      "khmer_text": [
+        "យើងតែងគិតថា «ចាំមានលុយសិន ចាំជូនម៉ែដើរលេង»...",
+        "តែពេលវេលារបស់គាត់ មិនរង់ចាំយើងទេ! ⏳"
+      ],
+      "vo_voice": "son",
+      "vo_lead_in": 0.15,
+      "vo_text": "យើងតែងតែប្រាប់ខ្លួនឯងថា ចាំជោគជ័យសិន ចាំត្រឡប់ទៅមើលថែពុកម៉ែ... តែពេលវេលារបស់គាត់ មិនរង់ចាំយើងទេ!",
+      "sfx": "Soft wall clock tick, tender poignant piano note",
+      "bgm": "Emotional warm acoustic piano opens gently",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Split emotional scene: on the left in crisp city dusk, Male v1 rushes forward staring at his glowing laptop and golden ladder; on the right in warm golden village twilight, Cambodian Mom sits patiently by an open wooden window looking lovingly down the road as faint silver hairs glint softly. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 hurries upward on the left focused on his laptop while Cambodian Mom waits gently by the warm village window on the right as dusk petals drift past. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          230
+        ],
+        [
+          540,
+          1680
+        ]
+      ]
+    },
+    {
+      "id": "01_chasing_someday",
+      "file": "scene_01_chasing_someday.jpg",
+      "status": "pending",
+      "start": 5,
+      "end": 13,
+      "khmer_text": [
+        "រវល់ប្រណាំងនឹងការងារ ដើម្បីអនាគត 👨‍💼"
+      ],
+      "vo_voice": "son",
+      "vo_lead_in": 0.2,
+      "vo_text": "រាល់ថ្ងៃកូនខំប្រឹងធ្វើការទាំងយប់ទាំងថ្ងៃ ព្រោះចង់ឆាប់មានលុយ ទិញផ្ទះធំ ហើយជូនអ្នកផ្ទះសប្បាយចិត្តនៅថ្ងៃណាមួយ។",
+      "sfx": "Fast keyboard typing, distant traffic hum, clock ticks",
+      "bgm": "Busy rhythmic yet heartfelt lo-fi",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Late-night Phnom Penh apartment desk. Male v1 works intensely beside empty coffee cups and a calendar filled with checkmarks while a small framed photo of his mother sits warmly beside his glowing monitor. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 types briskly late at night, glancing briefly with a small tired smile at the warm framed photo of his mother beside his laptop. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "02_missed_calls",
+      "file": "scene_02_missed_calls.jpg",
+      "status": "pending",
+      "start": 13,
+      "end": 21,
+      "khmer_text": [
+        "រាល់ពេលម៉ែខលមក កូនតែងនិយាយថា «រវល់បន្តិចម៉ែ» 📱"
+      ],
+      "vo_voice": "son",
+      "vo_lead_in": 0.2,
+      "vo_text": "ប៉ុន្តែរាល់ពេលម៉ែខលមកសួរសុខទុក្ខ ឬប្រាប់ថាថ្ងៃបុណ្យជិតដល់ កូនតែងឆ្លើយថា «កូនរវល់ការងារណាស់ ចាំខែក្រោយសិនម៉ែ»។",
+      "sfx": "Gentle phone ringtone, hesitant hang-up beep",
+      "bgm": "Soft melancholic piano chords",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Split phone-call scene. Top/left: Male v1 hurries holding paperwork with one shoulder raising his phone looking stressed. Bottom/right: Cambodian Mom sits quietly by a wooden porch holding her simple phone with a gentle loving smile hiding quiet loneliness. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 speaks hurriedly tapping his watch while Cambodian Mom nods lovingly over the phone, gently folding a hand over her heart. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "03_waiting_porch",
+      "file": "scene_03_waiting_porch.jpg",
+      "status": "pending",
+      "start": 21,
+      "end": 29,
+      "khmer_text": [
+        "ម៉ែមិនដែលរអ៊ូទេ តែភ្នែកនៅតែចាំមើលផ្លូវ 🌾"
+      ],
+      "vo_voice": "mom",
+      "vo_lead_in": 0.2,
+      "vo_text": "ម៉ែមិនដែលបន្ទោសកូនទេ ម៉ែដឹងថាកូនហត់។ ម៉ែគ្រាន់តែបួងសួងឱ្យកូនសុខសប្បាយ ហើយនៅរង់ចាំថ្ងៃកូនមកហូបបាយជុំគ្នា។",
+      "sfx": "Soft countryside crickets, gentle wind rustling palms",
+      "bgm": "Tender emotional strings and khim-like pluck",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Warm nostalgic Cambodian countryside wooden house porch at golden sunset surrounded by soft palm silhouettes. Cambodian Mom gently sweeps the porch and places two clean bowls on a woven mat, gazing softly down the empty village lane. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Cambodian Mom smiles wistfully looking down the warm sunlit village lane as palm leaves sway gently in the evening breeze. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "04_silver_hair",
+      "file": "scene_04_silver_hair.jpg",
+      "status": "pending",
+      "start": 29,
+      "end": 37,
+      "khmer_text": [
+        "ថ្ងៃមួយត្រឡប់ទៅផ្ទះ ទើបឃើញសក់ម៉ែសសំពោង... 🤍"
+      ],
+      "vo_voice": "son",
+      "vo_lead_in": 0.25,
+      "vo_text": "លុះថ្ងៃមួយកូនត្រឡប់ទៅដល់ផ្ទះ ស្រាប់តែភ្ញាក់ផ្អើល... ខ្នងម៉ែចាប់ផ្តើមកោងបន្តិច ហើយសក់ម៉ែក៏ប្រែជាសស្ទើរតែអស់។",
+      "sfx": "Soft emotional heartbeat, warm resonant cello chord",
+      "bgm": "Deep poignant piano swell",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Warm golden-lit countryside doorway. Male v1 stands frozen at the steps holding a gift box as Cambodian Mom turns warmly to greet him—her gentle face glowing with love, silver streaks clearly visible in her hair and slightly stooped gentle shoulders. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1's eyes soften with sudden emotion as Cambodian Mom smiles warmly stepping softly toward him in golden sunlight. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "05_not_stuff",
+      "file": "scene_05_not_stuff.jpg",
+      "status": "pending",
+      "start": 37,
+      "end": 45,
+      "khmer_text": [
+        "ម៉ែមិនត្រូវការរបស់ថ្លៃទេ ម៉ែត្រូវការតែ «វត្តមានកូន» 💛"
+      ],
+      "vo_voice": "mom",
+      "vo_lead_in": 0.2,
+      "vo_text": "កូនអើយ... ម៉ែមិនដែលរង់ចាំផ្ទះធំ ឬរបស់ថ្លៃពីកូនទេ។ គ្រាន់តែកូននៅសុខសប្បាយ ហើយមានពេលអង្គុយជជែកលេងជាមួយម៉ែ ម៉ែសប្បាយចិត្តណាស់ហើយ។",
+      "sfx": "Warm loving hand clasp, gentle birdsong",
+      "bgm": "Heartwarming tender piano and acoustic strings",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt) and Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Soft warm sunlit wooden veranda. Cambodian Mom gently places her warm hands over Male v1's hands, smiling tenderly with loving eyes while unopened fancy gift boxes sit quietly off to the side. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Cambodian Mom holds Male v1's hands warmly with a loving reassuring smile as warm golden light glows gently around both of them. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "06_dinner_together",
+      "file": "scene_06_dinner_together.jpg",
+      "status": "pending",
+      "start": 45,
+      "end": 53,
+      "khmer_text": [
+        "បាយសម្លធម្មតា តែហូបជុំគ្នាឆ្ងាញ់ជាងគេ 🍲"
+      ],
+      "vo_voice": "son",
+      "vo_lead_in": 0.2,
+      "vo_text": "ការពិតភាពជោគជ័យមិនមែនចាំដល់ថ្ងៃមានទ្រព្យរាប់លានទេ។ បាយសម្លក្តៅៗមួយពេលដែលអង្គុយញ៉ាំជុំគ្នា គឺជាសុភមង្គលធំបំផុត។",
+      "sfx": "Warm soup ladle clink, happy gentle laughter",
+      "bgm": "Uplifting heartwarming acoustic melody",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Cozy warm evening Cambodian wooden home. Male v1 and Cambodian Mom sit happily cross-legged on a colorful woven mat around steaming bowls of rice and Khmer soup, laughing warmly together under soft golden lantern light. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Steam rises softly from the warm soup bowls as Male v1 and Cambodian Mom laugh happily together over dinner. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "07_simple_call",
+      "file": "scene_07_simple_call.jpg",
+      "status": "pending",
+      "start": 53,
+      "end": 61,
+      "khmer_text": [
+        "កុំចាំថ្ងៃទំនេរធំ ត្រឹមខល ៥ នាទីរាល់សប្តាហ៍ 📞"
+      ],
+      "vo_voice": "son",
+      "vo_lead_in": 0.2,
+      "vo_text": "ទោះកូននៅឆ្ងាយប្រឹងប្រែងដើម្បីអនាគត ក៏កុំភ្លេចចំណាយពេលប្រាំនាទីរាល់សប្តាហ៍ ខលវីដេអូឱ្យម៉ែឃើញមុខ និងឮសំឡេងសើចរបស់កូន។",
+      "sfx": "Happy video-call chime, warm cheerful greeting",
+      "bgm": "Warm hopeful acoustic guitar and strings",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Bright warm split-evening video call scene. Male v1 smiles brightly holding his phone in his city room while Cambodian Mom waves joyfully on screen from her sunlit village porch surrounded by warm floating heart sparkles. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 and Cambodian Mom wave happily and laugh together over the glowing video call as warm heart sparkles float upward. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "08_cherish_now",
+      "file": "scene_08_cherish_now.jpg",
+      "status": "pending",
+      "start": 61,
+      "end": 69,
+      "khmer_text": [
+        "ប្រឹងដើម្បីអនាគត តែកុំភ្លេចស្រឡាញ់បច្ចុប្បន្ន 🌅"
+      ],
+      "vo_voice": "mom",
+      "vo_lead_in": 0.2,
+      "vo_text": "កុំទុកក្តីស្រឡាញ់ឱ្យរង់ចាំថ្ងៃក្រោយ... ចំណាយពេលស្រឡាញ់ និងថែរក្សាគ្នាឱ្យបានល្អបំផុត ចាប់ពីថ្ងៃនេះទៅ។",
+      "sfx": "Soft warm wind chime, tranquil sunset breeze",
+      "bgm": "Grand warm resolving piano and strings",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Breathtaking golden-hour Cambodian countryside path lined with palm trees and glowing rice fields. Male v1 walks gently arm-in-arm beside Cambodian Mom at an unhurried loving pace bathed in warm amber sunset rays. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 walks slowly arm-in-arm beside Cambodian Mom along the golden sunset path as warm sunbeams and petals drift softly. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 69,
+      "end": 76,
+      "khmer_text": [
+        "ពេលវេលាជាមួយពុកម៉ែ ជាទ្រព្យថ្លៃបំផុត ❤️",
+        "ថ្ងៃនេះអ្នកបានខលសួរសុខទុក្ខពុកម៉ែហើយឬនៅ? Comment 👇"
+      ],
+      "vo_voice": "son",
+      "vo_lead_in": 0.15,
+      "vo_text": "ពេលវេលាជាមួយពុកម៉ែ គឺជាទ្រព្យដ៏ថ្លៃបំផុត។ ថ្ងៃនេះអ្នកបានខលទៅសួរសុខទុក្ខពុកម៉ែហើយឬនៅ? ខំមិនប្រាប់ផង ហើយជួបគ្នានៅ Season បីណា!",
+      "sfx": "Double warm chime, deep resolving acoustic chord",
+      "bgm": "Warm acoustic melody resolves gently and fades out",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Cambodian Mom (warm kind middle-aged Cambodian mother with softly tied dark hair, gentle warm smile lines, pastel-teal traditional Khmer blouse, and patterned sampot skirt), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Minimal warm pastel cream-amber Season 2 Finale outro with a huge open upper half for Khmer captions. In the lower half, Male v1 and Cambodian Mom stand side-by-side smiling warmly waving affectionately at the viewer beneath a radiant glowing crimson-gold heart. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 and Cambodian Mom smile warmly and wave gently at the viewer as golden sparkles drift peacefully upward around the glowing heart. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          360
+        ],
+        [
+          540,
+          540
+        ]
+      ]
+    }
+  ]
+}

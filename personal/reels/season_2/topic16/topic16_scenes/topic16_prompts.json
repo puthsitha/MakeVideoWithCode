@@ -1,0 +1,294 @@
+{
+  "topic_num": 16,
+  "title": "ចេះនិយាយថា «ទេ» ដោយសុជីវធម៌ (The Art of Saying 'No' Politely Without Burnout)",
+  "category": "Career & Work",
+  "style": "DEMIC-inspired 2D flat vector motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 68,
+  "character_references": [
+    "../../../season_1/character_sheets/khmer_reel_female_character_sheet.jpg",
+    "../../../season_1/character_sheets/khmer_reel_character_sheet_v2.jpg"
+  ],
+  "voice_samples": {
+    "female": "assets/voices/stories/khunneary_female.wav",
+    "male": "assets/voices/stories/chavchet_male.wav"
+  },
+  "hard_cut_scenes": [
+    "04_pause_boundary"
+  ],
+  "badge_theme": {
+    "default_bg": [
+      30,
+      28,
+      38,
+      215
+    ],
+    "warm_bg": [
+      22,
+      72,
+      54,
+      215
+    ],
+    "alert_bg": [
+      180,
+      38,
+      32,
+      220
+    ],
+    "warm_scenes": [
+      "04_pause_boundary",
+      "06_deep_focus",
+      "07_respect_earned",
+      "08_balanced_life",
+      "09_outro"
+    ],
+    "alert_scenes": [
+      "03_burnout_pile"
+    ]
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 4,
+      "khmer_text": [
+        "ចេះតែនិយាយថា «បាទ/ចាស» រហូត...",
+        "ប្រយ័ត្នបាត់បង់ពេលជីវិតខ្លួនឯង! 🛑"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.15,
+      "vo_text": "បើអ្នកចេះតែនិយាយថា «ចាស» ឬ «បាទ» គ្រប់រឿង ប្រយ័ត្នថ្ងៃមួយបាត់បង់ពេលវេលា និងក្តីសុខខ្លួនឯងអស់!",
+      "sfx": "Stacking folder thuds, soft alarm ping",
+      "bgm": "Curious rhythmic lo-fi beat opens immediately",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Vibrant coral-slate office scene. Female v1 tries to hold a towering wobbly stack of colorful extra folders and coffee trays handed from three directions off-screen while smiling awkwardly with tiny sweat drops. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The giant tower of folders wobbles side to side in Female v1's arms as extra tasks keep sliding onto the top while she forces a polite smile. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          230
+        ],
+        [
+          540,
+          1680
+        ]
+      ]
+    },
+    {
+      "id": "01_people_pleaser",
+      "file": "scene_01_people_pleaser.jpg",
+      "status": "pending",
+      "start": 4,
+      "end": 10,
+      "khmer_text": [
+        "ខ្លាចគេអន់ចិត្ត ទើបទទួលយកគ្រប់យ៉ាង 😅"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "នៅកន្លែងធ្វើការ ពេលគេពឹងការងារក្រៅម៉ោង ឬមិត្តភក្តិបបួលផឹកស៊ីទាំងយើងហត់ យើងមិនហ៊ានបដិសេធ ព្រោះខ្លាចគេថាអាក្រក់។",
+      "sfx": "Rapid chat message pings, chair squeak",
+      "bgm": "Light upbeat yet busy office lo-fi",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers) and Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Bright modern office desk. Male v2 leans casually over holding another thick folder and a party cup icon while Female v1 nods nervously with a strained smile, even though her own laptop screen is already packed with glowing urgent clock icons. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Message bubbles pop rapidly over Female v1's laptop as she nods politely taking on the extra folder while glancing worriedly at her clock. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "02_own_dreams_pushed",
+      "file": "scene_02_own_dreams_pushed.jpg",
+      "status": "pending",
+      "start": 10,
+      "end": 16,
+      "khmer_text": [
+        "ពេល «ចាស» ដាក់គេ = «ទេ» ដាក់ខ្លួនឯង ⏳"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "តែរាល់ពេលអ្នកនិយាយថា «ចាស» ចំពោះសំណើមិនចាំបាច់របស់អ្នកដទៃ មានន័យថាអ្នកកំពុងនិយាយថា «ទេ» ចំពោះគោលដៅខ្លួនឯង។",
+      "sfx": "Soft sad chime, distant evening tick",
+      "bgm": "Moody contemplative piano pulse",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Dusk bedroom study desk. Female v1 sits exhausted looking sadly at her own closed personal journal and darkened goal star pushed off to the edge of the table while giant grey borrowed tasks fill the whole desk. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Female v1's personal glowing star dims gently at the corner of the desk as heavy grey folders cast a long shadow over it. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "03_burnout_pile",
+      "file": "scene_03_burnout_pile.jpg",
+      "status": "pending",
+      "start": 16,
+      "end": 23,
+      "khmer_text": [
+        "ធ្វើឱ្យគេពេញចិត្ត តែខ្លួនឯងអស់ថាមពល! 🪫"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "ចុងក្រោយ ការងារខ្លួនឯងធ្វើមិនទាន់ សុខភាពធ្លាក់ចុះ ចិត្តតានតឹង ហើយក៏គ្មានអ្នកណាមកឈឺឆ្អាលជំនួសអ្នកដែរ។",
+      "sfx": "Low battery power-down buzz, heavy folder crash",
+      "bgm": "Tense heavy percussion hit",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Dramatic slate-crimson alert scene. Female v1 slumps tiredly with her head resting on her folded arms at the desk beside a blinking red empty battery icon and spilled papers everywhere. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The red low-battery icon pulses urgently overhead as spilled task sheets flutter down around Female v1's slumped shoulders. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "04_pause_boundary",
+      "file": "scene_04_pause_boundary.jpg",
+      "status": "pending",
+      "start": 23,
+      "end": 30,
+      "khmer_text": [
+        "បដិសេធដោយសុជីវធម៌ គឺការគោរពខ្លួនឯង 🛡️"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.25,
+      "vo_text": "ការចេះនិយាយថា «ទេ» មិនមែនជាមនុស្សអាត្មានិយមទេ តែជាការដាក់ព្រំដែនសុខភាពឱ្យពេលវេលានិងតម្លៃរបស់អ្នក។",
+      "sfx": "Clean glass shield chime, calm breath exhale",
+      "bgm": "Clean silence then bright soothing acoustic pluck",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Clean airy pastel-mint studio scene. Female v1 stands upright calmly with a gentle confident smile inside a glowing translucent emerald circle boundary while unnecessary flying paper-plane requests bounce politely off the shield. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Female v1 smiles calmly inside her glowing emerald boundary circle as extra flying paper-plane tasks gently bounce away. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "05_polite_script",
+      "file": "scene_05_polite_script.jpg",
+      "status": "pending",
+      "start": 30,
+      "end": 38,
+      "khmer_text": [
+        "រូបមន្ត ៣ ជំហាន៖ អរគុណ + បដិសេធស្រាល + ផ្តល់ជម្រើស 💬"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "វិធីបដិសេធឱ្យទន់ភ្លន់៖ ដំបូងអរគុណដែលទុកចិត្ត បន្ទាប់មកប្រាប់ថាជាប់រវល់កិច្ចការសំខាន់ ហើយជួយណែនាំពេលវេលា ឬជម្រើសផ្សេង។",
+      "sfx": "Three crisp gentle bell chimes, warm nod",
+      "bgm": "Warm friendly acoustic lo-fi groove",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers) and Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Bright warm modern office. Female v1 smiles politely with relaxed open palms speaking warmly to Male v2; three clean glowing emerald pastel speech bubbles float gently above them without sharp edges. Male v2 nods respectfully and smiles. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Female v1 gestures warmly and Male v2 nods with a friendly understanding smile as three smooth green bubbles glow softly between them. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "06_deep_focus",
+      "file": "scene_06_deep_focus.jpg",
+      "status": "pending",
+      "start": 38,
+      "end": 46,
+      "khmer_text": [
+        "ពេលចេះកាត់បន្ថយ ការងារសំខាន់ក៏ល្អដល់កំពូល 🎯"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ពេលអ្នកក្លាហានបដិសេធរឿងរំខាន អ្នកនឹងមានពេលផ្តោតលើការងារសំខាន់បំផុត ហើយសម្រេចលទ្ធផលល្អជាងមុនទ្វេដង។",
+      "sfx": "Smooth crisp keyboard flow, target sparkle ding",
+      "bgm": "Uplifting focused piano and guitar",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Sunlit tidy desk bathed in warm golden rays. Female v1 works happily in crisp flow state on ONE glowing golden core project while a sleek emerald progress bar hits 100% cleanly. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Female v1 types smoothly with a bright focused smile as the single golden project glows brightly and the emerald progress bar fills completely. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "07_respect_earned",
+      "file": "scene_07_respect_earned.jpg",
+      "status": "pending",
+      "start": 46,
+      "end": 53,
+      "khmer_text": [
+        "មនុស្សជុំវិញខ្លួន កាន់តែគោរពពេលវេលាអ្នក ✨"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.2,
+      "vo_text": "អ្វីដែលប្លែកគឺ ពេលអ្នកឱ្យតម្លៃពេលវេលាខ្លួនឯង មនុស្សជុំវិញខ្លួនក៏ចាប់ផ្តើមគោរពព្រំដែន និងគោរពអ្នកកាន់តែខ្លាំងដែរ!",
+      "sfx": "Warm respectful chime, bright golden sparkle",
+      "bgm": "Warm hopeful acoustic melody",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers) and Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Sunny modern office hallway. Male v2 smiles respectfully giving a friendly nod as Female v1 walks confidently carrying only her single neat notebook, radiating calm high-value presence. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v2 nods warmly in respect as Female v1 walks calmly with confident upright posture and a soft golden glow. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "08_balanced_life",
+      "file": "scene_08_balanced_life.jpg",
+      "status": "pending",
+      "start": 53,
+      "end": 61,
+      "khmer_text": [
+        "សល់ពេលសម្រាប់សុខភាព និងមនុស្សជាទីស្រឡាញ់ 🌿"
+      ],
+      "vo_voice": "male",
+      "vo_lead_in": 0.2,
+      "vo_text": "ហើយពេលល្ងាច អ្នកនៅសល់កម្លាំងសម្រាប់ហាត់ប្រាណ អភិវឌ្ឍខ្លួន និងញញឹមជាមួយគ្រួសារយ៉ាងមានក្តីសុខ។",
+      "sfx": "Gentle park birdsong, refreshing breeze chime",
+      "bgm": "Triumphant warm feel-good swell",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Golden-hour pastel Phnom Penh riverside park. Female v1 jogs or walks peacefully smiling in warm sunlight with a full 100% glowing emerald energy battery icon beside blooming green trees. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Female v1 smiles peacefully enjoying the warm sunset park breeze as tiny golden sparkles rise above the full emerald battery. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 61,
+      "end": 68,
+      "khmer_text": [
+        "រៀននិយាយថា «ទេ» ចំពោះរឿងមិនចាំបាច់ ដើម្បី «ចាស» ដាក់ក្តីសុខខ្លួនឯង 💡",
+        "តើអ្នកពិបាកបដិសេធរឿងអ្វីជាងគេ? Comment 👇"
+      ],
+      "vo_voice": "female",
+      "vo_lead_in": 0.15,
+      "vo_text": "រៀននិយាយថា «ទេ» ចំពោះរឿងមិនចាំបាច់ ដើម្បីនិយាយថា «ចាស» ដាក់ក្តីសុខខ្លួនឯង។ តើអ្នកពិបាកបដិសេធរឿងអ្វីជាងគេ? ខំមិនប្រាប់ផងណា!",
+      "sfx": "Double pop chime, warm resolving guitar chord",
+      "bgm": "Warm acoustic melody resolves gently out",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Female v1 (shoulder-length dark hair tucked behind one ear with a minimalist gold hair clip, warm light-brown skin tone, pastel-peach short-sleeve button shirt, high-waisted beige trousers, white sneakers) and Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Clean minimal pastel mint-cream outro with a huge open upper half for Khmer captions. In the lower half, Female v1 and Male v2 smile warmly giving friendly thumbs-ups beside a glowing emerald shield badge. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Both characters blink warmly and give friendly bouncy thumbs-ups while soft golden sparkles drift gently upward. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          360
+        ],
+        [
+          540,
+          540
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "topic_num": 12,
+  "title": "ធ្វើការហត់ តែប្រាក់ខែនៅដដែល? (Working Hard But Salary Never Grows? Increase Your Value)",
+  "category": "Career & Work",
+  "style": "DEMIC-inspired 2D flat vector motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 70,
+  "character_references": [
+    "../../../season_1/character_sheets/khmer_reel_character_sheet.jpg",
+    "../../../season_1/character_sheets/khmer_reel_character_sheet_v2.jpg"
+  ],
+  "voice_samples": {
+    "main": "assets/voices/stories/chavchet_male.wav"
+  },
+  "hard_cut_scenes": [
+    "04_replace_wake"
+  ],
+  "badge_theme": {
+    "default_bg": [
+      30,
+      28,
+      38,
+      215
+    ],
+    "warm_bg": [
+      22,
+      72,
+      54,
+      215
+    ],
+    "alert_bg": [
+      180,
+      38,
+      32,
+      220
+    ],
+    "warm_scenes": [
+      "06_solve_bigger",
+      "07_leverage_skill",
+      "08_income_rise",
+      "09_outro"
+    ],
+    "alert_scenes": [
+      "04_replace_wake"
+    ]
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 4,
+      "khmer_text": [
+        "ធ្វើការហត់ស្ទើរស្លាប់...",
+        "តែប្រាក់ខែនៅដដែល? 💼"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.15,
+      "vo_text": "ធ្វើការហត់ស្ទើររាល់ថ្ងៃ រហូតដល់យប់ជ្រៅ តែហេតុអ្វីប្រាក់ខែនៅតែដដែលអ៊ីចឹង?",
+      "sfx": "Fast treadmill whirr, heavy sigh",
+      "bgm": "Punchy rhythmic lo-fi beat opens immediately",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Horizontal split-screen contrast divided cleanly across the center by a bold dark-brown line. TOP HALF (dim cool grey-amber office): Male v1 runs exhausted on an endless spinning office treadmill covered in sticky papers with sweat drops flying and a flat stagnant grey coin icon. BOTTOM HALF (bright sunlit mint-cream workspace): Male v2 works calmly at a clean desk building glowing golden skill-gears that lift a rising emerald coin stack. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Top half: Male v1 sprints breathlessly on the spinning office treadmill with flying sweat drops. Bottom half: Male v2 clicks glowing golden skill-gears smoothly together as the emerald coin stack climbs. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          230
+        ],
+        [
+          540,
+          1680
+        ]
+      ]
+    },
+    {
+      "id": "01_busy_trap",
+      "file": "scene_01_busy_trap.jpg",
+      "status": "pending",
+      "start": 4,
+      "end": 11,
+      "khmer_text": [
+        "ច្រឡំថា «រវល់» គឺជា «មានតម្លៃ» ⏰"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "មនុស្សជាច្រើនច្រឡំថា ការមកមុនគេ ចេញក្រោយគេ និងធ្វើការងារដដែលៗរវល់ពេញមួយថ្ងៃ នឹងធ្វើឱ្យប្រាក់ខែឡើង។",
+      "sfx": "Rapid keyboard clatter, wall clock ticking fast",
+      "bgm": "Steady ticking office lo-fi groove",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Dim late-evening office desk under a single yellow lamp. Male v1 looks tired rubbing his eyes beside a wall clock showing night and tall repetitive stacks of identical blank folders while everyone else's desk is tidy. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Clock hands spin quickly while Male v1 stamps and moves identical paper folders from left to right in an endless repetitive loop. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "02_same_year",
+      "file": "scene_02_same_year.jpg",
+      "status": "pending",
+      "start": 11,
+      "end": 17,
+      "khmer_text": [
+        "បទពិសោធន៍ ៥ ឆ្នាំ ឬ ១ ឆ្នាំដដែល ៥ ដង? 📅"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "សួរខ្លួនឯងមើល៍... តើអ្នកមានបទពិសោធន៍ប្រាំឆ្នាំពិតមែន ឬគ្រាន់តែធ្វើរឿងដដែលៗមួយឆ្នាំ ប្រាំដងជាប់គ្នា?",
+      "sfx": "Calendar page flips, dull wooden thud",
+      "bgm": "Moody contemplative piano pulse",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Clean pastel-grey conceptual scene. Male v1 stands confused looking at five identical grey calendar blocks lined up side by side, each stamped with the exact same tiny gear icon instead of growing steps. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The five identical grey blocks bob softly in sync while a faint question-mark cloud floats over Male v1's head. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "03_market_reality",
+      "file": "scene_03_market_reality.jpg",
+      "status": "pending",
+      "start": 17,
+      "end": 24,
+      "khmer_text": [
+        "ទីផ្សារបង់លុយតាម «តម្លៃ» មិនមែន «ម៉ោង» ⚖️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ការពិតដ៏សាមញ្ញគឺ ទីផ្សារមិនបង់លុយតាមភាពហត់នឿយរបស់អ្នកទេ តែគេបង់តាមទំហំបញ្ហាដែលអ្នកអាចដោះស្រាយបាន។",
+      "sfx": "Wooden balance scale creak, heavy golden weight thud",
+      "bgm": "Focused rhythmic low strings",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Clean cream-and-slate studio backdrop with a huge golden balance scale in the center. On the high light left pan sits a pile of sweaty clock icons; weighing down the heavy right pan is a glowing golden key-and-lightbulb emblem. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The golden balance scale tips decisively down on the right under the glowing problem-solving lightbulb emblem while clock icons bounce lightly up. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "04_replace_wake",
+      "file": "scene_04_replace_wake.jpg",
+      "status": "pending",
+      "start": 24,
+      "end": 32,
+      "khmer_text": [
+        "បើអ្នកណាក៏ធ្វើបាន ប្រាក់ខែមិនងាយឡើងទេ! ⚡"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.25,
+      "vo_text": "បើការងារដែលអ្នកធ្វើ សិស្សទើបរៀនចប់ ឬ AI អាចជំនួសបានក្នុងមួយសប្តាហ៍ តើហេតុអ្វីក្រុមហ៊ុនត្រូវបន្ថែមប្រាក់ខែឱ្យអ្នក?",
+      "sfx": "Sharp alarm buzz, mechanical gear snap",
+      "bgm": "Tense high-impact percussion hit",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. High-contrast crimson-slate alert scene. Male v1 steps back shocked as a glowing robotic arm and stacked replaceable puzzle blocks slide effortlessly into his desk spot, turning his grey coin bar downward. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 gasps in surprise with sweat drops as glowing automated puzzle blocks lock smoothly into the desk behind him. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "05_skill_stack",
+      "file": "scene_05_skill_stack.jpg",
+      "status": "pending",
+      "start": 32,
+      "end": 40,
+      "khmer_text": [
+        "ចាប់ផ្តើមបង្កើន «ជំនាញកម្ររកបាន» 🛠️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ផ្ទុយទៅវិញ សាកមើលអ្នកដែលចេះជំនាញពិសេស ដូចជាបច្ចេកវិទ្យា ភាសា ការដឹកនាំ ឬវិភាគទិន្នន័យឱ្យក្រុមហ៊ុនចំណេញ។",
+      "sfx": "Crisp snap-click of skill badges, soft chime",
+      "bgm": "Bright curious acoustic guitar groove kicks in",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Bright sunlit pastel-mint study corner. Male v2 calmly stacks three glowing emerald-and-gold hexagonal skill badges (a speech bubble, a laptop code gear, and a rising chart icon) together into a strong glowing triangle. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v2 smiles with quiet confidence as the three glowing skill hexagons snap together with bright golden sparks. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "06_solve_bigger",
+      "file": "scene_06_solve_bigger.jpg",
+      "status": "pending",
+      "start": 40,
+      "end": 47,
+      "khmer_text": [
+        "កុំរាប់ម៉ោងធ្វើការ រាប់លទ្ធផលដែលអ្នកបង្កើត ✨"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ជំនួសឱ្យការរង់ចាំគេបញ្ជា សួរខ្លួនឯងរាល់ថ្ងៃថា តើថ្ងៃនេះខ្ញុំអាចជួយក្រុម និងអតិថិជនឱ្យប្រសើរជាងមុនបែបណា?",
+      "sfx": "Bright lightbulb ding, warm team applause chime",
+      "bgm": "Uplifting warm piano and guitar",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers) and Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Bright warm modern Phnom Penh office. Male v2 stands confidently beside a clean presentation easel showing a tangled red knot turning into a smooth glowing emerald arrow while Male v1 watches attentively and takes notes. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v2 gestures calmly as the tangled knot icon smooths into a bright emerald arrow and Male v1 nods with sudden insight. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "07_leverage_skill",
+      "file": "scene_07_leverage_skill.jpg",
+      "status": "pending",
+      "start": 47,
+      "end": 54,
+      "khmer_text": [
+        "ចំណាយ ១ ម៉ោងរាល់ល្ងាច វិនិយោគលើខួរក្បាល 📚"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ប្រើពេលត្រឹមតែមួយម៉ោងរាល់ល្ងាច រៀនជំនាញថ្មី សួររៀមច្បង ហើយកត់ត្រាស្នាដៃដែលអ្នកសម្រេចបានជាប្រចាំ។",
+      "sfx": "Book page turn, gentle keyboard click, golden sparkle",
+      "bgm": "Inspiring steady lo-fi acoustic swell",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Cozy warm sunlit evening desk. Male v1 now wears a focused determined smile, studying from an open book and laptop beside a glowing golden battery charging upward from 50% to 100%. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The golden skill battery fills smoothly upward while Male v1 writes notes and soft sparkles rise above his laptop. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "08_income_rise",
+      "file": "scene_08_income_rise.jpg",
+      "status": "pending",
+      "start": 54,
+      "end": 62,
+      "khmer_text": [
+        "ពេលតម្លៃខ្លួនកើន ប្រាក់ខែរត់តាមអ្នកឯង 🚀"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ពេលតម្លៃ និងសមត្ថភាពដោះស្រាយបញ្ហារបស់អ្នកកើនឡើង ប្រាក់ខែ និងឱកាសល្អៗនឹងរត់មករកអ្នកដោយឯកឯង!",
+      "sfx": "Ascending chime arpeggio, warm coin cascade",
+      "bgm": "Triumphant feel-good melody",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Radiant pastel gold-mint terrace. Male v1 and Male v2 stand together smiling proudly atop rising emerald stair steps backed by a tall glowing golden arrow and gleaming coin stars. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Both friends smile confidently as warm sunlight rays expand behind the rising emerald staircase and golden sparkles float upward. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 62,
+      "end": 70,
+      "khmer_text": [
+        "កុំគ្រាន់តែធ្វើការហត់ ត្រូវបង្កើនតម្លៃខ្លួន 💡",
+        "ឆ្នាំនេះអ្នកចង់រៀនជំនាញអ្វីបន្ថែម? Comment 👇"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.15,
+      "vo_text": "កុំគ្រាន់តែធ្វើការហត់ ត្រូវបង្កើនតម្លៃខ្លួនរាល់ថ្ងៃ។ ឆ្នាំនេះអ្នកចង់រៀនជំនាញអ្វីបន្ថែម? ខំមិនប្រាប់គ្នាផងណា!",
+      "sfx": "Double pop chime, warm resolving guitar chord",
+      "bgm": "Warm acoustic melody resolves cleanly out",
+      "image_prompt": "Use BOTH attached character reference sheets to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers) and Male v2 (textured swept short black hair, thin dark-brown rounded glasses, warm light-brown skin tone, sage-green short-sleeve open overshirt over cream-white tee, charcoal-grey chinos, cream sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Clean airy pastel mint-cream outro with a huge uncluttered upper half for Khmer captions. In the lower half, Male v1 and Male v2 give friendly confident thumbs-ups beside a glowing golden skill gear and rising green sprout. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 and Male v2 blink warmly and give bouncy thumbs-ups beside the gently turning golden gear and sparkles. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          360
+        ],
+        [
+          540,
+          540
+        ]
+      ]
+    }
+  ]
+}

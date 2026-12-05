@@ -1,0 +1,292 @@
+{
+  "topic_num": 13,
+  "title": "ជំងឺ «ចាំថ្ងៃស្អែក» — ក្បួន ៥ នាទីឈ្នះភាពខ្ជិល (Beating Procrastination With the 5-Minute Rule)",
+  "category": "Mindset & Habits",
+  "style": "DEMIC-inspired 2D flat vector motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 68,
+  "character_references": [
+    "../../../season_1/character_sheets/khmer_reel_character_sheet.jpg"
+  ],
+  "voice_samples": {
+    "main": "assets/voices/stories/king_male.wav"
+  },
+  "hard_cut_scenes": [
+    "04_five_min_hack"
+  ],
+  "badge_theme": {
+    "default_bg": [
+      30,
+      28,
+      38,
+      215
+    ],
+    "warm_bg": [
+      22,
+      72,
+      54,
+      215
+    ],
+    "alert_bg": [
+      180,
+      38,
+      32,
+      220
+    ],
+    "warm_scenes": [
+      "04_five_min_hack",
+      "06_momentum_wheel",
+      "07_finished_joy",
+      "08_compound_action",
+      "09_outro"
+    ],
+    "alert_scenes": [
+      "03_tomorrow_trap"
+    ]
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 4,
+      "khmer_text": [
+        "ពាក្យមួយម៉ាត់ដែលសម្លាប់ក្តីសុបិន...",
+        "គឺពាក្យថា «ចាំថ្ងៃស្អែក»! ⏳"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.15,
+      "vo_text": "ពាក្យមួយម៉ាត់ដែលសម្លាប់ក្តីសុបិនរបស់មនុស្សរាប់លាននាក់ គឺពាក្យថា «ចាំថ្ងៃស្អែក»!",
+      "sfx": "Heavy stone chain drop, echoing clock tick",
+      "bgm": "Moody rhythmic lo-fi pulse opens immediately",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Dramatic cool twilight room scene. Male v1 sits frozen in a chair staring at a blank open notebook while a gigantic glowing hourglass and heavy grey procrastination boulders block the path ahead toward a bright distant star. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Sand pours rapidly down the giant glowing hourglass while Male v1 hesitates with sweat drops and the grey boulders loom heavy. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          230
+        ],
+        [
+          540,
+          1680
+        ]
+      ]
+    },
+    {
+      "id": "01_scroll_loop",
+      "file": "scene_01_scroll_loop.jpg",
+      "status": "pending",
+      "start": 4,
+      "end": 10,
+      "khmer_text": [
+        "ដឹងថាត្រូវធ្វើ តែចេះតែអូសទូរស័ព្ទ 📱"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "អ្នកដឹងច្បាស់ថា ត្រូវអានសៀវភៅ ហាត់ប្រាណ ឬធ្វើគម្រោងសំខាន់ តែម្រាមដៃចេះតែអូសទូរស័ព្ទម្តងប្រាំនាទីទៀតរហូត។",
+      "sfx": "Thumb scroll swipes, hypnotic soft notification chimes",
+      "bgm": "Mellow hypnotic evening lo-fi groove",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Moody blue-lit Phnom Penh bedroom desk. Male v1 slumps sideways in his chair scrolling his glowing smartphone while an untouched stack of books and open laptop sit right beside him under a dimming lamp. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Blue screen light flickers across Male v1's tired face as his thumb scrolls endlessly while time ticks fast on the desk clock. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "02_giant_mountain",
+      "file": "scene_02_giant_mountain.jpg",
+      "status": "pending",
+      "start": 10,
+      "end": 16,
+      "khmer_text": [
+        "ខួរក្បាលខ្លាចការងារធំ ទើបរត់គេច 🏔️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "មូលហេតុមិនមែនមកពីអ្នកខ្ជិលទេ តែមកពីខួរក្បាលអ្នកមើលឃើញកិច្ចការនោះធំដូចភ្នំ ទើបវាចុចប៊ូតុងរត់គេច។",
+      "sfx": "Deep intimidating rumble, faint warning ping",
+      "bgm": "Slightly tense ambient pulse",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Atmospheric slate-blue conceptual hillside. Male v1 looks tiny at the bottom staring up nervously at a gigantic steep grey mountain shaped out of stacked books, dumbbells, and messy papers looming into dark mist. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Dark mist swirls around the towering mountain of giant tasks while Male v1 takes an intimidated half-step backward. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "03_tomorrow_trap",
+      "file": "scene_03_tomorrow_trap.jpg",
+      "status": "pending",
+      "start": 16,
+      "end": 23,
+      "khmer_text": [
+        "ថ្ងៃស្អែកក្លាយជាខែក្រោយ និងឆ្នាំក្រោយ! 📅"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "លទ្ធផលគឺ ថ្ងៃស្អែកក្លាយជាសប្តាហ៍ក្រោយ សប្តាហ៍ក្រោយក្លាយជាឆ្នាំក្រោយ ហើយអារម្មណ៍ស្តាយក្រោយក៏កើតឡើងរាល់យប់។",
+      "sfx": "Rapid calendar tear whooshes, heavy gong thud",
+      "bgm": "Tense urgent percussion",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Dramatic crimson-grey alert scene. Calendar sheets fly wildly off a wall calendar around Male v1 as he holds his head in regret surrounded by empty dust clouds and a depleted red battery icon. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Blank calendar pages tear away in rapid gusts around Male v1 while the red battery bar drops toward zero. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "04_five_min_hack",
+      "file": "scene_04_five_min_hack.jpg",
+      "status": "pending",
+      "start": 23,
+      "end": 31,
+      "khmer_text": [
+        "ប្រើក្បួន ៥ នាទី៖ ធ្វើឱ្យបានតែ ៥ នាទីសិន! ⏱️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.25,
+      "vo_text": "ដំណោះស្រាយខ្លាំងបំផុតគឺ «ក្បួនប្រាំនាទី»៖ កុំបង្ខំខ្លួនឯងធ្វើឱ្យចប់ គ្រាន់តែសន្យាធ្វើត្រឹមប្រាំនាទីប៉ុណ្ណោះ!",
+      "sfx": "Crisp stopwatch click, bright lightbulb DING",
+      "bgm": "Sudden clean silence then bright upbeat acoustic pluck",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Bright airy pastel-mint breakthrough scene. A sleek glowing emerald-and-gold circular stopwatch slices away the heavy grey mountain, revealing one tiny approachable glowing step right at Male v1's feet as a golden lightbulb shines above him. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The bright emerald stopwatch clicks cleanly, shrinking the intimidating dark mountain into one tiny glowing green stepping block as Male v1 smiles relieved. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "05_tiny_start",
+      "file": "scene_05_tiny_start.jpg",
+      "status": "pending",
+      "start": 31,
+      "end": 38,
+      "khmer_text": [
+        "ដាក់ទូរស័ព្ទឆ្ងាយដៃ ហើយចាប់ផ្តើមភ្លាម ✍️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "បើចង់អានសៀវភៅ បើកអានតែពីរទំព័រ។ បើចង់ហាត់ប្រាណ ពាក់ស្បែកជើងចេញដើរប្រាំនាទី។ ធ្វើឱ្យតូចបំផុតកុំឱ្យខួរក្បាលខ្លាច។",
+      "sfx": "Phone set softly down, pen click, crisp page turn",
+      "bgm": "Light cheerful acoustic groove",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Sunny clean Phnom Penh wooden desk. Male v1 places his dark silent smartphone face-down neatly across the room and calmly opens a single crisp notebook page and pen with a relaxed, focused smile. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 smoothly sets the dark phone away, opens his notebook, and writes the first smooth line as warm morning light brightens the desk. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "06_momentum_wheel",
+      "file": "scene_06_momentum_wheel.jpg",
+      "status": "pending",
+      "start": 38,
+      "end": 46,
+      "khmer_text": [
+        "ចាប់ផ្តើមបាន ៥ នាទី ចិត្តនឹងចង់បន្តឯង ⚙️"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "អស្ចារ្យត្រង់ថា ពេលអ្នកឆ្លងផុតប្រាំនាទីដំបូងបាន ខួរក្បាលនឹងចូលក្នុងចង្វាក់ ហើយភាគច្រើនអ្នកនឹងធ្វើបន្តដល់ចប់ដោយមិនដឹងខ្លួន!",
+      "sfx": "Heavy flywheel spinning faster, rising magical chimes",
+      "bgm": "Uplifting driving strings and acoustic guitar",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Dynamic pastel mint-gold motion backdrop. A large glowing emerald flywheel behind Male v1 gains bright golden speed rings as he works happily in flow state, turning small green ticks into a smooth fast track. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The glowing emerald flywheel accelerates smoothly with trailing golden sparks while Male v1 works effortlessly in focused flow. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "07_finished_joy",
+      "file": "scene_07_finished_joy.jpg",
+      "status": "pending",
+      "start": 46,
+      "end": 54,
+      "khmer_text": [
+        "អារម្មណ៍ពេលធ្វើចប់ សប្បាយជាងលេងទូរស័ព្ទឆ្ងាយ ✨"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "អារម្មណ៍មោទនភាពក្រោយធ្វើកិច្ចការចប់មួយ វាស្រស់ស្រាយ និងផ្តល់កម្លាំងចិត្តខ្លាំងជាងការអូសទូរស័ព្ទចោលរាប់ម៉ោងឆ្ងាយណាស់!",
+      "sfx": "Crisp emerald checkmark pop, warm bird chirp",
+      "bgm": "Bright celebratory acoustic melody",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Radiant sunlit balcony. Male v1 stretches his arms happily breathing fresh morning air beside a floating translucent checklist filled completely with bright glowing emerald checkmarks and warm sparkles. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Bright emerald checkmarks pop smoothly onto the floating checklist while Male v1 smiles proudly in warm morning sunlight. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "08_compound_action",
+      "file": "scene_08_compound_action.jpg",
+      "status": "pending",
+      "start": 54,
+      "end": 61,
+      "khmer_text": [
+        "សកម្មភាពតូចថ្ងៃនេះ = ទម្លាប់ធំថ្ងៃមុខ 🚀"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.2,
+      "vo_text": "ឈប់រង់ចាំអារម្មណ៍ល្អទើបធ្វើ ព្រោះអារម្មណ៍ល្អកើតឡើងក្រោយពេលអ្នកចាប់ផ្តើមធ្វើប្រាំនាទីដំបូង!",
+      "sfx": "Energetic upward whoosh, warm sparkle shimmer",
+      "bgm": "Triumphant warm acoustic swell",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Golden-hour pastel hilltop path. Male v1 walks briskly upward along a glowing trail of five-minute emerald stepping stones leading straight toward a bright golden sunrise trophy. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 steps energetically up the glowing emerald stones as golden sparkles rise along the trail ahead. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 61,
+      "end": 68,
+      "khmer_text": [
+        "កុំចាំថ្ងៃស្អែក សាក ៥ នាទីឥឡូវនេះ! ⏱️",
+        "តើមានរឿងអ្វីដែលអ្នកពន្យារពេលយូរហើយ? Comment 👇"
+      ],
+      "vo_voice": "main",
+      "vo_lead_in": 0.15,
+      "vo_text": "កុំចាំថ្ងៃស្អែក សាកធ្វើប្រាំនាទីឥឡូវនេះ! តើមានរឿងអ្វីដែលអ្នកពន្យារពេលយូរហើយ? ខំមិនប្រាប់គ្នាផងណា!",
+      "sfx": "Double pop chime, warm resolving chord",
+      "bgm": "Warm acoustic melody fades gently",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Male v1 (neat short black hair, warm light-brown skin tone, pastel-blue short-sleeve button-up shirt, dark navy trousers, white sneakers), crisp dark-brown 2D flat vector outlines and flat cel shading in modern DEMIC motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Clean minimal pastel mint-cream outro with a huge open upper half for Khmer captions. In the lower half, Male v1 smiles warmly giving an energetic thumbs-up beside a glowing emerald stopwatch icon and golden sparks. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Male v1 blinks warmly and gives a bouncy thumbs-up beside the softly pulsing emerald stopwatch while sparkles drift upward. Clean 2D DEMIC physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          360
+        ],
+        [
+          540,
+          540
+        ]
+      ]
+    }
+  ]
+}
