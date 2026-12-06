@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FB Page Scheduler</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="popup-header">
+    <div class="title-wrap">
+      <img src="../icons/icon48.png" alt="Icon" class="popup-icon" />
+      <div>
+        <h1>FB Page Scheduler</h1>
+        <p id="today-label" class="muted">Today</p>
+      </div>
+    </div>
+    <button id="open-dashboard-btn" class="btn btn-primary btn-sm" type="button">Dashboard</button>
+  </header>
+
+  <section class="quota-card">
+    <div class="quota-top">
+      <div>
+        <div class="quota-title">Today's Daily Reel Quota</div>
+        <div class="quota-value" id="popup-quota-value">0 / 3 Reels</div>
+      </div>
+      <div class="stepper">
+        <button id="cap-minus-btn" class="step-btn" type="button" title="Decrease today's Reel cap">-</button>
+        <button id="cap-plus-btn" class="step-btn" type="button" title="Increase today's Reel cap">+</button>
+      </div>
+    </div>
+    <div class="progress-track">
+      <div id="popup-quota-bar" class="progress-fill" style="width:0%"></div>
+    </div>
+  </section>
+
+  <section id="popup-runner-box" class="runner-box hidden">
+    <span class="dot"></span>
+    <span id="popup-runner-text">Running...</span>
+  </section>
+
+  <section class="upcoming-section">
+    <div class="section-head">
+      <h2>Upcoming Queued Posts</h2>
+      <span id="queued-total-badge" class="count-pill">0</span>
+    </div>
+    <div id="upcoming-list" class="upcoming-list"></div>
+  </section>
+
+  <footer class="popup-footer">
+    <button id="popup-run-btn" class="btn btn-primary" type="button">Run Queue Now</button>
+    <button id="popup-stop-btn" class="btn btn-danger hidden" type="button">Stop Queue</button>
+    <button id="popup-meta-btn" class="btn btn-secondary" type="button">Business Suite</button>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

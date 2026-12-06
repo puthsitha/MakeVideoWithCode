@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FB Page Multi-Media &amp; Reel Scheduler</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <img src="../icons/icon48.png" alt="Logo" class="brand-icon" />
+      <div>
+        <h1>FB Page Multi-Media &amp; Reel Scheduler</h1>
+        <p class="subtitle">Schedule multi-photo posts &amp; Reels on exact dates with daily Reel limit management</p>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="quota-pill" id="header-quota-pill">
+        <span class="pill-label">Today's Reels</span>
+        <strong id="header-quota-text">0 / 3</strong>
+      </div>
+      <button class="btn btn-secondary" id="open-meta-btn" type="button">Open Business Suite</button>
+      <button class="btn btn-primary" id="run-queue-btn" type="button">Run Queue</button>
+      <button class="btn btn-danger hidden" id="stop-queue-btn" type="button">Stop Queue</button>
+    </div>
+  </header>
+
+  <div id="runner-banner" class="runner-banner hidden">
+    <span class="pulse-dot"></span>
+    <span id="runner-banner-text">Running automation...</span>
+  </div>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="create" type="button">Create &amp; Schedule</button>
+    <button class="tab-btn" data-tab="queue" type="button">Schedule Queue <span class="tab-badge" id="queue-count-badge">0</span></button>
+    <button class="tab-btn" data-tab="reels" type="button">Daily Reel Manager</button>
+    <button class="tab-btn" data-tab="settings" type="button">Settings &amp; Logs</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: CREATE & SCHEDULE -->
+    <section id="tab-create" class="tab-panel active">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h2 id="form-heading">New Scheduled Post</h2>
+            <button id="cancel-edit-btn" class="btn btn-ghost btn-sm hidden" type="button">Cancel Edit</button>
+          </div>
+
+          <div class="mode-switch" role="group" aria-label="Post Mode">
+            <button type="button" class="mode-btn active" data-mode="photo">Multi-Photo Post</button>
+            <button type="button" class="mode-btn" data-mode="reel">Single Reel</button>
+            <button type="button" class="mode-btn" data-mode="bulk-reel">Bulk Reels (Auto-Distribute)</button>
+          </div>
+
+          <!-- Dropzone -->
+          <div id="dropzone" class="dropzone" tabindex="0">
+            <input id="media-file-input" type="file" multiple accept="image/*" class="hidden-input" />
+            <div class="dropzone-content">
+              <div class="dropzone-title" id="dropzone-title">Drop photos here or click to browse</div>
+              <div class="dropzone-sub" id="dropzone-sub">Select one or multiple images (JPG, PNG, WebP) for your multi-photo post</div>
+            </div>
+          </div>
+
+          <div id="media-preview-list" class="media-preview-list"></div>
+
+          <!-- Reel Thumbnail, Subtitle, Playlist & Story (shown in Reel / Bulk Reel modes) -->
+          <div id="reel-extras-section" class="reel-extras-wrap hidden">
+            <div class="reel-extras">
+              <div class="extra-upload-box">
+                <div class="extra-header">
+                  <label for="reel-thumbnail-input">Reel Thumbnail (Optional)</label>
+                  <button type="button" id="clear-thumbnail-btn" class="btn btn-ghost btn-xs hidden">Clear</button>
+                </div>
+                <input type="file" id="reel-thumbnail-input" accept="image/*" class="hidden-input" />
+                <button type="button" id="pick-thumbnail-btn" class="btn btn-secondary btn-sm">Choose Cover Image</button>
+                <div id="thumbnail-preview-wrap" class="extra-preview hidden">
+                  <img id="thumbnail-preview-img" alt="Reel thumbnail preview" />
+                  <span id="thumbnail-preview-name" class="muted"></span>
+                </div>
+              </div>
+
+              <div class="extra-upload-box">
+                <div class="extra-header">
+                  <label for="reel-subtitle-input">Reel Subtitle (.srt / .vtt)</label>
+                  <button type="button" id="clear-subtitle-btn" class="btn btn-ghost btn-xs hidden">Clear</button>
+                </div>
+                <input type="file" id="reel-subtitle-input" accept=".srt,.vtt,text/plain" class="hidden-input" />
+                <button type="button" id="pick-subtitle-btn" class="btn btn-secondary btn-sm">Choose Subtitle File</button>
+                <div id="subtitle-preview-wrap" class="extra-preview hidden">
+                  <span class="badge badge-reel">SRT/VTT</span>
+                  <span id="subtitle-preview-name" class="muted"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="reel-options-row">
+              <div class="form-group" style="margin-bottom:0;">
+                <label for="reel-playlist-name">Add to Playlist (optional)</label>
+                <input type="text" id="reel-playlist-name" placeholder="Exact Facebook Playlist name (leave blank to skip)" />
+              </div>
+              <div class="extra-upload-box" style="justify-content:center;">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="reel-share-story" />
+                  <span><strong>Share to Facebook Story</strong><br /><span class="muted">Toggle "Share to -> Facebook story" on Meta</span></span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Metadata .md Importer -->
+          <div id="metadata-dropzone" class="metadata-import-bar">
+            <input type="file" id="metadata-md-input" accept=".md,.markdown,.txt" class="hidden-input" />
+            <div>
+              <strong>Import Metadata (.md)</strong>
+              <div class="muted" id="metadata-status-text">Drop or upload a .md file to auto-detect Topic, Description &amp; Tags</div>
+            </div>
+            <button type="button" id="import-metadata-btn" class="btn btn-secondary btn-sm">Upload .md</button>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="scheduled-date" id="date-label">Scheduled Date</label>
+              <input type="date" id="scheduled-date" required />
+            </div>
+            <div class="form-group" id="time-group">
+              <label for="scheduled-time">Scheduled Time (<span id="tz-badge">Asia/Phnom_Penh</span>)</label>
+              <input type="time" id="scheduled-time" value="09:00" required />
+            </div>
+          </div>
+
+          <!-- Reel Quota Alert Box -->
+          <div id="quota-alert-box" class="quota-box hidden">
+            <div>
+              <strong id="quota-box-title">Daily Reel Quota</strong>
+              <div id="quota-box-desc" class="muted"></div>
+            </div>
+            <button id="jump-next-slot-btn" class="btn btn-secondary btn-sm hidden" type="button">Jump to Next Available Date</button>
+          </div>
+
+          <div class="form-group">
+            <label for="post-topic">Topic / Title (optional)</label>
+            <input type="text" id="post-topic" placeholder="Post or Reel topic / title..." />
+          </div>
+
+          <div class="form-group">
+            <label for="post-caption">Caption / Description</label>
+            <textarea id="post-caption" rows="4" placeholder="Write your Facebook Page post caption or Reel description..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="post-hashtags">Tags / Hashtags (optional)</label>
+            <input type="text" id="post-hashtags" placeholder="#reels #facebook #marketing" />
+          </div>
+
+          <div class="form-actions">
+            <button id="save-post-btn" class="btn btn-primary" type="button">Add to Schedule Queue</button>
+          </div>
+          <div id="form-feedback" class="feedback hidden"></div>
+        </div>
+
+        <!-- Right column: Bulk Reel Distribution Preview OR Selected Date Preview -->
+        <div class="card">
+          <div class="card-header">
+            <h2 id="side-panel-title">Selected Date Overview</h2>
+          </div>
+
+          <div id="single-date-overview">
+            <div class="stat-grid">
+              <div class="stat-box">
+                <span class="stat-label">Date</span>
+                <strong id="overview-date">-</strong>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Reels Scheduled</span>
+                <strong id="overview-reels">0 / 3</strong>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Photo Posts</span>
+                <strong id="overview-photos">0</strong>
+              </div>
+            </div>
+            <h3 class="section-sub">Posts on this date</h3>
+            <div id="overview-day-posts" class="mini-list"></div>
+          </div>
+
+          <div id="bulk-reel-preview" class="hidden">
+            <p class="muted">
+              Bulk Reels automatically spreads uploaded videos across consecutive days starting from your chosen Start Date, strictly respecting your daily Reel cap and any per-date overrides.
+            </p>
+            <div id="bulk-plan-list" class="bulk-plan-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: SCHEDULE QUEUE -->
+    <section id="tab-queue" class="tab-panel">
+      <div class="card">
+        <div class="toolbar">
+          <div class="toolbar-filters">
+            <select id="filter-status">
+              <option value="all">All Statuses</option>
+              <option value="queued">Queued</option>
+              <option value="running">Running</option>
+              <option value="scheduled">Scheduled</option>
+              <option value="failed">Failed</option>
+            </select>
+            <select id="filter-type">
+              <option value="all">All Types</option>
+              <option value="photo">Multi-Photo Posts</option>
+              <option value="reel">Reels</option>
+            </select>
+            <input type="date" id="filter-date" title="Filter by specific date" />
+            <button id="clear-filters-btn" class="btn btn-ghost btn-sm" type="button">Clear</button>
+          </div>
+          <div class="toolbar-actions">
+            <button id="clear-scheduled-btn" class="btn btn-secondary btn-sm" type="button">Clear Scheduled</button>
+            <button id="run-queue-btn-2" class="btn btn-primary btn-sm" type="button">Run All Queued</button>
+          </div>
+        </div>
+
+        <div id="queue-list" class="queue-list"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: DAILY REEL MANAGER -->
+    <section id="tab-reels" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Daily Reel Cap Settings</h2>
+          <div class="form-group">
+            <label for="global-reel-limit">Default Maximum Reels per Day</label>
+            <div class="inline-controls">
+              <input type="number" id="global-reel-limit" min="0" max="50" value="3" />
+              <button id="save-global-limit-btn" class="btn btn-primary btn-sm" type="button">Save Default</button>
+            </div>
+            <div class="preset-chips">
+              <button type="button" class="chip preset-limit-btn" data-limit="1">1 / day</button>
+              <button type="button" class="chip preset-limit-btn" data-limit="2">2 / day</button>
+              <button type="button" class="chip preset-limit-btn" data-limit="3">3 / day</button>
+              <button type="button" class="chip preset-limit-btn" data-limit="5">5 / day</button>
+              <button type="button" class="chip preset-limit-btn" data-limit="10">10 / day</button>
+            </div>
+          </div>
+
+          <hr class="divider" />
+
+          <h3>Default Daily Reel Time Slots</h3>
+          <p class="muted">Used when auto-distributing Reels or jumping to the next available date.</p>
+          <div id="time-slots-list" class="slots-list"></div>
+          <div class="inline-controls">
+            <input type="time" id="new-time-slot" value="12:00" />
+            <button id="add-time-slot-btn" class="btn btn-secondary btn-sm" type="button">Add Slot</button>
+          </div>
+
+          <hr class="divider" />
+
+          <h3>Per-Date Reel Limit Override</h3>
+          <p class="muted">Set a custom cap for an exact date (e.g., <code>0</code> to pause Reels on a holiday, or <code>6</code> for a launch day).</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="override-date">Date</label>
+              <input type="date" id="override-date" />
+            </div>
+            <div class="form-group">
+              <label for="override-limit">Max Reels</label>
+              <input type="number" id="override-limit" min="0" max="50" value="5" />
+            </div>
+          </div>
+          <button id="save-override-btn" class="btn btn-secondary btn-sm" type="button">Set Date Override</button>
+          <div id="overrides-list" class="overrides-list"></div>
+        </div>
+
+        <div class="card">
+          <h2>14-Day Reel Capacity Forecast</h2>
+          <p class="muted">Click any date below to adjust its Reel cap or jump straight to scheduling on it.</p>
+          <div id="forecast-list" class="forecast-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: SETTINGS & LOGS -->
+    <section id="tab-settings" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Meta Business Suite Automation Settings</h2>
+          <div class="form-group">
+            <label for="setting-asset-id">Page Asset ID (optional)</label>
+            <input type="text" id="setting-asset-id" placeholder="e.g. 123456789012345" />
+            <small class="muted">Find this in your browser URL when viewing your Page in Meta Business Suite: <code>?asset_id=...</code></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="setting-timezone">Local Timezone</label>
+              <input type="text" id="setting-timezone" value="Asia/Phnom_Penh" placeholder="Asia/Phnom_Penh" />
+            </div>
+            <div class="form-group">
+              <label for="setting-default-playlist">Default Reel Playlist (optional)</label>
+              <input type="text" id="setting-default-playlist" placeholder="e.g. Finance Tips" />
+            </div>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="setting-default-share-story" />
+              <span><strong>Default Share Reels to Facebook Story:</strong> Pre-check "Share to Facebook Story" for new Reels.</span>
+            </label>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="setting-pause-review" checked />
+              <span><strong>Review Mode (Recommended):</strong> Fill media, caption &amp; exact date/time, then pause so you can verify before clicking final Schedule.</span>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="setting-delay">Delay Between Posts (sec)</label>
+              <input type="number" id="setting-delay" min="3" max="300" value="15" />
+            </div>
+            <div class="form-group">
+              <label for="setting-timeout">Upload Wait Timeout (sec)</label>
+              <input type="number" id="setting-timeout" min="30" max="600" value="180" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="setting-selectors">Custom Selector / Label Overrides (JSON, optional)</label>
+            <textarea id="setting-selectors" rows="4" placeholder='{"submitButtonLabel": "Schedule"}'></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button id="save-settings-btn" class="btn btn-primary" type="button">Save Settings</button>
+            <button id="clear-all-data-btn" class="btn btn-danger btn-sm" type="button">Reset All Scheduled Data</button>
+          </div>
+          <div id="settings-feedback" class="feedback hidden"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Activity Logs</h2>
+            <button id="clear-logs-btn" class="btn btn-ghost btn-sm" type="button">Clear Logs</button>
+          </div>
+          <div id="logs-list" class="logs-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

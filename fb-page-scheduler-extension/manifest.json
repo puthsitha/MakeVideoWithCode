@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "FB Page Multi-Media & Reel Scheduler",
+  "version": "1.0.0",
+  "description": "Schedule Facebook Page multi-photo posts and Reels on specific dates with daily Reel limit management via Meta Business Suite.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting",
+    "unlimitedStorage",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://business.facebook.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://business.facebook.com/*"
+      ],
+      "js": [
+        "content/business-suite-automator.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
