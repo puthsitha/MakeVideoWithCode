@@ -816,7 +816,7 @@ def generate_topic_thumbnail(topic_num: int) -> Path:
     px0 = (W - total_w) // 2
 
     is_horizontal_split = "horizontal split-screen" in str(hook_scene.get("image_prompt", "")).lower()
-    py0 = 44 if is_horizontal_split else 210
+    py0 = 44 if is_horizontal_split else 64
 
     draw.rounded_rectangle([px0, py0, px0 + ew, py0 + eh], radius=eh // 2, fill=pill_bg, outline=(255, 232, 84, 240), width=3)
     canvas.alpha_composite(ep_txt, (px0 + (ew - ep_txt.width) // 2, py0 + (eh - ep_txt.height) // 2))
@@ -865,16 +865,16 @@ def generate_topic_thumbnail(topic_num: int) -> Path:
             title_km,
             cache_dir,
             "title_main",
-            font_size=60 if len(title_km) <= 28 else 52,
+            font_size=56 if len(title_km) <= 28 else 46,
             max_width=900,
             hex_color="FFE854",
             shadow=1,
             font_name="Battambang-Black",
         )
         card_w = min(W - 72, im_title.width + 80)
-        card_h = im_title.height + 44
+        card_h = im_title.height + 36
         bx0 = (W - card_w) // 2
-        by0 = (925 - card_h // 2) if is_horizontal_split else (py0 + eh + 24)
+        by0 = (925 - card_h // 2) if is_horizontal_split else (py0 + eh + 18)
         draw.rounded_rectangle([bx0 + 6, by0 + 10, bx0 + card_w + 6, by0 + card_h + 10], radius=30, fill=(8, 8, 16, 165))
         draw.rounded_rectangle([bx0, by0, bx0 + card_w, by0 + card_h], radius=30, fill=(22, 22, 34, 238), outline=(255, 232, 84, 250), width=5)
         canvas.alpha_composite(im_title, ((W - im_title.width) // 2, by0 + (card_h - im_title.height) // 2))
