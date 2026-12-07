@@ -878,7 +878,7 @@ def render_reel_video(
         sid = str(sc_t["scene_id"])
         prebuilt[sid] = PrebuiltScene(spec_map[sid], episode, theme, cache_dir)
 
-    watermark = prepare_watermark(W, H, is_bgr=False)
+    watermark = prepare_watermark(W, H, is_bgr=False, channel="tech")
 
     # Save 4 verification keyframes (one per scene — mid-scene showing upcoming blurred + active sharp + done strikethrough/checkbox!)
     preview_dir = out_dir / "preview_frames"

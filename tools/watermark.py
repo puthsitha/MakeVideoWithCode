@@ -2,9 +2,10 @@
 Shared Channel Watermark Overlay Helper
 Location: tools/watermark.py
 
-Loads `assets/logos/my_experience_logo.png` once, pre-scales it with a subtle
-drop shadow for contrast on both light and dark scenes, and composites it fast
-in-place onto either RGB24 (Reels) or BGR24 (YouTube) NumPy video frames.
+Loads the channel's transparent PNG logo once (`personal/my_experience_logo.png`
+or `tech/tech_time_transparent.png`), pre-scales it with a subtle drop shadow
+for contrast on both light and dark scenes, and composites it fast in-place onto
+either RGB24 (Reels) or BGR24 (YouTube) NumPy video frames.
 """
 
 from __future__ import annotations
@@ -17,7 +18,9 @@ import numpy as np
 from PIL import Image, ImageFilter
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
-DEFAULT_WATERMARK_PATH = ROOT_DIR / "assets" / "logos" / "my_experience_logo.png"
+PERSONAL_WATERMARK_PATH = ROOT_DIR / "assets" / "logos" / "personal" / "my_experience_logo.png"
+TECH_WATERMARK_PATH = ROOT_DIR / "assets" / "logos" / "tech" / "tech_time_transparent.png"
+DEFAULT_WATERMARK_PATH = PERSONAL_WATERMARK_PATH
 
 
 @dataclass(frozen=True)
@@ -30,6 +33,25 @@ class PreparedWatermark:
     y0: int
 
 
+def _resolve_logo_path(channel: str, logo_path: Optional[Path]) -> Path:
+    if logo_path is not None:
+        return logo_path
+    if channel.lower() == "tech":
+        candidates = [
+            TECH_WATERMARK_PATH,
+            ROOT_DIR / "assets" / "logos" / "tech" / "tech_time_watermark.png",
+        ]
+    else:
+        candidates = [
+            PERSONAL_WATERMARK_PATH,
+            ROOT_DIR / "assets" / "logos" / "my_experience_logo.png",
+        ]
+    for p in candidates:
+        if p.exists():
+            return p
+    return candidates[0]
+
+
 def prepare_watermark(
     frame_w: int,
     frame_h: int,
@@ -40,10 +62,13 @@ def prepare_watermark(
     opacity: float = 0.72,
     position: str = "top-right",
     is_bgr: bool = False,
-    logo_path: Path = DEFAULT_WATERMARK_PATH,
+    channel: str = "personal",
+    logo_path: Optional[Path] = None,
 ) -> Optional[PreparedWatermark]:
     """Prepare a pre-multiplied watermark layer for fast per-frame compositing."""
-    if not logo_path.exists():
+    resolved = _resolve_logo_path(channel, logo_path)
+    if not resolved.exists():
+        print(f"[WARN] Watermark logo not found: {resolved}")
         return None
 
     is_vertical = frame_h > frame_w
@@ -51,7 +76,7 @@ def prepare_watermark(
     mx = margin_x if margin_x is not None else (36 if is_vertical else 44)
     my = margin_y if margin_y is not None else (46 if is_vertical else 36)
 
-    im = Image.open(logo_path).convert("RGBA")
+    im = Image.open(resolved).convert("RGBA")
     scale = target_w / float(im.width)
     target_h = max(1, int(round(im.height * scale)))
     im = im.resize((target_w, target_h), Image.Resampling.LANCZOS)
@@ -88,6 +113,12 @@ def prepare_watermark(
     else:  # "top-right" (default)
         x0 = frame_w - mx - cw + pad
         y0 = my - pad
+
+    try:
+        rel_disp = resolved.relative_to(ROOT_DIR)
+    except ValueError:
+        rel_disp = resolved
+    print(f"[WATERMARK] Loaded {rel_disp} ({target_w}x{target_h}, pos={position}, opacity={opacity})")
 
     return PreparedWatermark(
         color_premul=rgb * alpha,

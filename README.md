@@ -19,7 +19,7 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 .
 ├── assets/
 │   ├── fonts/                       # Battambang-{Regular,Bold,Black}.ttf
-│   ├── logos/                       # Transparent channel watermark (my_experience_logo.png) + official tech PNG/SVG logos
+│   ├── logos/                       # Channel watermarks (personal/my_experience_logo.png, tech/tech_time_transparent.png) + tech PNG/SVG logos
 │   └── voices/
 │       ├── fun/                     # Expressive & comedy voice samples (pu_nouy_male, sdach_game_male, kid_boy, ...)
 │       ├── singers/                 # Singer-style voice samples (4T5_Male, tena_male)
@@ -263,5 +263,5 @@ EP=personal/reels/season_1/topic1
 - **Safe Area:** Keep all visual elements inside `X: 160..1760`, `Y: 96..984` on `1920×1080`.
 - **Voice-Synced Focus:** Active card glows, zoom, arrows, and character gestures stay synchronized to exact spoken segment timestamps (`focus_timeline`).
 - **Audio Mix:** Audible custom procedural background music with gentle speech ducking + Foley SFX, mastered to `-16 LUFS` (`AAC 256 kbps`, `48 kHz` stereo).
-- **Channel Watermark:** All vertical Reels (`1080×1920`) and landscape YouTube videos (`1920×1080`) automatically overlay `assets/logos/my_experience_logo.png` (transparent RGBA PNG, no background) in the top-right corner via `tools/watermark.py` (`opacity=0.72`, `116px` wide on Reels / `128px` wide on YouTube, subtle drop shadow for light/dark legibility).
+- **Channel Watermark:** All vertical Reels (`1080×1920`) and landscape YouTube videos (`1920×1080`) automatically overlay `assets/logos/personal/my_experience_logo.png` (Personal) or `assets/logos/tech/tech_time_transparent.png` (Tech) in the top-right corner via `tools/watermark.py` (`opacity=0.72`, `116px` wide on Reels / `128px` wide on YouTube, subtle drop shadow for light/dark legibility).
 - **Root Path Convention:** All scripts inside `<niche>/<format>/<season>/<topic>/` resolve the workspace root via `ROOT_DIR = Path(__file__).resolve().parents[4]`.
