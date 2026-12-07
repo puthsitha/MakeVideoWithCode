@@ -1,0 +1,301 @@
+{
+  "topic_num": 27,
+  "title": "ទម្លាប់ «ធ្វើលើស ១០%» ដែលធ្វើឱ្យមេ និងភ្ញៀវចាំអ្នក (The '10% Extra' Habit That Makes Bosses & Clients Remember You)",
+  "category": "Career & Work",
+  "style": "Cute kawaii 2D flat-vector Bubu & Dudu cel-shaded motion animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_sec": 70,
+  "character_references": [
+    "../../character_sheets/khmer_reel_dudu_sheet.jpg",
+    "../../character_sheets/khmer_reel_bubu_sheet.jpg",
+    "../../character_sheets/khmer_reel_bubududu_couple_sheet.jpg"
+  ],
+  "voice_samples": {
+    "bubu": "assets/voices/stories/chavchet_male.wav",
+    "dudu": "assets/voices/stories/khunneary_female.wav"
+  },
+  "hard_cut_scenes": [
+    "04_plus_ten_secret"
+  ],
+  "badge_theme": {
+    "default_bg": [
+      30,
+      28,
+      38,
+      215
+    ],
+    "warm_bg": [
+      22,
+      72,
+      54,
+      215
+    ],
+    "alert_bg": [
+      180,
+      38,
+      32,
+      220
+    ],
+    "warm_scenes": [
+      "04_plus_ten_secret",
+      "06_follow_through",
+      "07_trust_compound",
+      "08_opportunities_knock",
+      "09_outro"
+    ],
+    "alert_scenes": [
+      "03_forgotten_crowd"
+    ]
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "scenes": [
+    {
+      "id": "00_hook",
+      "file": "scene_00_hook.jpg",
+      "status": "pending",
+      "start": 0,
+      "end": 4,
+      "khmer_text": [
+        "មនុស្ស ៩០% ធ្វើត្រឹម «ឱ្យតែរួចដៃ»...",
+        "តែមនុស្ស ១០% នេះ ទើបគេដណ្តើមគ្នារើស! ⭐"
+      ],
+      "vo_voice": "bubu",
+      "vo_lead_in": 0.15,
+      "vo_text": "មនុស្សកៅសិបភាគរយធ្វើការត្រឹមឱ្យតែរួចដៃ... តែមនុស្សដប់ភាគរយនេះ ទើបមេនិងភ្ញៀវចាំឈ្មោះរហូត!",
+      "sfx": "Dull stamp thud vs bright golden star sparkle",
+      "bgm": "Punchy rhythmic lo-fi beat opens immediately",
+      "image_prompt": "Use the attached character reference sheets to keep the EXACT same Dudu (chubby round warm milk-tea brown kawaii bear with small dark-brown ears, dot eyes, cute :3 mouth, warm peach-yellow round blush cheeks, tiny dark-brown neck bow) and Bubu (chubby round pure-white kawaii panda bear with small dark-brown ears, dot eyes, cute :3 mouth, rosy-pink round blush cheeks, tiny dark-brown neck bow), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Horizontal split-screen contrast divided across the center. TOP HALF (cool grey desk): Dudu tosses a messy unfinished folder onto a pile checking her clock impatiently. BOTTOM HALF (sunny mint-gold desk): Bubu hands over a neat clean folder topped with a tiny sparkling golden star. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Top half: Dudu yawns tossing a plain grey folder hastily. Bottom half: Bubu presents a tidy glowing folder topped with a sparkling golden star. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          230
+        ],
+        [
+          540,
+          1680
+        ]
+      ]
+    },
+    {
+      "id": "01_bare_minimum",
+      "file": "scene_01_bare_minimum.jpg",
+      "status": "pending",
+      "start": 4,
+      "end": 11,
+      "khmer_text": [
+        "ធ្វើត្រឹមតែប៉ុណ្ណឹង មិនខុស តែក៏មិនលេចធ្លោ 😐"
+      ],
+      "vo_voice": "bubu",
+      "vo_lead_in": 0.2,
+      "vo_text": "នៅកន្លែងធ្វើការ ពេលគេប្រគល់ការងារឱ្យ មនុស្សភាគច្រើនធ្វើត្រឹមតាមបញ្ជាសុទ្ធ បញ្ជូនឯកសារស្ងៀមៗ គ្មានការពិនិត្យឡើងវិញទេ។",
+      "sfx": "Flat robotic keyboard clicks, plain paper slide",
+      "bgm": "Steady neutral office lo-fi",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Dudu (chubby round warm milk-tea brown kawaii bear with small dark-brown ears, dot eyes, cute :3 mouth, warm peach-yellow round blush cheeks, tiny dark-brown neck bow), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Plain grey-cream office desk. Dudu types minimally with a bored `:3` face, drops a plain unorganized file onto a tray, and rushes off immediately. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Dudu taps once lazily, drops a plain grey folder, and trots away without checking details. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "02_sea_of_same",
+      "file": "scene_02_sea_of_same.jpg",
+      "status": "pending",
+      "start": 11,
+      "end": 17,
+      "khmer_text": [
+        "បើអ្នកដូចគេទាំងអស់ តើគេចាំអ្នកដោយរបៀបណា? 🌫️"
+      ],
+      "vo_voice": "dudu",
+      "vo_lead_in": 0.2,
+      "vo_text": "ពេលគ្រប់គ្នាធ្វើបានកម្រិតដូចគ្នា អ្នកណាក៏ជំនួសអ្នកបានដែរ។ ឱកាសធំមិនងាយហៅឈ្មោះអ្នកមុនទេ។",
+      "sfx": "Wind blowing across grey folders, dull chime",
+      "bgm": "Contemplative muted piano",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Dudu (chubby round warm milk-tea brown kawaii bear with small dark-brown ears, dot eyes, cute :3 mouth, warm peach-yellow round blush cheeks, tiny dark-brown neck bow), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Cool slate-grey shelf filled with dozens of identical grey silhouettes and folders blending together while Dudu looks around confused trying to spot hers. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Dozens of identical grey folders drift past in a conveyor row, completely hiding Dudu's work. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "03_forgotten_crowd",
+      "file": "scene_03_forgotten_crowd.jpg",
+      "status": "pending",
+      "start": 17,
+      "end": 24,
+      "khmer_text": [
+        "ធ្វើឱ្យតែរួច = ត្រូវគេបំភ្លេចពេលមានឱកាស! 📉"
+      ],
+      "vo_voice": "dudu",
+      "vo_lead_in": 0.2,
+      "vo_text": "ដល់ពេលក្រុមហ៊ុនរើសអ្នកដឹកនាំ ឬភ្ញៀវចង់ណែនាំការងារបន្ត ឈ្មោះអ្នកក៏មិនលោតចូលក្នុងចិត្តគេដែរ!",
+      "sfx": "Comical empty echo, soft downward slide whistle",
+      "bgm": "Tense low strings",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Dudu (chubby round warm milk-tea brown kawaii bear with small dark-brown ears, dot eyes, cute :3 mouth, warm peach-yellow round blush cheeks, tiny dark-brown neck bow), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Crimson-slate alert scene. A bright spotlight scans right past Dudu sitting by her plain grey folder while Dudu shrinks slightly sweating in surprise. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "The golden opportunity spotlight sweeps right past Dudu's plain desk leaving her startled. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "04_plus_ten_secret",
+      "file": "scene_04_plus_ten_secret.jpg",
+      "status": "pending",
+      "start": 24,
+      "end": 32,
+      "khmer_text": [
+        "ក្បួន «ធ្វើលើស ១០%» មិនមែនធ្វើហួសកម្លាំងទេ 💡"
+      ],
+      "vo_voice": "bubu",
+      "vo_lead_in": 0.25,
+      "vo_text": "អាថ៌កំបាំងគឺ «ធ្វើលើសដប់ភាគរយ»! មិនមែនថែមម៉ោងដល់យប់ជ្រៅទេ តែជាការដាក់ចិត្តលម្អិតតិចតួចដែលអ្នកដទៃមើលរំលង។",
+      "sfx": "Bright lightbulb DING, crisp sparkle chime",
+      "bgm": "Clean silence then bright upbeat acoustic guitar",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same Bubu (chubby round pure-white kawaii panda bear with small dark-brown ears, dot eyes, cute :3 mouth, rosy-pink round blush cheeks, tiny dark-brown neck bow), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Bright sunlit pastel-mint studio. Bubu stands proudly beside a clean 100% emerald progress bar topped with a gleaming golden +10% bonus star tip glowing warmly. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Bubu smiles warmly pointing at the gleaming golden star tip sitting neatly atop the 100% emerald bar. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "05_clean_detail",
+      "file": "scene_05_clean_detail.jpg",
+      "status": "pending",
+      "start": 32,
+      "end": 39,
+      "khmer_text": [
+        "ផ្ទៀងផ្ទាត់កំហុស + សរសេរសង្ខេបខ្លីឱ្យងាយអាន ✨"
+      ],
+      "vo_voice": "bubu",
+      "vo_lead_in": 0.2,
+      "vo_text": "ឧទាហរណ៍៖ ពិនិត្យអក្ខរាវិរុទ្ធម្តងទៀតមុនផ្ញើ សរសេរសង្ខេបបីបន្ទាត់ឱ្យមេងាយអាន ហើយបញ្ជូនមុនម៉ោងកំណត់បន្តិច។",
+      "sfx": "Three crisp checkmark pops, cheerful pen swoop",
+      "bgm": "Upbeat cheerful acoustic lo-fi",
+      "image_prompt": "Use the attached character reference sheets to keep the EXACT same Bubu (chubby round pure-white kawaii panda bear with small dark-brown ears, dot eyes, cute :3 mouth, rosy-pink round blush cheeks, tiny dark-brown neck bow) and Dudu (chubby round warm milk-tea brown kawaii bear with small dark-brown ears, dot eyes, cute :3 mouth, warm peach-yellow round blush cheeks, tiny dark-brown neck bow), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Sunny tidy office desk. Bubu shows Dudu how adding a neat sticky highlight, checking with a cute magnifying glass, and finishing early makes the folder shine golden. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Bubu inspects the document with a cute magnifying glass as golden checkmarks pop neatly into place and Dudu watches amazed. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "06_follow_through",
+      "file": "scene_06_follow_through.jpg",
+      "status": "pending",
+      "start": 39,
+      "end": 47,
+      "khmer_text": [
+        "ប្រាប់ដំណឹងមុនគេសួរ + ផ្តល់ជម្រើសដំណោះស្រាយ 🤝"
+      ],
+      "vo_voice": "dudu",
+      "vo_lead_in": 0.2,
+      "vo_text": "ពេលមានបញ្ហា រាយការណ៍ប្រាប់ដំណឹងជាមុនជាមួយជម្រើសដោះស្រាយពីរ បី រួចរាល់ មិនមែននាំតែបញ្ហាទៅទទេទេ!",
+      "sfx": "Friendly chat ping, warm pleased nod chime",
+      "bgm": "Warm hopeful acoustic groove",
+      "image_prompt": "Use the attached character reference sheets to keep the EXACT same Dudu (chubby round warm milk-tea brown kawaii bear with small dark-brown ears, dot eyes, cute :3 mouth, warm peach-yellow round blush cheeks, tiny dark-brown neck bow) and Bubu (chubby round pure-white kawaii panda bear with small dark-brown ears, dot eyes, cute :3 mouth, rosy-pink round blush cheeks, tiny dark-brown neck bow), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Bright sunny Phnom Penh café meeting. Dudu smiles confidently presenting two clean glowing green option cards on a tablet while Bubu gives an impressed delighted nod. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Dudu presents two neat green option cards happily and Bubu claps gently with starry impressed eyes. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "07_trust_compound",
+      "file": "scene_07_trust_compound.jpg",
+      "status": "pending",
+      "start": 47,
+      "end": 54,
+      "khmer_text": [
+        "ការជឿទុកចិត្ត កើនឡើងដូចការប្រាក់សន្សំ 🌟"
+      ],
+      "vo_voice": "bubu",
+      "vo_lead_in": 0.2,
+      "vo_text": "ភាពល្អិតល្អន់ដប់ភាគរយតូចៗរាល់ថ្ងៃ នឹងប្រមូលផ្តុំជាកេរ្តិ៍ឈ្មោះដ៏ល្អ និងការជឿទុកចិត្តដែលមិនអាចទិញបាន។",
+      "sfx": "Ascending warm chimes, golden star cascade",
+      "bgm": "Uplifting driving strings and guitar",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same both Dudu (warm milk-tea brown kawaii bear with peach-yellow cheeks) and Bubu (pure-white kawaii panda bear with dark-brown ears and rosy-pink cheeks), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Warm golden-mint corridor. Every door Bubu and Dudu walk past lights up with smiling star badges and glowing green trust seals. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Golden trust stars illuminate along the corridor as Bubu and Dudu walk cheerfully forward. Clean cute 2D kawaii physics, no text.",
+      "bubududu_sfx": {
+        "sample": "assets/voices/bubududu/bubu_duriduri.wav",
+        "at_sec": 0.2,
+        "max_dur": 1.6,
+        "gain": 0.62
+      },
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "08_opportunities_knock",
+      "file": "scene_08_opportunities_knock.jpg",
+      "status": "pending",
+      "start": 54,
+      "end": 62,
+      "khmer_text": [
+        "ពេលធ្វើល្អដល់កម្រិត ឱកាសធំនឹងរត់មករកអ្នក 🚀"
+      ],
+      "vo_voice": "dudu",
+      "vo_lead_in": 0.2,
+      "vo_text": "អ្នកមិនបាច់រត់ដេញតាមឱកាសទេ ព្រោះពេលអ្នកលេចធ្លោដោយគុណភាព ឱកាសល្អៗនឹងស្វែងរកអ្នកមុនគេ!",
+      "sfx": "Cheerful doorbell ding-dong, birdsong",
+      "bgm": "Triumphant feel-good acoustic swell",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same both Dudu (warm milk-tea brown kawaii bear with peach-yellow cheeks) and Bubu (pure-white kawaii panda bear with dark-brown ears and rosy-pink cheeks), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Radiant pastel gold-mint terrace. Bubu and Dudu open a bright sunlit doorway greeted by glowing golden trophy stars, gift invitations, and warm sunbeams. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Golden opportunity stars float brightly into the open room as Bubu and Dudu celebrate happily. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "file": "scene_09_outro.jpg",
+      "status": "pending",
+      "start": 62,
+      "end": 70,
+      "khmer_text": [
+        "ដាក់ចិត្តធ្វើលើស ១០% រៀងរាល់ថ្ងៃ ⭐",
+        "តើអ្នកមានទម្លាប់ល្អអ្វីខ្លះពេលធ្វើការ? Comment 👇"
+      ],
+      "vo_voice": "bubu",
+      "vo_lead_in": 0.15,
+      "vo_text": "ដាក់ចិត្តធ្វើលើសដប់ភាគរយរៀងរាល់ថ្ងៃ! តើអ្នកមានទម្លាប់ពិសេសអ្វីខ្លះនៅកន្លែងធ្វើការ? ខំមិនប្រាប់គ្នាផងណា!",
+      "sfx": "Double pop chime, warm resolving chord",
+      "bgm": "Warm acoustic melody resolves gently out",
+      "image_prompt": "Use the attached character reference sheet to keep the EXACT same both Dudu (warm milk-tea brown kawaii bear with peach-yellow cheeks) and Bubu (pure-white kawaii panda bear with dark-brown ears and rosy-pink cheeks), crisp thick dark-brown 2D flat vector outlines and flat cel shading in cute kawaii Bubu & Dudu motion-graphics style. Vertical 9:16 composition with generous clean open space at top and bottom for Khmer captions. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere. Clean minimal pastel mint-cream outro with a huge open upper half for Khmer captions. In the lower half, Bubu and Dudu stand proudly together giving cheerful thumbs-ups beside a gleaming golden star. STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+      "motion_prompt": "Bubu and Dudu blink cheerfully and give bouncy thumbs-ups while soft golden sparkles drift upward. Clean cute 2D kawaii physics, no text.",
+      "badge_positions": [
+        [
+          540,
+          360
+        ],
+        [
+          540,
+          540
+        ]
+      ]
+    }
+  ]
+}

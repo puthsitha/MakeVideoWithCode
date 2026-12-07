@@ -39,9 +39,13 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │   │   │   ├── character_sheets/    # Character reference sheets for reels
 │   │   │   ├── topic0_filial_duty/  # Prototype 120s 9:16 procedural motion-graphics & QA pipeline
 │   │   │   ├── topic1/ … topic10/   # Complete 10-episode Khmer social-living & motivation reels season
-│   │   └── season_2/
-│   │       ├── _core/               # Shared Personal Reels Season 2 engine (Topics 11–20 + watermark + publishing kit)
-│   │       └── topic11/ … topic20/  # Balanced 4-Pillar Season 2 kits (Finance, Career, Relationships, Mindset)
+│   │   ├── season_2/
+│   │   │   ├── _core/               # Shared Personal Reels Season 2 engine (Topics 11–20 + watermark + publishing kit)
+│   │   │   └── topic11/ … topic20/  # Balanced 4-Pillar Season 2 kits (Finance, Career, Relationships, Mindset)
+│   │   └── season_3/
+│   │       ├── _core/               # Shared Personal Reels Season 3 engine (Topics 21–30 + BubuDudu SFX + watermark + publishing kit)
+│   │       ├── character_sheets/    # Bubu, Dudu, and Bubu & Dudu couple reference sheets
+│   │       └── topic21/ … topic30/  # Balanced 4-Pillar Bubu & Dudu Season 3 kits (Finance, Career, Relationships, Mindset)
 │   └── youtube/                     # 16:9 Long-Form Videos (1920×1080)
 │       ├── season_1/
 │       │   ├── topic1/              # Ep 1: ដើមខែសេដ្ឋី ចុងខែមីកញ្ចប់ (50/30/20 Personal Finance, 1080p)
@@ -164,6 +168,21 @@ Balanced 4-Pillar Series (*Finance, Career & Work, Relationships & Family, Minds
 | **Topic #18** | `topic18/` | កុំពឹងប្រាក់ខែតែមួយប្រភព (*Build a Second Income*, 70s) | Male v1 vs. v2, `king_male` VO + shared `_core/season2_engine.py` |
 | **Topic #19** | `topic19/` | ពាក្យតូចៗ ២ ដែលរក្សាស្នេហាឱ្យនៅយូរ (*Thank You & Sorry*, 70s) | Dual-voice (`chavchet_male` / `khunneary_female`) + `_core/season2_engine.py` |
 | **Topic #20** | `topic20/` | ពេលវេលាជាមួយឪពុកម្តាយ មិនរង់ចាំថ្ងៃអ្នកជោគជ័យទេ (*Time With Parents — Season 2 Finale*, 76s) | Season 2 Finale — Dual-voice (`chavchet_male` / `mom_female_old`) + `_core/season2_engine.py` |
+
+#### Season 3 (`personal/reels/season_3/`) — Bubu & Dudu Edition
+
+| Episode | Folder | Title | Format / Features |
+|---|---|---|---|
+| **Topic #21** | `topic21/` | ប្រាក់ខែឡើង តែលុយសល់សូន្យ? អន្ទាក់ Lifestyle Inflation (*The Lifestyle Inflation Trap*, 70s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #22** | `topic22/` | កុំរំពឹងឱ្យដៃគូ «អានចិត្ត» អ្នក — និយាយត្រង់ៗដោយទន់ភ្លន់ (*Stop Expecting Your Partner to Read Your Mind*, 70s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #23** | `topic23/` | ៣០ នាទីដំបូងពេលព្រឹក កំណត់អារម្មណ៍ពេញមួយថ្ងៃ (*The First 30 Minutes of Your Morning*, 68s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #24** | `topic24/` | កុំខ្លាចសួរ កុំខ្លាចខុស — របៀបរៀនលឿនជាងគេនៅកន្លែងធ្វើការ (*Learn 2x Faster at Work*, 70s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #25** | `topic25/` | គូស្នេហ៍និយាយរឿងលុយ មិនមែនអត់មនោសញ្ចេតនាទេ! (*Talking About Money as a Couple*, 70s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #26** | `topic26/` | ឈប់គិតច្រើនពេក (Overthinking) — ក្បួន ២ ចំណុចឱ្យចិត្តស្ងប់ (*Stop Overthinking at Midnight*, 68s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #27** | `topic27/` | ទម្លាប់ «ធ្វើលើស ១០%» ដែលធ្វើឱ្យមេ និងភ្ញៀវចាំអ្នក (*The '10% Extra' Habit at Work*, 70s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #28** | `topic28/` | ស្តាប់ដើម្បីយល់ មិនមែនស្តាប់ដើម្បីតប (*Listen to Understand, Not Just to Reply*, 70s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #29** | `topic29/` | ទិញ «ទ្រព្យ» ឬទិញ «បន្ទុក»? សំណួរ ១ មុនចាយលុយធំ (*Asset or Liability?*, 70s) | Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
+| **Topic #30** | `topic30/` | ក្តីសុខពិត គឺការរីកចម្រើនជាមួយគ្នា មួយជំហានម្តងៗ (*Growing Together Step by Step — Season 3 Finale*, 76s) | Season 3 Finale — Bubu & Dudu (`chavchet_male` / `khunneary_female`) + selective `bubududu` SFX + `_core/season3_engine.py` |
 
 ---
 
