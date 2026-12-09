@@ -18,12 +18,22 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 ```text
 .
 ├── assets/
+│   ├── background/                  # Textured paper & dark grunge backgrounds for 404 Channel
 │   ├── fonts/                       # Battambang-{Regular,Bold,Black}.ttf
-│   ├── logos/                       # Channel watermarks (personal/my_experience_logo.png, tech/tech_time_transparent.png) + tech PNG/SVG logos
+│   ├── logos/                       # Channel watermarks (personal/, tech/, reaction/404_channel_profile.jpg) + tech PNG/SVG logos
 │   └── voices/
 │       ├── fun/                     # Expressive & comedy voice samples (pu_nouy_male, sdach_game_male, kid_boy, ...)
+│       ├── reactions/               # 404 Channel dual-host voice samples (reaksa404.wav, sitha404.wav)
 │       ├── singers/                 # Singer-style voice samples (4T5_Male, tena_male)
 │       └── stories/                 # Storytelling & narration voices (chavchet_male, khunneary_female, aba_male, ...)
+├── 404_channel/                     # Niche 3: Music & Pop-Culture Studio (Reaction, Singer History, Top 10)
+│   ├── README.md                    # 404 Channel (Universe 404) architecture & workflow
+│   ├── assets/                      # Reaksa (Alex) & Sitha character sheets/sprites + 404 thumbnail references
+│   ├── reaction/                    # 4:5 (1080×1350) Dual-Host MV Reactions (Reels & YouTube)
+│   │   ├── _core/                   # Shared sprite extractor, VoxCPM2 audio, 4:5 video, 404 thumbnails & metadata
+│   │   └── ep01_all3rgy_2000s/      # Ep 1: All3rgy ft. Songha & Khat Sokhim - 2000s [Official MV]
+│   ├── singer_history/              # Singer & rapper biographical documentaries (Hip-Hop, Pop, R&B, Rock)
+│   └── top10/                       # Curated Top 10 singers, rappers & classic era countdowns
 ├── bin/                             # Compiled macOS Khmer text renderers (gitignored)
 │   ├── khmer_text_render
 │   └── khmer_text_render_flex
@@ -274,6 +284,17 @@ EP=personal/reels/season_1/topic1
 .venv/bin/python "$EP/topic1_generate_vo.py"
 ```
 
+### Rendering a 404 Channel Reaction Episode (`1080×1350`, `4:5`)
+Example for `404_channel/reaction/ep01_all3rgy_2000s/`:
+```bash
+EP=404_channel/reaction/ep01_all3rgy_2000s
+
+.venv/bin/python "$EP/download_mv.py"
+.venv/bin/python "$EP/generate_vo.py"
+.venv/bin/python "$EP/generate_thumbnail.py"
+.venv/bin/python "$EP/render_1080p.py"
+```
+
 ---
 
 ## Production Standards (Season 2+)
@@ -282,5 +303,5 @@ EP=personal/reels/season_1/topic1
 - **Safe Area:** Keep all visual elements inside `X: 160..1760`, `Y: 96..984` on `1920×1080`.
 - **Voice-Synced Focus:** Active card glows, zoom, arrows, and character gestures stay synchronized to exact spoken segment timestamps (`focus_timeline`).
 - **Audio Mix:** Audible custom procedural background music with gentle speech ducking + Foley SFX, mastered to `-16 LUFS` (`AAC 256 kbps`, `48 kHz` stereo).
-- **Channel Watermark:** All vertical Reels (`1080×1920`) and landscape YouTube videos (`1920×1080`) automatically overlay `assets/logos/personal/my_experience_logo.png` (Personal) or `assets/logos/tech/tech_time_transparent.png` (Tech) in the top-right corner via `tools/watermark.py` (`opacity=0.72`, `116px` wide on Reels / `128px` wide on YouTube, subtle drop shadow for light/dark legibility).
+- **Channel Watermark:** All vertical Reels (`1080×1920`), 4:5 404 Channel videos (`1080×1350`), and landscape YouTube videos (`1920×1080`) automatically overlay `assets/logos/personal/my_experience_logo.png` (Personal), `assets/logos/tech/tech_time_transparent.png` (Tech), or a circular `assets/logos/reaction/404_channel_profile.jpg` (404 Channel) in the top-right corner via `tools/watermark.py`.
 - **Root Path Convention:** All scripts inside `<niche>/<format>/<season>/<topic>/` resolve the workspace root via `ROOT_DIR = Path(__file__).resolve().parents[4]`.

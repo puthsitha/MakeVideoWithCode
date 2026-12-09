@@ -12,14 +12,15 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Optional
+from typing import Optional, Tuple
 
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
 PERSONAL_WATERMARK_PATH = ROOT_DIR / "assets" / "logos" / "personal" / "my_experience_logo.png"
 TECH_WATERMARK_PATH = ROOT_DIR / "assets" / "logos" / "tech" / "tech_time_transparent.png"
+CHANNEL_404_WATERMARK_PATH = ROOT_DIR / "assets" / "logos" / "reaction" / "404_channel_profile.jpg"
 DEFAULT_WATERMARK_PATH = PERSONAL_WATERMARK_PATH
 
 
@@ -36,10 +37,16 @@ class PreparedWatermark:
 def _resolve_logo_path(channel: str, logo_path: Optional[Path]) -> Path:
     if logo_path is not None:
         return logo_path
-    if channel.lower() == "tech":
+    ch = channel.lower()
+    if ch == "tech":
         candidates = [
             TECH_WATERMARK_PATH,
             ROOT_DIR / "assets" / "logos" / "tech" / "tech_time_watermark.png",
+        ]
+    elif ch in ("404", "404_channel", "reaction"):
+        candidates = [
+            CHANNEL_404_WATERMARK_PATH,
+            ROOT_DIR / "assets" / "logos" / "reaction" / "404_channel_profile.png",
         ]
     else:
         candidates = [
@@ -64,6 +71,10 @@ def prepare_watermark(
     is_bgr: bool = False,
     channel: str = "personal",
     logo_path: Optional[Path] = None,
+    circular: Optional[bool] = None,
+    circle_inset: float = 0.055,
+    ring_color: Tuple[int, int, int, int] = (255, 255, 255, 235),
+    ring_width: int = 3,
 ) -> Optional[PreparedWatermark]:
     """Prepare a pre-multiplied watermark layer for fast per-frame compositing."""
     resolved = _resolve_logo_path(channel, logo_path)
@@ -71,15 +82,47 @@ def prepare_watermark(
         print(f"[WARN] Watermark logo not found: {resolved}")
         return None
 
+    is_404 = channel.lower() in ("404", "404_channel", "reaction")
+    use_circular = is_404 if circular is None else circular
+
     is_vertical = frame_h > frame_w
     target_w = width if width is not None else (116 if is_vertical else 128)
     mx = margin_x if margin_x is not None else (36 if is_vertical else 44)
     my = margin_y if margin_y is not None else (46 if is_vertical else 36)
 
     im = Image.open(resolved).convert("RGBA")
-    scale = target_w / float(im.width)
-    target_h = max(1, int(round(im.height * scale)))
-    im = im.resize((target_w, target_h), Image.Resampling.LANCZOS)
+    if use_circular:
+        side = min(im.width, im.height)
+        inset = int(round(side * float(np.clip(circle_inset, 0.0, 0.25))))
+        x_crop = (im.width - side) // 2 + inset
+        y_crop = (im.height - side) // 2 + inset
+        crop_side = max(8, side - inset * 2)
+        im = im.crop((x_crop, y_crop, x_crop + crop_side, y_crop + crop_side))
+        im = im.resize((target_w, target_w), Image.Resampling.LANCZOS)
+        target_h = target_w
+
+        ss = 4
+        mask_hi = Image.new("L", (target_w * ss, target_h * ss), 0)
+        mdraw = ImageDraw.Draw(mask_hi)
+        mdraw.ellipse([0, 0, target_w * ss - 1, target_h * ss - 1], fill=255)
+        mask = mask_hi.resize((target_w, target_h), Image.Resampling.LANCZOS)
+        im.putalpha(mask)
+
+        if ring_width > 0 and ring_color[3] > 0:
+            ring_hi = Image.new("RGBA", (target_w * ss, target_h * ss), (0, 0, 0, 0))
+            rdraw = ImageDraw.Draw(ring_hi)
+            rw_hi = max(1, ring_width * ss)
+            rdraw.ellipse(
+                [rw_hi // 2, rw_hi // 2, target_w * ss - 1 - rw_hi // 2, target_h * ss - 1 - rw_hi // 2],
+                outline=ring_color,
+                width=rw_hi,
+            )
+            ring = ring_hi.resize((target_w, target_h), Image.Resampling.LANCZOS)
+            im = Image.alpha_composite(im, ring)
+    else:
+        scale = target_w / float(im.width)
+        target_h = max(1, int(round(im.height * scale)))
+        im = im.resize((target_w, target_h), Image.Resampling.LANCZOS)
 
     # Subtle soft drop shadow so logo remains legible on bright pastel or white scenes
     pad = 8

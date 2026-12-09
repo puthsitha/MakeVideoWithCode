@@ -1,0 +1,276 @@
+{
+  "episode_id": "ep01_all3rgy_2000s",
+  "title": "404 REACTION | All3rgy ft. Songha & Khat Sokhim - 2000s (ញាក់សាច់!)",
+  "track_display": "All3rgy ft. Songha & Khat Sokhim — 2000s [Official MV]",
+  "mv_url": "https://www.youtube.com/watch?v=67-OP3hpCew",
+  "mv_duration_sec": 238.91,
+  "background_image": "assets/background/img034.jpg",
+  "thumb_bg_left": "assets/background/img022.jpg",
+  "thumb_bg_right": "assets/background/img034.jpg",
+  "thumb_bg_reel": "assets/background/img023.jpg",
+  "thumb_mv_still": "03_khat_sokhim.png",
+  "thumb_mv_still_alt": "07_band_jam.png",
+  "thumb_hook_km": "ញាក់សាច់!",
+  "thumb_artist_line": "ALL3RGY ft. SONGHA & KHAT SOKHIM",
+  "thumb_song_title": "2000s",
+  "voice_samples": {
+    "reaksa": "assets/voices/reactions/reaksa404.wav",
+    "sitha": "assets/voices/reactions/sitha404.wav"
+  },
+  "segments": [
+    {
+      "id": "01_intro",
+      "type": "comment",
+      "section_label": "404 INTRO",
+      "chapter_title": "បើកឆាក & ណែនាំបទ 2000s",
+      "mv_frame_sec": 198.0,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "សួស្តីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់ឆានែល បួនសូន្យបួន រីអ៊ែកសិន! ខ្ញុំរក្សា ឬ អាឡិច។",
+          "caption": "សួស្តី! ស្វាគមន៍មកកាន់ 404 REACTION — ខ្ញុំ រក្សា (Alex)!"
+        },
+        {
+          "speaker": "sitha",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ហើយខ្ញុំស៊ីថា! ថ្ងៃនេះយើងមកមើលបទថ្មីដែលកំពុងផ្ទុះជាងមួយចុចប្រាំលានដង គឺបទ ពីរពាន់ របស់ អាឡឺជី សង្ហា និងបងស្រី ខាត់ សុឃីម!",
+          "caption": "ខ្ញុំ ស៊ីថា! ថ្ងៃនេះមើលបទផ្ទុះ 1.5M+ views: All3rgy ft. Songha & Khat Sokhim — 2000s!"
+        },
+        {
+          "speaker": "reaksa",
+          "emotion": "amazing",
+          "react_emotion": "laugh",
+          "text": "ពួកយើងដឹងថាអ្នកខ្លះបានស្តាប់បទនេះហើយ ចឹងយើងសូមកាត់យកតែកន្លែង រីអ៊ែក បានហើយ។ តោះចុចស្តាប់ទាំងអស់គ្នា!",
+          "caption": "ពួកយើងដឹងថាអ្នកខ្លះបានស្តាប់បទនេះហើយ ចឹងសូមកាត់យកតែកន្លែង React បានហើយ!"
+        }
+      ]
+    },
+    {
+      "id": "02_watch_intro_v1",
+      "type": "watch",
+      "section_label": "INTRO & VERSE 1",
+      "chapter_title": "ស្តាប់បទ 2000s — ហ្គីតា & Verse ទី១ របស់ All3rgy",
+      "mv_start": 18.0,
+      "mv_end": 41.0,
+      "banner_text": "🎧 កំពុងស្តាប់... All3rgy ft. Songha & Khat Sokhim — 2000s",
+      "emotion_cues": [
+        { "at_sec": 0.0, "reaksa": "happy", "sitha": "cool" },
+        { "at_sec": 8.0, "reaksa": "amazing", "sitha": "happy" },
+        { "at_sec": 18.0, "reaksa": "amazing", "sitha": "amazing" }
+      ],
+      "over_lines": [
+        {
+          "at_sec": 3.5,
+          "speaker": "sitha",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "អឺ! សំឡេងហ្គីតាបើកឆាកដូចត្រឡប់ទៅសម័យឆ្នាំពីរពាន់មែន!",
+          "caption": "សំឡេងហ្គីតាបើកឆាក Vibe ឆ្នាំ 2000s ពេញទំហឹង!"
+        }
+      ]
+    },
+    {
+      "id": "03_talk_vibe_cameo",
+      "type": "comment",
+      "section_label": "404 EASTER EGG",
+      "chapter_title": "ឈុត «ញ៉ាំស្ពឺអត់?» — រឿងរ៉ាវស្នេហា សម្តេច ហ៊ុន ម៉ាណែត",
+      "mv_frame_sec": 39.5,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "emotion": "amazing",
+          "react_emotion": "amazing",
+          "text": "វ៉ាវ! ឈប់សិនៗ! មើលឈុត ញ៉ាំស្ពឺអត់ នេះមើល! នេះគេយករឿងរ៉ាវស្នេហារបស់ សម្តេច ហ៊ុន ម៉ាណែត មកដាក់ក្នុងវីដេអូតែម្តង វ៉ាវ!",
+          "caption": "វ៉ាវ! ឈុត «ញ៉ាំស្ពឺអត់?» — រឿងរ៉ាវស្នេហារបស់ សម្តេច ហ៊ុន ម៉ាណែត!"
+        },
+        {
+          "speaker": "sitha",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "វ៉ាវ មែនទែនហ្មង! ទាំងឈុត ញ៉ាំស្ពឺអត់ និងភ្លេងហ្គីតាឆ្នាំពីរពាន់ របស់ យូកៅប្រាំសូន្យ គឺដាក់ដីថេលបានម៉ាអេម!",
+          "caption": "វ៉ាវ! ទាំងឈុត «ញ៉ាំស្ពឺអត់?» និងហ្គីតា Yu950 ដាក់ Detail ម៉ាអេម!"
+        }
+      ]
+    },
+    {
+      "id": "04_watch_hook_khat",
+      "type": "watch",
+      "section_label": "HOOK & KHAT SOKHIM",
+      "chapter_title": "Hook ប៉ូលីស & បន្ទររបស់ ខាត់ សុឃីម",
+      "mv_start": 62.0,
+      "mv_end": 96.0,
+      "banner_text": "🔥 Hook & បន្ទរ ខាត់ សុឃីម — «តាមអើយអើយតាម...»",
+      "emotion_cues": [
+        { "at_sec": 0.0, "reaksa": "happy", "sitha": "happy" },
+        { "at_sec": 13.0, "reaksa": "amazing", "sitha": "laugh" },
+        { "at_sec": 22.0, "reaksa": "amazing", "sitha": "amazing" }
+      ],
+      "over_lines": [
+        {
+          "at_sec": 22.5,
+          "speaker": "reaksa",
+          "emotion": "amazing",
+          "react_emotion": "amazing",
+          "text": "អូហូ! បងស្រី ខាត់ សុឃីម ចូលមកហើយ ញាក់សាច់ហ្មង!",
+          "caption": "ខាត់ សុឃីម ចូលមកហើយ! ញាក់សាច់!"
+        }
+      ]
+    },
+    {
+      "id": "05_talk_khat_collab",
+      "type": "comment",
+      "section_label": "404 BREAKDOWN",
+      "chapter_title": "វិភាគការចាប់ដៃគូឆ្លងជំនាន់ & ទំនុកច្រៀង",
+      "mv_frame_sec": 89.0,
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "អូយ បងស្រី ខាត់ សុឃីម! សំឡេងគាត់គ្រលួចតាមបែបប្រពៃណី តែពេលចូលក្នុងបទ អរអែនប៊ី នេះ គឺរលូនអស់ទាស់!",
+          "caption": "សំឡេង Khat Sokhim បែបប្រពៃណី លាយ R&B រលូនអស់ទាស់!"
+        },
+        {
+          "speaker": "reaksa",
+          "emotion": "laugh",
+          "react_emotion": "laugh",
+          "text": "ហើយកន្លែងសន្យាថា ប្រឡងក្របខណ្ឌប៉ូលីសឱ្យជាប់ ដើម្បីចូលស្តីដណ្តឹងកូនអ្នកមាននោះ កំប្លែងផង ផ្អែមផង!",
+          "caption": "ក្តីស្រមៃប្រឡងក្របខណ្ឌប៉ូលីសចូលស្តីដណ្តឹង — កំប្លែងផង ផ្អែមផង!"
+        }
+      ]
+    },
+    {
+      "id": "06_watch_songha",
+      "type": "watch",
+      "section_label": "SONGHA VERSE",
+      "chapter_title": "ស្តាប់ Verse របស់ សង្ហា & Cameo Noly Record",
+      "mv_start": 118.0,
+      "mv_end": 144.0,
+      "banner_text": "🎤 Verse របស់ Songha & Cameo Noly Record",
+      "emotion_cues": [
+        { "at_sec": 0.0, "reaksa": "cool", "sitha": "happy" },
+        { "at_sec": 12.0, "reaksa": "happy", "sitha": "cool" }
+      ]
+    },
+    {
+      "id": "07_watch_climax_finale",
+      "type": "watch",
+      "section_label": "STAGE & FINALE",
+      "chapter_title": "ឈុតឆាកវាំងននក្រហម & ឈុតចុងក្រោយ",
+      "clips": [
+        { "mv_start": 168.0, "mv_end": 180.0 },
+        { "mv_start": 193.0, "mv_end": 210.0 }
+      ],
+      "banner_text": "🎬 ឈុតឆាកចុងក្រោយ — វាំងននក្រហម & ក្រុមតន្ត្រីផ្លូវថ្នល់",
+      "emotion_cues": [
+        { "at_sec": 0.0, "reaksa": "amazing", "sitha": "happy" },
+        { "at_sec": 13.0, "reaksa": "laugh", "sitha": "amazing" }
+      ],
+      "over_lines": [
+        {
+          "at_sec": 15.0,
+          "speaker": "sitha",
+          "emotion": "amazing",
+          "react_emotion": "laugh",
+          "text": "មើលឈុតជុំគ្នាលេងភ្លេងនៅមុខផ្ទះចុងបទនេះមើល វ៉ៃប៍ឡើងញាក់ហ្មង!",
+          "caption": "ឈុតជុំគ្នាលេងភ្លេងចុងបទ — Vibe ឆ្នាំ 2000s ឡើងញាក់!"
+        }
+      ]
+    },
+    {
+      "id": "08_talk_mv_production",
+      "type": "comment",
+      "section_label": "MV PRODUCTION",
+      "chapter_title": "សរសើរ Dynamic Production & ពាក្យពេចន៍ជើងចាស់",
+      "mv_frame_sec": 198.0,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ផ្នែកវីដេអូពី ដាយណាមិក ប្រូដាក់សិន ដឹកនាំដោយ វីរៈយុទ្ធជា ពិតជាស្អាតខ្លាំង ទាំងពណ៌ រឿងរ៉ាវ និងការលេងឈុតឆាក។",
+          "caption": "Dynamic Production & Vireakyuthchear ដឹកនាំ MV ពណ៌ និងសាច់រឿងស្អាតខ្លាំង!"
+        },
+        {
+          "speaker": "sitha",
+          "emotion": "laugh",
+          "react_emotion": "cool",
+          "text": "បទនេះចេញមកដូចស្ពានតភ្ជាប់សិល្បករឆ្នាំពីរពាន់ មកជំនាន់ថ្មីអ៊ីចឹង ស្តាប់ហើយមានអារម្មណ៍កក់ក្តៅណាស់!",
+          "caption": "ស្ពានតភ្ជាប់ជំនាន់ 2000s មកសម័យថ្មី — ស្តាប់ហើយកក់ក្តៅមែន!"
+        }
+      ]
+    },
+    {
+      "id": "09_rating_outro",
+      "type": "comment",
+      "section_label": "404 SCORE CARD",
+      "chapter_title": "ដាក់ពិន្ទុ 404 & លាអ្នកទស្សនា",
+      "mv_frame_sec": 174.0,
+      "is_rating": true,
+      "rating_card": {
+        "heading": "404 SCORE CARD — 2000s",
+        "rows": [
+          { "label": "ភ្លេង & Vibe ឆ្នាំ 2000s (Music & Beat)", "score": "9.5 / 10" },
+          { "label": "ការចាប់ដៃគូឆ្លងជំនាន់ (Collab)", "score": "10 / 10" },
+          { "label": "សាច់រឿង & ពណ៌ MV (Visuals)", "score": "9.5 / 10" }
+        ],
+        "overall": "ពិន្ទុសរុប: 9.5 / 10  •  ញាក់សាច់!"
+      },
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "សម្រាប់ពួកយើង ឆានែល បួនសូន្យបួន សូមដាក់ពិន្ទុបទ ពីរពាន់ នេះ ប្រាំបួនចុចប្រាំលើដប់ ញាក់សាច់!",
+          "caption": "404 Score: 9.5 / 10 — ញាក់សាច់!"
+        },
+        {
+          "speaker": "sitha",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "កុំភ្លេចចុច ឡៃ ស៊ែរ និង សាប់ស្ក្រែប ឆានែល បួនសូន្យបួន ហើយខំមិនប្រាប់ថាចង់ឱ្យយើង រីអ៊ែក បទណាបន្ទាប់ទៀត! ជួបគ្នាភាគក្រោយ!",
+          "caption": "Like, Share & Subscribe 404 Channel! ខំមិនបទបន្ទាប់ខាងក្រោមផង!"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title_options": [
+      "ញាក់សាច់! 404 REACTION | All3rgy ft. Songha & Khat Sokhim - 2000s [Alex & Sitha]",
+      "ជំនាន់ថ្មីជួបជើងចាស់! រក្សា & ស៊ីថា Reaction បទ 2000s - All3rgy ft. Songha & Khat Sokhim",
+      "ស្ដាប់ហើយនឹកវិទ្យាល័យ! 404 Channel Reacting to 2000s - All3rgy ft. Songha & Khat Sokhim"
+    ],
+    "description_intro": "🔥 បទផ្ទុះជាង 1.5M+ Views! រក្សា (Alex) និង ស៊ីថា មក Reaction និងវិភាគបទ «2000s» របស់ All3rgy រួមជាមួយ Songha និងបងស្រី ខាត់ សុឃីម — ការចាប់ដៃគូឆ្លងជំនាន់ដែលលាយរសជាតិភ្លេងឆ្នាំ 2000s, Hip-Hop/R&B និងសាច់រឿងវិទ្យាល័យដ៏ស្និទ្ធស្នាល!",
+    "original_mv_credit": "🎵 ទស្សនា Official MV ដើម៖\nAll3rgy ft. Songha & Khat Sokhim - 2000s [Official Music Video]\nhttps://www.youtube.com/watch?v=67-OP3hpCew",
+    "cta_line": "តើអ្នកដាក់ពិន្ទុបទ «2000s» នេះប៉ុន្មានលើ ១០? ហើយចង់ឱ្យ 404 Channel Reaction បទណា ឬធ្វើ Singer History / Top 10 ណាបន្ទាប់? ខំមិនខាងក្រោមផង!",
+    "hashtags": [
+      "#404Channel",
+      "#Universe404",
+      "#KhmerReaction",
+      "#All3rgy",
+      "#Songha",
+      "#KhatSokhim",
+      "#2000s",
+      "#KhmerMusic",
+      "#KhmerHipHop",
+      "#MusicReaction"
+    ],
+    "tags": [
+      "404 Channel",
+      "Universe 404",
+      "404 Reaction",
+      "Reaksa Alex Sitha",
+      "All3rgy 2000s reaction",
+      "All3rgy ft Songha Khat Sokhim 2000s",
+      "Khmer music reaction",
+      "Khmer rap reaction",
+      "Khmer hip hop reaction",
+      "Khat Sokhim 2000s",
+      "Songha 2000s",
+      "ប្រតិកម្មបទចម្រៀងខ្មែរ"
+    ]
+  }
+}
