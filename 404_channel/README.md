@@ -21,6 +21,7 @@
   - **Sitha** — Short parted-hair cartoon persona (`assets/characters/sitha_sheet.jpg`) · Voice: `assets/voices/reactions/sitha404.wav`
 - **Channel Watermark:** `assets/logos/reaction/404_channel_profile.jpg` rendered as a crisp circular badge in the top-right corner via `tools/watermark.py` (`channel="404"`).
 - **Thumbnails:** Styled after Universe 404 reference covers (`assets/thumb_refs/`) over textured backgrounds from `assets/background/`.
+- **Human Voice Tunes:** Full shared library of **37 real human voice tunes** across 6 categories (`voice_tunes.py` & `VOICE_TUNES.md`) reusable across `reaction/`, `singer_history/`, `top10/`, and future topics.
 
 ---
 
@@ -29,6 +30,8 @@
 ```text
 404_channel/
 ├── README.md
+├── VOICE_TUNES.md                  # Full reference guide of 37 human voice tunes
+├── voice_tunes.py                  # Shared voice tune profiles (all topics & series)
 ├── assets/
 │   ├── characters/
 │   │   ├── reaksa_sheet.jpg

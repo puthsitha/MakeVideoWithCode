@@ -46,7 +46,7 @@ def generate_metadata(ep_dir: Path) -> Path:
 
     desc_intro = str(meta.get("description_intro", "")).strip()
     mv_credit = str(meta.get("original_mv_credit", "")).strip()
-    cta_line = str(meta.get("cta_line", "តើអ្នកទាំងអស់គ្នាចង់ឱ្យរក្សា (Alex) & ស៊ីថា Reaction បទណាបន្ទាប់ទៀត? ខំមិនខាងក្រោមផង!")).strip()
+    cta_line = str(meta.get("cta_line", "តើអ្នកទាំងអស់គ្នាចង់ឱ្យរក្សា (Alex) & ស៊ីថា Reaction បទណាបន្ទាប់ទៀត? Comment ខាងក្រោមផង!")).strip()
 
     desc_parts = [
         desc_intro,

@@ -38,11 +38,12 @@ def _extract_cell_head(cell_rgb: np.ndarray) -> Tuple[Image.Image, Tuple[int, in
     h, w = cell_rgb.shape[:2]
 
     # Sample background color from outer corners of the cell
+    m = max(12, min(h, w) // 24)
     corners = np.vstack([
-        cell_rgb[:12, :12].reshape(-1, 3),
-        cell_rgb[:12, -12:].reshape(-1, 3),
-        cell_rgb[-12:, :12].reshape(-1, 3),
-        cell_rgb[-12:, -12:].reshape(-1, 3),
+        cell_rgb[:m, :m].reshape(-1, 3),
+        cell_rgb[:m, -m:].reshape(-1, 3),
+        cell_rgb[-m:, :m].reshape(-1, 3),
+        cell_rgb[-m:, -m:].reshape(-1, 3),
     ]).astype(np.float32)
     bg_rgb = np.median(corners, axis=0)
 
@@ -69,15 +70,24 @@ def _extract_cell_head(cell_rgb: np.ndarray) -> Tuple[Image.Image, Tuple[int, in
     head_bottom = int(hy + hh)
 
     # Cut off everything below the head+gap (the label text sits below a clear horizontal gap)
-    # Find a clean horizontal gap row starting at head_bottom - 2 down to h
-    cutoff_y = min(h, head_bottom + 5)
+    # and also mask any stray text pixels from the row above near the top edge of the cell.
+    cutoff_y = min(h, head_bottom + max(6, h // 45))
     row_fg_counts = fg_mask.sum(axis=1)
-    for r in range(max(0, head_bottom - 2), min(h, head_bottom + 14)):
-        if row_fg_counts[r] <= 2:
+    max_noise = max(2, w // 120)
+    for r in range(max(0, head_bottom - 4), min(h, head_bottom + max(18, h // 12))):
+        if row_fg_counts[r] <= max_noise:
             cutoff_y = r
             break
 
+    top_cut_y = 0
+    for r in range(max(0, int(hy) - 2), -1, -1):
+        if row_fg_counts[r] <= max_noise:
+            top_cut_y = r
+            break
+
     work_rgb = cell_rgb.copy()
+    if top_cut_y > 0:
+        work_rgb[:top_cut_y, :] = bg_rgb.astype(np.uint8)
     if cutoff_y < h:
         work_rgb[cutoff_y:, :] = bg_rgb.astype(np.uint8)
 
