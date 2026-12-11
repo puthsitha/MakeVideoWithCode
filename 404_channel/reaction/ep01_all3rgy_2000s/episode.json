@@ -21,26 +21,35 @@
     {
       "id": "01_intro",
       "type": "comment",
+      "bgm_mood": "greeting",
       "section_label": "404 INTRO",
       "chapter_title": "បើកឆាក & ណែនាំបទ 2000s",
       "mv_frame_sec": 198.0,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bone-crack.mp3", "at_sec": 0.05, "max_dur": 0.85, "gain": 0.45 }
+      ],
       "dialogue": [
         {
           "speaker": "reaksa",
+          "tune": "greeting",
           "emotion": "happy",
           "react_emotion": "happy",
           "text": "សួស្តីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់ឆានែល បួនសូន្យបួន រីអ៊ែកសិន! ខ្ញុំរក្សា ឬ អាឡិច។",
-          "caption": "សួស្តី! ស្វាគមន៍មកកាន់ 404 REACTION — ខ្ញុំ រក្សា (Alex)!"
+          "caption": "សួស្តី! ស្វាគមន៍មកកាន់ 404 REACTION — ខ្ញុំ រក្សា (Alex)!",
+          "sfx": { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.60, "gain": 0.50 }
         },
         {
           "speaker": "sitha",
+          "tune": "greeting",
           "emotion": "cool",
           "react_emotion": "happy",
           "text": "ហើយខ្ញុំស៊ីថា! ថ្ងៃនេះយើងមកមើលបទថ្មីដែលកំពុងផ្ទុះជាងមួយចុចប្រាំលានដង គឺបទ ពីរពាន់ របស់ អាឡឺជី សង្ហា និងបងស្រី ខាត់ សុឃីម!",
-          "caption": "ខ្ញុំ ស៊ីថា! ថ្ងៃនេះមើលបទផ្ទុះ 1.5M+ views: All3rgy ft. Songha & Khat Sokhim — 2000s!"
+          "caption": "ខ្ញុំ ស៊ីថា! ថ្ងៃនេះមើលបទផ្ទុះ 1.5M+ views: All3rgy ft. Songha & Khat Sokhim — 2000s!",
+          "sfx": { "file": "assets/sound_meme/cash-register.mp3", "offset_sec": 0.0, "max_dur": 1.0, "gain": 0.42 }
         },
         {
           "speaker": "reaksa",
+          "tune": "hype",
           "emotion": "amazing",
           "react_emotion": "laugh",
           "text": "ពួកយើងដឹងថាអ្នកខ្លះបានស្តាប់បទនេះហើយ ចឹងយើងសូមកាត់យកតែកន្លែង រីអ៊ែក បានហើយ។ តោះចុចស្តាប់ទាំងអស់គ្នា!",
@@ -65,6 +74,7 @@
         {
           "at_sec": 3.5,
           "speaker": "sitha",
+          "tune": "wow",
           "emotion": "amazing",
           "react_emotion": "happy",
           "text": "អឺ! សំឡេងហ្គីតាបើកឆាកដូចត្រឡប់ទៅសម័យឆ្នាំពីរពាន់មែន!",
@@ -75,22 +85,29 @@
     {
       "id": "03_talk_vibe_cameo",
       "type": "comment",
+      "bgm_mood": "wow",
       "section_label": "404 EASTER EGG",
       "chapter_title": "ឈុត «ញ៉ាំស្ពឺអត់?» — រឿងរ៉ាវស្នេហា សម្តេច ហ៊ុន ម៉ាណែត",
       "mv_frame_sec": 39.5,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/metal-gear-alert-sound.mp3", "at_sec": 0.15, "max_dur": 1.1, "gain": 0.58 }
+      ],
       "dialogue": [
         {
           "speaker": "reaksa",
+          "tune": "wow",
           "emotion": "amazing",
           "react_emotion": "amazing",
-          "text": "វ៉ាវ! ឈប់សិនៗ! មើលឈុត ញ៉ាំស្ពឺអត់ នេះមើល! នេះគេយករឿងរ៉ាវស្នេហារបស់ សម្តេច ហ៊ុន ម៉ាណែត មកដាក់ក្នុងវីដេអូតែម្តង វ៉ាវ!",
-          "caption": "វ៉ាវ! ឈុត «ញ៉ាំស្ពឺអត់?» — រឿងរ៉ាវស្នេហារបស់ សម្តេច ហ៊ុន ម៉ាណែត!"
+          "text": "វ៉ាវ! ឈប់សិនឈប់សិន! មើលឈុត ញ៉ាំស្ពឺអត់ នេះមើល! នេះគេយករឿងរ៉ាវស្នេហារបស់ សម្តេច ហ៊ុន ម៉ាណែត មកដាក់ក្នុងវីដេអូតែម្តង វ៉ាវ!",
+          "caption": "វ៉ាវ! ឈុត «ញ៉ាំស្ពឺអត់?» — រឿងរ៉ាវស្នេហារបស់ សម្តេច ហ៊ុន ម៉ាណែត!",
+          "sfx": { "file": "assets/sound_meme/anime-wow-sound.mp3", "offset_sec": 0.0, "max_dur": 1.9, "gain": 0.50 }
         },
         {
           "speaker": "sitha",
+          "tune": "wow",
           "emotion": "amazing",
           "react_emotion": "happy",
-          "text": "វ៉ាវ មែនទែនហ្មង! ទាំងឈុត ញ៉ាំស្ពឺអត់ និងភ្លេងហ្គីតាឆ្នាំពីរពាន់ របស់ យូកៅប្រាំសូន្យ គឺដាក់ដីថេលបានម៉ាអេម!",
+          "text": "វ៉ាវ មែនទែនហ្មង! ទាំងឈុត ញ៉ាំស្ពឺអត់ និងភ្លេងហ្គីតាឆ្នាំពីរពាន់ របស់ យូប្រាំបួនហាសិន គឺដាក់ឌីថែលបានម៉ាអេម!",
           "caption": "វ៉ាវ! ទាំងឈុត «ញ៉ាំស្ពឺអត់?» និងហ្គីតា Yu950 ដាក់ Detail ម៉ាអេម!"
         }
       ]
@@ -103,6 +120,9 @@
       "mv_start": 62.0,
       "mv_end": 96.0,
       "banner_text": "🔥 Hook & បន្ទរ ខាត់ សុឃីម — «តាមអើយអើយតាម...»",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/vine-boom-meme_cCCpxZG.mp3", "at_sec": 21.8, "max_dur": 1.15, "gain": 0.55 }
+      ],
       "emotion_cues": [
         { "at_sec": 0.0, "reaksa": "happy", "sitha": "happy" },
         { "at_sec": 13.0, "reaksa": "amazing", "sitha": "laugh" },
@@ -112,6 +132,7 @@
         {
           "at_sec": 22.5,
           "speaker": "reaksa",
+          "tune": "wow",
           "emotion": "amazing",
           "react_emotion": "amazing",
           "text": "អូហូ! បងស្រី ខាត់ សុឃីម ចូលមកហើយ ញាក់សាច់ហ្មង!",
@@ -122,12 +143,17 @@
     {
       "id": "05_talk_khat_collab",
       "type": "comment",
+      "bgm_mood": "comedy",
       "section_label": "404 BREAKDOWN",
       "chapter_title": "វិភាគការចាប់ដៃគូឆ្លងជំនាន់ & ទំនុកច្រៀង",
       "mv_frame_sec": 89.0,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bone-crack.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.45 }
+      ],
       "dialogue": [
         {
           "speaker": "sitha",
+          "tune": "wow",
           "emotion": "amazing",
           "react_emotion": "happy",
           "text": "អូយ បងស្រី ខាត់ សុឃីម! សំឡេងគាត់គ្រលួចតាមបែបប្រពៃណី តែពេលចូលក្នុងបទ អរអែនប៊ី នេះ គឺរលូនអស់ទាស់!",
@@ -135,10 +161,15 @@
         },
         {
           "speaker": "reaksa",
+          "tune": "comedy",
           "emotion": "laugh",
           "react_emotion": "laugh",
           "text": "ហើយកន្លែងសន្យាថា ប្រឡងក្របខណ្ឌប៉ូលីសឱ្យជាប់ ដើម្បីចូលស្តីដណ្តឹងកូនអ្នកមាននោះ កំប្លែងផង ផ្អែមផង!",
-          "caption": "ក្តីស្រមៃប្រឡងក្របខណ្ឌប៉ូលីសចូលស្តីដណ្តឹង — កំប្លែងផង ផ្អែមផង!"
+          "caption": "ក្តីស្រមៃប្រឡងក្របខណ្ឌប៉ូលីសចូលស្តីដណ្តឹង — កំប្លែងផង ផ្អែមផង!",
+          "sfx": [
+            { "file": "assets/sound_meme/blush-rizz-sound.mp3", "offset_sec": 0.0, "max_dur": 1.6, "gain": 0.48 },
+            { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.60, "gain": 0.48 }
+          ]
         }
       ]
     },
@@ -165,6 +196,9 @@
         { "mv_start": 193.0, "mv_end": 210.0 }
       ],
       "banner_text": "🎬 ឈុតឆាកចុងក្រោយ — វាំងននក្រហម & ក្រុមតន្ត្រីផ្លូវថ្នល់",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/oh-my-god.mp3", "at_sec": 12.2, "max_dur": 1.35, "gain": 0.42 }
+      ],
       "emotion_cues": [
         { "at_sec": 0.0, "reaksa": "amazing", "sitha": "happy" },
         { "at_sec": 13.0, "reaksa": "laugh", "sitha": "amazing" }
@@ -173,6 +207,7 @@
         {
           "at_sec": 15.0,
           "speaker": "sitha",
+          "tune": "hype",
           "emotion": "amazing",
           "react_emotion": "laugh",
           "text": "មើលឈុតជុំគ្នាលេងភ្លេងនៅមុខផ្ទះចុងបទនេះមើល វ៉ៃប៍ឡើងញាក់ហ្មង!",
@@ -183,12 +218,17 @@
     {
       "id": "08_talk_mv_production",
       "type": "comment",
+      "bgm_mood": "chill",
       "section_label": "MV PRODUCTION",
       "chapter_title": "សរសើរ Dynamic Production & ពាក្យពេចន៍ជើងចាស់",
       "mv_frame_sec": 198.0,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bone-crack.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.45 }
+      ],
       "dialogue": [
         {
           "speaker": "reaksa",
+          "tune": "chill",
           "emotion": "cool",
           "react_emotion": "happy",
           "text": "ផ្នែកវីដេអូពី ដាយណាមិក ប្រូដាក់សិន ដឹកនាំដោយ វីរៈយុទ្ធជា ពិតជាស្អាតខ្លាំង ទាំងពណ៌ រឿងរ៉ាវ និងការលេងឈុតឆាក។",
@@ -196,20 +236,36 @@
         },
         {
           "speaker": "sitha",
+          "tune": "chill",
           "emotion": "laugh",
           "react_emotion": "cool",
           "text": "បទនេះចេញមកដូចស្ពានតភ្ជាប់សិល្បករឆ្នាំពីរពាន់ មកជំនាន់ថ្មីអ៊ីចឹង ស្តាប់ហើយមានអារម្មណ៍កក់ក្តៅណាស់!",
-          "caption": "ស្ពានតភ្ជាប់ជំនាន់ 2000s មកសម័យថ្មី — ស្តាប់ហើយកក់ក្តៅមែន!"
+          "caption": "ស្ពានតភ្ជាប់ជំនាន់ 2000s មកសម័យថ្មី — ស្តាប់ហើយកក់ក្តៅមែន!",
+          "sfx": { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.60, "gain": 0.45 }
         }
       ]
     },
     {
       "id": "09_rating_outro",
       "type": "comment",
+      "bgm_mood": "byebye",
       "section_label": "404 SCORE CARD",
       "chapter_title": "ដាក់ពិន្ទុ 404 & លាអ្នកទស្សនា",
       "mv_frame_sec": 174.0,
       "is_rating": true,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.10, "max_dur": 1.1, "gain": 0.52 }
+      ],
+      "subscribe_overlay": {
+        "at_turn_idx": 1,
+        "offset_sec": 0.40,
+        "video": "assets/socail-medais/subscribe_green_screen.mp4",
+        "sfx_hits": [
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.00, "max_dur": 0.45, "gain": 0.62 },
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.67, "max_dur": 0.45, "gain": 0.66 },
+          { "file": "assets/sound_meme/whatsapp-notification.mp3", "at_sec": 2.33, "max_dur": 0.85, "gain": 0.58 }
+        ]
+      },
       "rating_card": {
         "heading": "404 SCORE CARD — 2000s",
         "rows": [
@@ -222,17 +278,28 @@
       "dialogue": [
         {
           "speaker": "reaksa",
+          "tune": "hype",
           "emotion": "amazing",
           "react_emotion": "happy",
           "text": "សម្រាប់ពួកយើង ឆានែល បួនសូន្យបួន សូមដាក់ពិន្ទុបទ ពីរពាន់ នេះ ប្រាំបួនចុចប្រាំលើដប់ ញាក់សាច់!",
-          "caption": "404 Score: 9.5 / 10 — ញាក់សាច់!"
+          "caption": "404 Score: 9.5 / 10 — ញាក់សាច់!",
+          "sfx": { "file": "assets/sound_meme/children-yaysound.mp3", "offset_sec": 2.2, "max_dur": 2.4, "gain": 0.42 }
         },
         {
           "speaker": "sitha",
+          "tune": "byebye",
           "emotion": "happy",
           "react_emotion": "cool",
           "text": "កុំភ្លេចចុច ឡៃ ស៊ែរ និង សាប់ស្ក្រែប ឆានែល បួនសូន្យបួន ហើយខំមិនប្រាប់ថាចង់ឱ្យយើង រីអ៊ែក បទណាបន្ទាប់ទៀត! ជួបគ្នាភាគក្រោយ!",
-          "caption": "Like, Share & Subscribe 404 Channel! ខំមិនបទបន្ទាប់ខាងក្រោមផង!"
+          "caption": "Like, Share & Subscribe 404 Channel! Comment បទបន្ទាប់ខាងក្រោមផង!"
+        },
+        {
+          "speaker": "both",
+          "tune": "byebye",
+          "emotion": "laugh",
+          "react_emotion": "laugh",
+          "text": "បាយៗ!",
+          "caption": "បាយៗ! (Goodbye!) — 404 CHANNEL"
         }
       ]
     }
@@ -245,7 +312,7 @@
     ],
     "description_intro": "🔥 បទផ្ទុះជាង 1.5M+ Views! រក្សា (Alex) និង ស៊ីថា មក Reaction និងវិភាគបទ «2000s» របស់ All3rgy រួមជាមួយ Songha និងបងស្រី ខាត់ សុឃីម — ការចាប់ដៃគូឆ្លងជំនាន់ដែលលាយរសជាតិភ្លេងឆ្នាំ 2000s, Hip-Hop/R&B និងសាច់រឿងវិទ្យាល័យដ៏ស្និទ្ធស្នាល!",
     "original_mv_credit": "🎵 ទស្សនា Official MV ដើម៖\nAll3rgy ft. Songha & Khat Sokhim - 2000s [Official Music Video]\nhttps://www.youtube.com/watch?v=67-OP3hpCew",
-    "cta_line": "តើអ្នកដាក់ពិន្ទុបទ «2000s» នេះប៉ុន្មានលើ ១០? ហើយចង់ឱ្យ 404 Channel Reaction បទណា ឬធ្វើ Singer History / Top 10 ណាបន្ទាប់? ខំមិនខាងក្រោមផង!",
+    "cta_line": "តើអ្នកដាក់ពិន្ទុបទ «2000s» នេះប៉ុន្មានលើ ១០? ហើយចង់ឱ្យ 404 Channel Reaction បទណា ឬធ្វើ Singer History / Top 10 ណាបន្ទាប់? Comment ខាងក្រោមផង!",
     "hashtags": [
       "#404Channel",
       "#Universe404",
