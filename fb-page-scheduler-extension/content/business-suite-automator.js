@@ -451,6 +451,42 @@
     });
   }
 
+  function setScheduleTimeViaMainWorld(timeParts, timeoutMs = 8000) {
+    const requestId = `time_${Date.now()}_${Math.random()}`;
+    return new Promise((resolve) => {
+      let settled = false;
+      const timer = setTimeout(() => {
+        if (settled) return;
+        settled = true;
+        window.removeEventListener('message', onResult);
+        resolve(null);
+      }, timeoutMs);
+
+      function onResult(event) {
+        if (event.source !== window) return;
+        const d = event.data;
+        if (d?.source === 'fb-sched-main' && d.type === 'SET_SCHEDULE_TIME_RESULT' && d.requestId === requestId) {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          window.removeEventListener('message', onResult);
+          resolve(d);
+        }
+      }
+
+      window.addEventListener('message', onResult);
+      window.postMessage(
+        {
+          source: 'fb-sched-isolated',
+          type: 'SET_SCHEDULE_TIME',
+          requestId,
+          payload: timeParts,
+        },
+        '*'
+      );
+    });
+  }
+
   async function uploadViaComposer(kind, files, overrides = {}) {
     // If Business Suite redirected to Home/Content, try clicking Create Reel / Create Post first
     if (/\/latest\/(home|content)/i.test(window.location.pathname)) {
@@ -649,21 +685,123 @@
       await sleep(400);
     }
 
-    // 3. Locate time inputs (supports either a single HH:mm / text input OR separate Hours/Minutes/AM-PM inputs)
+    // 3. Set schedule time via MAIN-world bridge first (handles React _valueTracker, spinbuttons & keystrokes)
     const time = formatTimeParts(scheduledTime);
+    const bridgeResult = await setScheduleTimeViaMainWorld(time, 8000);
+    if (bridgeResult) {
+      reportProgress(
+        bridgeResult.ok
+          ? `Schedule time updated (${time.hhmm12}, via ${bridgeResult.strategy}).`
+          : `Schedule time check (${bridgeResult.strategy}): before=${JSON.stringify(bridgeResult.before)} after=${JSON.stringify(bridgeResult.after)}`
+      );
+      await sleep(500);
+      return;
+    }
+
+    // Isolated fallback if MAIN-world bridge did not respond
+    const readTimeVal = (el) => String(
+      (el.value !== undefined && el.value !== '' ? el.value : null) ??
+      el.getAttribute('aria-valuetext') ??
+      el.getAttribute('aria-valuenow') ??
+      el.textContent ??
+      ''
+    ).trim();
+
+    async function typeTimePart(el, twoDigits) {
+      el.scrollIntoView?.({ block: 'center' });
+      el.click();
+      el.focus();
+      el.select?.();
+      await sleep(80);
+
+      for (const ch of twoDigits) {
+        const keyCode = ch.charCodeAt(0);
+        el.dispatchEvent(new KeyboardEvent('keydown', { key: ch, code: `Digit${ch}`, keyCode, which: keyCode, bubbles: true, cancelable: true }));
+        el.dispatchEvent(new InputEvent('beforeinput', { data: ch, inputType: 'insertText', bubbles: true, cancelable: true }));
+        try {
+          document.execCommand('insertText', false, ch);
+        } catch {
+          // Ignore if non-editable input
+        }
+        el.dispatchEvent(new KeyboardEvent('keyup', { key: ch, code: `Digit${ch}`, keyCode, which: keyCode, bubbles: true }));
+        await sleep(60);
+      }
+
+      const actual = readTimeVal(el).replace(/^0+/, '');
+      const expected = String(twoDigits).replace(/^0+/, '');
+      if (actual !== expected) {
+        setInputValue(el, twoDigits);
+        el.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', code: 'Enter', keyCode: 13, bubbles: true }));
+        el.dispatchEvent(new KeyboardEvent('keyup', { key: 'Enter', code: 'Enter', keyCode: 13, bubbles: true }));
+      }
+    }
+
+    async function setMeridiemPart(el, ampm) {
+      const target = String(ampm || 'AM').toUpperCase();
+      if (readTimeVal(el).toUpperCase().includes(target)) return;
+
+      el.scrollIntoView?.({ block: 'center' });
+      el.click();
+      el.focus();
+      await sleep(80);
+
+      const ch = target === 'PM' ? 'p' : 'a';
+      const keyCode = ch.toUpperCase().charCodeAt(0);
+      el.dispatchEvent(new KeyboardEvent('keydown', { key: ch, code: `Key${ch.toUpperCase()}`, keyCode, which: keyCode, bubbles: true, cancelable: true }));
+      el.dispatchEvent(new KeyboardEvent('keypress', { key: ch, code: `Key${ch.toUpperCase()}`, keyCode, which: keyCode, bubbles: true, cancelable: true }));
+      try {
+        document.execCommand('insertText', false, ch);
+      } catch {
+        // Ignore
+      }
+      el.dispatchEvent(new KeyboardEvent('keyup', { key: ch, code: `Key${ch.toUpperCase()}`, keyCode, which: keyCode, bubbles: true }));
+      await sleep(120);
+
+      if (!readTimeVal(el).toUpperCase().includes(target)) {
+        el.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowUp', code: 'ArrowUp', keyCode: 38, which: 38, bubbles: true, cancelable: true }));
+        el.dispatchEvent(new KeyboardEvent('keyup', { key: 'ArrowUp', code: 'ArrowUp', keyCode: 38, which: 38, bubbles: true }));
+        await sleep(120);
+      }
+
+      if (!readTimeVal(el).toUpperCase().includes(target)) {
+        setInputValue(el, target);
+      }
+    }
+
     const visibleInputs = Array.from(document.querySelectorAll('input, [role="spinbutton"]')).filter(isVisible);
 
-    const hoursInput = visibleInputs.find((inp) => /hour/i.test(inp.getAttribute('aria-label') || inp.placeholder || ''));
-    const minsInput = visibleInputs.find((inp) => /min/i.test(inp.getAttribute('aria-label') || inp.placeholder || ''));
-    const meridiemInput = visibleInputs.find((inp) => /meridiem|am\/pm/i.test(inp.getAttribute('aria-label') || inp.placeholder || ''));
+    let hoursInput = visibleInputs.find((inp) => /hour/i.test(inp.getAttribute('aria-label') || inp.placeholder || ''));
+    let minsInput = visibleInputs.find((inp) => /min/i.test(inp.getAttribute('aria-label') || inp.placeholder || ''));
+    let meridiemInput = visibleInputs.find((inp) => /meridiem|am\/pm|period/i.test(inp.getAttribute('aria-label') || inp.placeholder || ''));
+
+    // Positional fallback if Meta omits aria-labels on the 3 time spinbuttons/inputs
+    if (!hoursInput || !minsInput) {
+      const spinbuttons = visibleInputs.filter((inp) => inp.getAttribute('role') === 'spinbutton');
+      if (spinbuttons.length >= 3) {
+        [hoursInput, minsInput, meridiemInput] = spinbuttons;
+      } else {
+        const candidates = visibleInputs.filter((inp) => {
+          if (inp === dateInput) return false;
+          const val = readTimeVal(inp);
+          return inp.getAttribute('inputmode') === 'numeric' || /^\d{1,2}$/.test(val) || /^(AM|PM)$/i.test(val);
+        });
+        const numericParts = candidates.filter((inp) => !/^(AM|PM)$/i.test(readTimeVal(inp)));
+        const ampmPart = candidates.find((inp) => /^(AM|PM)$/i.test(readTimeVal(inp)));
+        if (numericParts.length >= 2) {
+          hoursInput = numericParts[0];
+          minsInput = numericParts[1];
+          if (!meridiemInput && ampmPart) meridiemInput = ampmPart;
+        }
+      }
+    }
 
     if (hoursInput && minsInput) {
-      setInputValue(hoursInput, time.h12);
-      await sleep(150);
-      setInputValue(minsInput, time.mins);
-      await sleep(150);
+      await typeTimePart(hoursInput, time.h12);
+      await sleep(120);
+      await typeTimePart(minsInput, time.mins);
+      await sleep(120);
       if (meridiemInput) {
-        setInputValue(meridiemInput, time.ampm);
+        await setMeridiemPart(meridiemInput, time.ampm);
       } else {
         const ampmBtn = findButtonByText([time.ampm]);
         if (ampmBtn) ampmBtn.click();
@@ -674,7 +812,7 @@
         const type = (inp.type || '').toLowerCase();
         const aria = (inp.getAttribute('aria-label') || '').toLowerCase();
         const ph = (inp.placeholder || '').toLowerCase();
-        const val = (inp.value || '').trim();
+        const val = readTimeVal(inp);
         return (
           type === 'time' ||
           aria.includes('time') ||
@@ -908,57 +1046,199 @@
     return true;
   }
 
-  async function tryUploadReelSubtitle(subtitleFile, overrides) {
-    if (!subtitleFile) return false;
+  function findClosedCaptionsCard() {
+    const candidates = Array.from(document.querySelectorAll('div, section')).filter((node) => {
+      if (!isVisible(node)) return false;
+      const text = (node.textContent || '').trim();
+      if (!/closed captions/i.test(text) || text.length > 260) return false;
+      return Boolean(findButtonByText(['Settings', 'Edit', 'Manage'], node));
+    });
+    candidates.sort((a, b) => (a.textContent || '').length - (b.textContent || '').length);
+    return candidates[0] || null;
+  }
+
+  async function formatSubtitleFileForMeta(subtitleFile, preferredLocale = 'auto') {
+    const originalName = subtitleFile.name || 'subtitles.srt';
+    if (/^.+\.[a-z]{2,3}_[A-Z]{2}\.(srt|vtt)$/i.test(originalName)) {
+      return subtitleFile;
+    }
+
+    let locale = '';
+    const pref = String(preferredLocale || 'auto').trim();
+    if (pref && pref.toLowerCase() !== 'auto' && /^[a-z]{2,3}_[A-Z]{2}$/.test(pref)) {
+      locale = pref;
+    } else {
+      let sampleText = '';
+      try {
+        sampleText = await subtitleFile.text();
+      } catch {
+        sampleText = '';
+      }
+      if (/[\u1780-\u17FF]/.test(sampleText)) {
+        locale = 'km_KH';
+      } else if (/[\u0E00-\u0E7F]/.test(sampleText)) {
+        locale = 'th_TH';
+      } else {
+        locale = 'en_US';
+      }
+    }
+
+    const dotIdx = originalName.lastIndexOf('.');
+    const rawStem = dotIdx > 0 ? originalName.slice(0, dotIdx) : originalName;
+    const ext = dotIdx > 0 ? originalName.slice(dotIdx + 1).toLowerCase() : 'srt';
+    const safeStem = rawStem.replace(/\.[a-z]{2,3}_[A-Z]{2}$/i, '').replace(/[^\w\-]+/g, '_') || 'captions';
+    const normalizedName = `${safeStem}.${locale}.${ext === 'vtt' ? 'vtt' : 'srt'}`;
+
+    return new File([subtitleFile], normalizedName, {
+      type: subtitleFile.type || 'text/plain',
+      lastModified: subtitleFile.lastModified || Date.now(),
+    });
+  }
+
+  async function tryUploadReelSubtitle(rawSubtitleFile, overrides, subtitleLocale = 'auto') {
+    if (!rawSubtitleFile) return false;
+    const subtitleFile = await formatSubtitleFileForMeta(rawSubtitleFile, subtitleLocale);
     reportProgress(`Uploading Reel subtitle (${subtitleFile.name})...`);
     try {
       let subInput = findFileInput('subtitle', overrides, false);
-      if (!subInput) {
+      if (subInput) {
+        attachFilesToInput(subInput, [subtitleFile]);
+        await sleep(1500);
+        return true;
+      }
+
+      // Open Closed captions -> Settings modal (or fallback Captions/CC tab)
+      let openedModal = false;
+      const ccCard = findClosedCaptionsCard();
+      if (ccCard) {
+        ccCard.scrollIntoView?.({ block: 'center' });
+        await sleep(200);
+        const checkbox = ccCard.querySelector('input[type="checkbox"], [role="checkbox"]');
+        if (checkbox) {
+          const isChecked = checkbox.getAttribute('aria-checked') === 'true' || checkbox.checked === true;
+          if (!isChecked) {
+            checkbox.click();
+            await sleep(500);
+          }
+        }
+        const settingsBtn = findButtonByText(['Settings', 'Edit', 'Manage'], ccCard);
+        if (settingsBtn) {
+          settingsBtn.click();
+          openedModal = true;
+          await sleep(1000);
+        }
+      } else {
         const captionsBtn = findButtonByText([
           overrides.captionsTabLabel || 'Captions',
           'Subtitles',
           'CC',
         ]);
         if (captionsBtn) {
+          captionsBtn.scrollIntoView?.({ block: 'center' });
           captionsBtn.click();
-          await sleep(800);
+          await sleep(900);
         }
-        subInput = findFileInput('subtitle', overrides, false);
-        if (!subInput) {
-          const uploadSubBtn = findButtonByText([
-            overrides.uploadSubtitleLabel || 'Upload',
-            'Upload .srt',
-            'Upload file',
+      }
+
+      const scope = document.querySelector('[role="dialog"]') || document;
+      subInput = findFileInput('subtitle', overrides, false) ||
+        (openedModal ? scope.querySelector('input[type="file"]') : null);
+
+      let uploaded = false;
+      if (subInput) {
+        attachFilesToInput(subInput, [subtitleFile]);
+        await sleep(1500);
+        uploaded = true;
+      } else {
+        const uploadPatterns = [
+          overrides.uploadSubtitleLabel || 'Upload SRT',
+          'Upload .srt',
+          'Upload file',
+          'Upload captions',
+          'Upload',
+          'Choose file',
+        ];
+        const firstBtn = findButtonByText(uploadPatterns, scope);
+        if (firstBtn) {
+          firstBtn.scrollIntoView?.({ block: 'center' });
+          await sleep(150);
+          await armMainWorldUpload([subtitleFile], 12000);
+          const firstInjectedP = waitForMainWorldInjection(4000);
+          firstBtn.click();
+
+          const firstOk = await Promise.race([
+            firstInjectedP,
+            sleep(900).then(() => false),
           ]);
-          if (uploadSubBtn) {
-            await armMainWorldUpload([subtitleFile], 10000);
-            const injectedP = waitForMainWorldInjection(4000);
-            uploadSubBtn.click();
-            const bridgeOk = await Promise.race([
-              injectedP,
-              sleep(900).then(() => false),
-            ]);
-            if (bridgeOk) {
+          if (firstOk) {
+            disarmMainWorldUpload();
+            await sleep(1500);
+            uploaded = true;
+          } else {
+            await sleep(600);
+            const activeScope = document.querySelector('[role="dialog"]') || scope;
+            subInput = findFileInput('subtitle', overrides, false) ||
+              (openedModal ? activeScope.querySelector('input[type="file"]') : null);
+
+            if (subInput) {
               disarmMainWorldUpload();
-              await sleep(1200);
-              return true;
-            }
-            subInput = findFileInput('subtitle', overrides, false);
-            if (!subInput) {
-              disarmMainWorldUpload();
+              attachFilesToInput(subInput, [subtitleFile]);
+              await sleep(1500);
+              uploaded = true;
+            } else {
+              const secondaryMatches = findAllButtonsByText(
+                ['Upload SRT', 'Upload .srt', 'Upload file', 'Upload', 'Choose file'],
+                activeScope
+              );
+              const secondBtn = secondaryMatches.find((el) => el !== firstBtn && !firstBtn.contains(el));
+              if (secondBtn) {
+                secondBtn.scrollIntoView?.({ block: 'center' });
+                await sleep(150);
+                await armMainWorldUpload([subtitleFile], 12000);
+                const secondInjectedP = waitForMainWorldInjection(5000);
+                secondBtn.click();
+                const secondOk = await Promise.race([
+                  secondInjectedP,
+                  sleep(1200).then(() => false),
+                ]);
+                if (secondOk) {
+                  disarmMainWorldUpload();
+                  await sleep(1500);
+                  uploaded = true;
+                } else {
+                  subInput = findFileInput('subtitle', overrides, false) ||
+                    (openedModal ? activeScope.querySelector('input[type="file"]') : null);
+                  if (subInput) {
+                    disarmMainWorldUpload();
+                    attachFilesToInput(subInput, [subtitleFile]);
+                    await sleep(1500);
+                    uploaded = true;
+                  }
+                }
+              }
             }
           }
         }
-      }
-      if (subInput) {
         disarmMainWorldUpload();
-        attachFilesToInput(subInput, [subtitleFile]);
-        await sleep(1500);
+      }
+
+      if (uploaded) {
+        const dialog = document.querySelector('[role="dialog"]');
+        if (dialog) {
+          await sleep(1200);
+          const saveBtn = findButtonByText(['Save', 'Done', 'Apply'], dialog);
+          if (saveBtn) {
+            saveBtn.click();
+            await sleep(800);
+          }
+        }
         return true;
       }
+
       reportProgress('Subtitle input not found in UI — attach manually in Review Mode if needed.');
       return false;
     } catch {
+      disarmMainWorldUpload();
       reportProgress('Could not auto-attach Reel subtitle — continuing.');
       return false;
     }
@@ -1090,7 +1370,7 @@
     for (let step = 0; step < maxSteps; step += 1) {
       checkAbort();
       if (subtitleFile && !subtitleUploaded) {
-        subtitleUploaded = await tryUploadReelSubtitle(subtitleFile, overrides);
+        subtitleUploaded = await tryUploadReelSubtitle(subtitleFile, overrides, settings.subtitleLocale);
       }
       const alreadyAtShare = findButtonByText(['Schedule', 'Schedule Reel']);
       if (alreadyAtShare) break;
@@ -1103,7 +1383,7 @@
     }
 
     if (subtitleFile && !subtitleUploaded) {
-      await tryUploadReelSubtitle(subtitleFile, overrides);
+      await tryUploadReelSubtitle(subtitleFile, overrides, settings.subtitleLocale);
     }
 
     await fillScheduleDateTime(post.scheduledDate, post.scheduledTime, overrides);

@@ -254,6 +254,7 @@ async function runSinglePostRecord(post, settings) {
       },
       settings: {
         timezone: settings.timezone || 'Asia/Phnom_Penh',
+        subtitleLocale: settings.subtitleLocale || 'auto',
         pauseBeforeSubmit: Boolean(settings.pauseBeforeSubmit),
         uploadTimeoutSec: Number(settings.uploadTimeoutSec) || 180,
         selectorOverrides: settings.selectorOverrides || {},

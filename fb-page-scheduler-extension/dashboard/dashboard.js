@@ -904,6 +904,7 @@ function renderSettingsAndLogs() {
   const s = state.settings;
   el('setting-asset-id').value = s.businessSuiteAssetId || '';
   el('setting-timezone').value = s.timezone || 'Asia/Phnom_Penh';
+  el('setting-subtitle-locale').value = s.subtitleLocale || 'auto';
   el('setting-default-playlist').value = s.defaultPlaylistName || '';
   el('setting-default-share-story').checked = Boolean(s.defaultShareToStory);
   el('setting-pause-review').checked = Boolean(s.pauseBeforeSubmit);
@@ -1136,6 +1137,7 @@ function bindEvents() {
     await saveSettings({
       businessSuiteAssetId: el('setting-asset-id').value.trim(),
       timezone: el('setting-timezone').value.trim() || 'Asia/Phnom_Penh',
+      subtitleLocale: el('setting-subtitle-locale').value.trim() || 'auto',
       defaultPlaylistName: el('setting-default-playlist').value.trim(),
       defaultShareToStory: el('setting-default-share-story').checked,
       pauseBeforeSubmit: el('setting-pause-review').checked,

@@ -152,23 +152,57 @@ function splitSections(markdown) {
   return sections;
 }
 
+function isTopicSectionHeading(sec) {
+  const h = (sec.heading || '').trim();
+  if (!h) return false;
+  // Never treat numbered episode headers like "Tech Reels Season 1 — Topic #2" as the Topic/Title section
+  if (/\btopic\s*#?\s*\d+\b/i.test(h)) return false;
+  if (sec.level === 1) {
+    return /^(?:topic|title|headline)(?:\s*\/\s*(?:topic|title|headline))?(?:\s+options?)?$/i.test(h);
+  }
+  return /\b(title|headline|topic)\b/i.test(h);
+}
+
+function stripOptionLabelPrefix(line) {
+  let candidate = String(line || '').trim();
+  // Strip leading bullet or numbering (e.g. "1. ", "- ", "* ")
+  candidate = candidate.replace(/^(?:\d+\.|[-*•])\s+/, '').trim();
+  // Strip bolded label prefix like "**Khmer (High-CTR):** " or "**Recommended (High CTR):** "
+  candidate = candidate.replace(/^\*\*[^*]{1,60}:\*\*\s*/, '').trim();
+  // Strip plain ASCII option/language label prefix before colon
+  const plainLabelMatch = candidate.match(/^([A-Za-z0-9\s/()\-+&]{1,45})\s*:\s*(.+)$/);
+  if (
+    plainLabelMatch &&
+    /\b(khmer|english|recommended|option|hook|ctr|title|topic|short|long|primary|alt|version|v\d+|fb|facebook|reel|youtube|tiktok|curiosity|pain|number)\b/i.test(
+      plainLabelMatch[1]
+    )
+  ) {
+    candidate = plainLabelMatch[2].trim();
+  }
+  return candidate;
+}
+
 function extractTopicFromSection(content) {
   if (!content) return '';
   const lines = content.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
   for (const line of lines) {
-    // Handle numbered/bulleted option like: 1. **Recommended (High CTR):** `Title here`
-    const optMatch = line.match(/^(?:\d+\.|[-*])\s*(?:\*\*[^*]+:\*\*\s*)?(.+)$/);
-    if (optMatch) {
-      let candidate = optMatch[1].trim();
-      candidate = candidate.replace(/^\*\*[^*]+:\*\*\s*/, '').trim();
-      const btMatch = candidate.match(/`([^`]+)`/);
-      if (btMatch) return btMatch[1].trim();
-      return stripBackticksAndQuotes(candidate);
+    if (line === '---' || /^\|/.test(line)) continue;
+    if (/^(?:[-*•]\s*)?\*{0,2}(?:folder|path|format|duration|output|outputs|voices?|audio|safe area|visual)\*{0,2}\s*:/i.test(line)) {
+      continue;
     }
-    if (line === '---') continue;
-    const btMatch = line.match(/^`([^`]+)`$/);
+
+    const candidate = stripOptionLabelPrefix(line);
+    if (!candidate) continue;
+
+    const btMatch = candidate.match(/^`([^`]+)`$/);
     if (btMatch) return btMatch[1].trim();
-    return line.replace(/^\*\*|\*\*$/g, '').trim();
+
+    const inlineBtMatch = candidate.match(/`([^`]+)`/);
+    if (inlineBtMatch && candidate.startsWith('`')) {
+      return inlineBtMatch[1].trim();
+    }
+
+    return stripBackticksAndQuotes(candidate.replace(/^\*\*|\*\*$/g, '').trim());
   }
   return '';
 }
@@ -245,7 +279,7 @@ export function parseMetadataMarkdown(markdownText) {
     const h = sec.heading.toLowerCase();
     if (!h) continue;
 
-    if (!topic && /\b(topic|title|headline)\b/.test(h)) {
+    if (!topic && isTopicSectionHeading(sec)) {
       const candidate = extractTopicFromSection(sec.content);
       if (candidate) topic = candidate;
     }
