@@ -229,7 +229,9 @@ function handleFilesAdded(fileList) {
 
   const isVideoMode = state.mode === 'reel' || state.mode === 'bulk-reel';
   const filtered = incoming.filter((f) =>
-    isVideoMode ? f.type.startsWith('video/') : f.type.startsWith('image/')
+    isVideoMode
+      ? (f.type.startsWith('video/') || /\.(mp4|mov|m4v|webm|mkv)$/i.test(f.name))
+      : (f.type.startsWith('image/') || /\.(jpe?g|png|webp|gif)$/i.test(f.name))
   );
 
   if (!filtered.length) {
@@ -241,12 +243,14 @@ function handleFilesAdded(fileList) {
     return;
   }
 
+  const inferMimeType = (file) => file.type || (isVideoMode ? 'video/mp4' : 'image/jpeg');
+
   if (state.mode === 'reel') {
     clearSelectedFiles();
     const file = filtered[0];
     state.selectedFiles.push({
       name: file.name,
-      mimeType: file.type,
+      mimeType: inferMimeType(file),
       size: file.size,
       blob: file,
       previewUrl: URL.createObjectURL(file),
@@ -255,19 +259,12 @@ function handleFilesAdded(fileList) {
     for (const file of filtered) {
       state.selectedFiles.push({
         name: file.name,
-        mimeType: file.type,
+        mimeType: inferMimeType(file),
         size: file.size,
         blob: file,
         previewUrl: URL.createObjectURL(file),
       });
     }
-  }
-
-  if (!state.editingPostId && (mode === 'reel' || mode === 'bulk-reel') && state.settings) {
-    if (!el('reel-playlist-name').value) {
-      el('reel-playlist-name').value = state.settings.defaultPlaylistName || '';
-    }
-    el('reel-share-story').checked = Boolean(state.settings.defaultShareToStory);
   }
 
   recomputeBulkPlan();
@@ -311,14 +308,7 @@ function renderMediaPreviews() {
       e.stopPropagation();
       if (item.previewUrl) URL.revokeObjectURL(item.previewUrl);
       state.selectedFiles.splice(index, 1);
-      if (!state.editingPostId && (mode === 'reel' || mode === 'bulk-reel') && state.settings) {
-    if (!el('reel-playlist-name').value) {
-      el('reel-playlist-name').value = state.settings.defaultPlaylistName || '';
-    }
-    el('reel-share-story').checked = Boolean(state.settings.defaultShareToStory);
-  }
-
-  recomputeBulkPlan();
+      recomputeBulkPlan();
       renderMediaPreviews();
       renderCreateOverview();
     });
@@ -1059,14 +1049,7 @@ function bindEvents() {
   });
 
   el('scheduled-date').addEventListener('change', () => {
-    if (!state.editingPostId && (mode === 'reel' || mode === 'bulk-reel') && state.settings) {
-    if (!el('reel-playlist-name').value) {
-      el('reel-playlist-name').value = state.settings.defaultPlaylistName || '';
-    }
-    el('reel-share-story').checked = Boolean(state.settings.defaultShareToStory);
-  }
-
-  recomputeBulkPlan();
+    recomputeBulkPlan();
     renderCreateOverview();
   });
 
