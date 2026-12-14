@@ -1,0 +1,370 @@
+{
+  "episode_id": "ep01_ruthko_legacy",
+  "series": "singer_history",
+  "title": "ប្រវត្តិពិត RUTHKO (១៩៩៩–២០២៥) — ពីក្មេងបាត់ដំបង ដល់ស្តេចរ៉េបបីភាសា និង Coach រ៉េបខ្មែរ!",
+  "artist_name": "RuthKo (David Rithyruth)",
+  "track_display": "ប្រវត្តិពិត RuthKo (រូតកូ) — ១៩៩៩ ដល់ ២០២៥",
+  "aspect_ratio": "4:5",
+  "resolution": [1080, 1350],
+  "fps": 30,
+  "background_image": "assets/background/img034.jpg",
+  "cover_bg": "assets/background/img022.jpg",
+  "cover_artist_en": "RUTHKO",
+  "cover_sub_en": "1999 - 2025  |  BATTAMBANG • FRANCE • PHNOM PENH",
+  "cover_khmer_title": "ប្រវត្តិសិល្បករ៖ រូតកូ (RuthKo)",
+  "cover_timeline_strip": "1999 Roots  >  2018 KYH  >  2022 Hit  >  2024 Coach  >  2025 Legacy",
+  "cover_monogram": "RK",
+  "thumb_bg_left": "assets/background/img022.jpg",
+  "thumb_bg_right": "assets/background/img035.jpg",
+  "thumb_bg_reel": "assets/background/img023.jpg",
+  "thumb_artist_line": "404 SINGER HISTORY",
+  "artist_logo": "media/artist_logo.png",
+  "thumb_lifespan_en": "1999 - 2025",
+  "thumb_hook_km": "រឿងរ៉ាវពិត RUTHKO — ពីក្មេងបាត់ដំបង ដល់ Coach រ៉េបខ្មែរ!",
+  "voice_samples": {
+    "reaksa": "assets/voices/reactions/reaksa404.wav",
+    "sitha": "assets/voices/reactions/sitha404.wav"
+  },
+  "metadata": {
+    "title_options": [
+      "ប្រវត្តិពិត RuthKo (1999–2025) — ពីក្មេងបាត់ដំបង ដល់ស្តេចរ៉េបបីភាសា និង Coach ក្នុងចិត្តមហាជន | 404 History",
+      "ដំណើរជីវិត RuthKo រូតកូ — KlapYaHandz, Stay The Same, Rapper Fighter និងកេរ្តិ៍ដំណែលអមតៈ | 404 Channel",
+      "RUTHKO (1999–2025) — សំឡេងហ៊ីបហបខ្មែរ-បារាំង ដែលមិនអាចបំភ្លេចបាន! | 404 Singer History"
+    ],
+    "description_intro": "ក្នុងភាគទី ១ នៃកម្មវិធី 404 Singer History, រក្សា (Alex) និង ស៊ីថា សូមនាំទស្សនិកជនមកទស្សនាដំណើរជីវិត និងការតស៊ូរបស់តារារ៉េបដ៏មានទេពកោសល្យ David Rithyruth ហៅ RuthKo (រូតកូ) ពីស្រុកកំណើតខេត្តបាត់ដំបង ទៅរស់នៅប្រទេសបារាំង រហូតក្លាយជាសិល្បករ KlapYaHandz ដ៏ល្បី និង Coach ដែលអ្នករាល់គ្នាគោរពស្រឡាញ់។",
+    "cta_line": "តើបទចម្រៀង ឬពាក្យប្រៀនប្រដៅណារបស់ Coach RuthKo ដែលអ្នកចងចាំជាងគេ? Comment ខាងក្រោមដើម្បីរំលឹកគាត់ទាំងអស់គ្នា!",
+    "hashtags": [
+      "#RuthKo",
+      "#404Channel",
+      "#SingerHistory",
+      "#KhmerHipHop",
+      "#KlapYaHandz",
+      "#RapperFighter",
+      "#RIPRuthKo",
+      "#Universe404"
+    ],
+    "tags": [
+      "RuthKo",
+      "RuthKo history",
+      "ប្រវត្តិ RuthKo",
+      "រូតកូ",
+      "Coach RuthKo",
+      "David Rithyruth",
+      "KlapYaHandz",
+      "Khmer Rapper",
+      "Stay The Same RuthKo",
+      "WestSide RuthKo",
+      "Dream Girl RuthKo",
+      "Rapper Fighter Cambodia",
+      "404 Channel",
+      "Reaksa Sitha",
+      "Khmer Hip Hop Documentary"
+    ]
+  },
+  "segments": [
+    {
+      "id": "00_intro",
+      "type": "intro",
+      "bgm_mood": "greeting",
+      "section_label": "404 HISTORY INTRO",
+      "chapter_title": "សេចក្តីផ្តើម — 404 Singer History: RuthKo",
+      "accent_rgb": [255, 168, 56],
+      "lead_pad": 0.35,
+      "tail_pad": 0.45,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "greeting",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "សួស្តីអ្នកទាំងអស់គ្នា ស្វាគមន៍មកកាន់ឆានែល បួនសូន្យបួន ស៊ីងហ្គើ ហ៊ីស្តូរី ខ្ញុំឈ្មោះ រក្សា អេឡិច!",
+          "caption": "សួស្តីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់ 404 Singer History — ខ្ញុំ រក្សា (Alex)!",
+          "sfx": { "file": "assets/sound_meme/bone-crack.mp3", "at_end": false, "offset_sec": -0.15, "max_dur": 0.9, "gain": 0.34 }
+        },
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "normal",
+          "react_emotion": "normal",
+          "text": "ហើយខ្ញុំ ស៊ីថា! ថ្ងៃនេះ យើងនាំគ្នាមកមើលប្រវត្តិពិត និងដំណើរសិល្បៈរបស់តារារ៉េបដ៏ពិសេសម្នាក់ គឺ រូតកូ ពីឆ្នាំ មួយពាន់ប្រាំបួនរយកៅសិបប្រាំបួន ដល់ ពីរពាន់ម្ភៃប្រាំ!",
+          "caption": "ហើយខ្ញុំ ស៊ីថា! ថ្ងៃនេះយើងមកស្វែងយល់ពីប្រវត្តិពិតរបស់ RuthKo (1999–2025)!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "normal",
+          "text": "ពីក្មេងប្រុសបាត់ដំបង ដែលចេះទាំងខ្មែរ បារាំង និងអង់គ្លេស រហូតក្លាយជា កូជ រ៉េបខ្មែរក្នុងចិត្តមហាជន។ តោះចាប់ផ្តើមពីជំពូកទីមួយ!",
+          "caption": "ពីក្មេងបាត់ដំបងដែលរ៉េបបីភាសា រហូតក្លាយជា Coach ក្នុងចិត្តមហាជន — តោះចាប់ផ្តើម!"
+        }
+      ]
+    },
+    {
+      "id": "01_era_roots",
+      "type": "chapter",
+      "era_index": 1,
+      "year_range": "1999-2017",
+      "bgm_mood": "nostalgic",
+      "section_label": "CHAPTER 1/5 • 1999-2017",
+      "chapter_title": "ជំពូក ១: ឫសគល់ពីបាត់ដំបង ទៅបារាំង (1999–2017)",
+      "era_label": "CHAPTER 1/5  •  1999 - 2017",
+      "title_en": "Battambang To France",
+      "title_km": "ដេវីដ រិទ្ធីរុទ្ធ — ក្មេងកំប្លែង ៣ ភាសា",
+      "key_track": "3 Languages: Khmer • French • English",
+      "milestone": "ចាប់ផ្តើមពីវីដេអូកំប្លែងខ្លីលើ Facebook",
+      "monogram": "99",
+      "card_bg": "assets/background/img022.jpg",
+      "accent_rgb": [72, 188, 224],
+      "stats": [92, 84, 88],
+      "is_tribute": false,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/click.mp3", "at_sec": 0.15, "max_dur": 0.45, "gain": 0.32 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "normal",
+          "react_emotion": "normal",
+          "text": "រូតកូ មានឈ្មោះពិតថា ដេវីដ រិទ្ធីរុទ្ធ កើតនៅខេត្តបាត់ដំបង ហើយបានផ្លាស់ទៅរស់នៅ និងសិក្សានៅប្រទេសបារាំង។",
+          "caption": "RuthKo មានឈ្មោះពិត David Rithyruth កើតនៅបាត់ដំបង ហើយធំដឹងក្តីនៅប្រទេសបារាំង។"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "amused",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "មុនពេលចូលច្រៀងរ៉េបពេញលេញ គាត់ល្បីខ្លាំងដោយសារវីដេអូកំប្លែងខ្លីៗ និងក្លីបបញ្ចេញមតិកំប្លុកកំប្លែងលើ ហ្វេសប៊ុក!",
+          "caption": "មុនពេលចាប់អាជីពរ៉េបពេញលេញ គាត់ល្បីពីវីដេអូកំប្លែងខ្លីៗលើ Facebook ដែលមានអ្នកស្រឡាញ់ច្រើន!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "impressed",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ហើយជីវិតឆ្លងកាត់វប្បធម៌ពីរ បានឱ្យគាត់រ៉េបច្របាច់ចូលគ្នាទាំង ខ្មែរ បារាំង និងអង់គ្លេស បានយ៉ាងរលូនបំផុត!",
+          "caption": "វប្បធម៌ពីរជួយឱ្យ RuthKo បង្កើតស្តាយល៍រ៉េបបញ្ចូលខ្មែរ បារាំង និងអង់គ្លេសយ៉ាងរលូន!"
+        }
+      ]
+    },
+    {
+      "id": "02_era_kyh",
+      "type": "chapter",
+      "era_index": 2,
+      "year_range": "2018-2021",
+      "bgm_mood": "uplifting",
+      "section_label": "CHAPTER 2/5 • 2018-2021",
+      "chapter_title": "ជំពូក ២: ជំហានដំបូងនៅ KlapYaHandz (2018–2021)",
+      "era_label": "CHAPTER 2/5  •  2018 - 2021",
+      "title_en": "KlapYaHandz Debut",
+      "title_km": "លោក សុខ វិសាល រកឃើញទេពកោសល្យវ័យ ១៧ ឆ្នាំ",
+      "key_track": "EP ME • Dream Girl • Change Pt 2",
+      "milestone": "ស្នាដៃលេចធ្លោជាមួយ DJ Chee និង Vin Vitou",
+      "monogram": "18",
+      "card_bg": "assets/background/img034.jpg",
+      "accent_rgb": [255, 134, 48],
+      "stats": [90, 92, 90],
+      "is_tribute": false,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "excited",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "ឆ្នាំ ពីរពាន់ដប់ប្រាំបី គឺជាចំណុចរបត់ធំបំផុត! លោក សុខ វិសាល បានរកឃើញ រូតកូ ហើយចុះហត្ថលេខាជាមួយ ខ្លាប់យ៉ាហ៊ែន ពេលគាត់អាយុត្រឹម ដប់ប្រាំពីរ ឆ្នាំប៉ុណ្ណោះ!",
+          "caption": "ឆ្នាំ 2018 លោក សុខ វិសាល បានស្វាគមន៍ RuthKo ចូល KlapYaHandz តាំងពីគាត់អាយុ 17 ឆ្នាំ!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "គាត់បានចេញ អ៊ីភី មី ជាមួយ ឌីជេ ជី និងបទល្បីៗដូចជា នារីក្នុងសុបិន និង កែខ្លួន វគ្គពីរ ដែលធ្វើឱ្យយុវវ័យស្គាល់សំឡេងគាត់គ្រប់គ្នា។",
+          "caption": "ជាមួយ ME EP, Dream Girl, និង Change Pt 2 សំឡេងរបស់ RuthKo ចាប់ផ្តើមផ្ទុះពេញស្រទាប់យុវវ័យ។"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "impressed",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "បទ លេ ប៊ែក រាល់ថ្ងៃនេះ និង ត្រឹមជាមិត្ត ក៏បង្ហាញថាគាត់រ៉េបត្រូវគ្នាខ្លាំងជាមួយសិល្បករជើងចាស់ និងជំនាន់ថ្មីផងដែរ!",
+          "caption": "Lay Back, រាល់ថ្ងៃនេះ (w/ Vin Vitou) និង Just Friends បញ្ជាក់សមត្ថភាពសហការដ៏ខ្លាំងរបស់គាត់!"
+        }
+      ]
+    },
+    {
+      "id": "03_era_breakout",
+      "type": "chapter",
+      "era_index": 3,
+      "year_range": "2022-2024",
+      "bgm_mood": "hiphop_story",
+      "section_label": "CHAPTER 3/5 • 2022-2024",
+      "chapter_title": "ជំពូក ៣: ឈូក, Stay The Same & WestSide (2022–2024)",
+      "era_label": "CHAPTER 3/5  •  2022 - 2024",
+      "title_en": "Lotus To WestSide",
+      "title_km": "បទល្បីៗដែលតភ្ជាប់ហ៊ីបហបខ្មែរទៅពិភពលោក",
+      "key_track": "ឈូក (Lotus) • Stay The Same • WestSide",
+      "milestone": "ថត Stay The Same ជាមួយអ្នកដឹកនាំបារាំង & NGO PSE",
+      "monogram": "23",
+      "card_bg": "assets/background/img023.jpg",
+      "accent_rgb": [255, 90, 31],
+      "stats": [95, 96, 94],
+      "is_tribute": false,
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ចូលដល់ឆ្នាំ ពីរពាន់ម្ភៃពីរ ដល់ ពីរពាន់ម្ភៃបួន រូតកូ កាន់តែចាស់ទុំ! បទ ឈូក និង បងមកពីលិច ជាមួយ វុទ្ធា ផ្ទុះការគាំទ្រខ្លាំងទាំងក្នុងនិងក្រៅប្រទេស។",
+          "caption": "ឆ្នាំ 2022–2024 បទ «ឈូក (Lotus)» និង «បងមកពីលិច (WestSide)» ជាមួយ Vuthea ផ្ទុះខ្លាំងមែនទែន!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "amazed",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "អ្វីដែលរំភើបខ្លាំង គឺបទ ស្តេ ដឹ សេម ដែលថតនៅភ្នំពេញ ដោយអ្នកដឹកនាំបារាំង កីម ឆាភីរ៉ុង រួមជាមួយសិស្សអង្គការ ភី អេស អ៊ី ផងដែរ!",
+          "caption": "ពិសេសបទ Stay The Same ថតនៅភ្នំពេញ ដោយអ្នកដឹកនាំបារាំង Kim Chapiron និងប្អូនៗ NGO PSE!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "proud",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "បទនេះមិនត្រឹមតែពីរោះទេ ថែមទាំងបង្ហាញពីការចងចាំឫសគល់ មិនភ្លេចកន្លែងដែលខ្លួនចាប់ផ្តើមឡើយ។",
+          "caption": "Stay The Same បង្ហាញសារដ៏ជ្រាលជ្រៅ អំពីការមិនភ្លេចឫសគល់ និងភាពរាបសារបស់ RuthKo។"
+        }
+      ]
+    },
+    {
+      "id": "04_era_coach",
+      "type": "chapter",
+      "era_index": 4,
+      "year_range": "2024",
+      "bgm_mood": "hiphop_story",
+      "section_label": "CHAPTER 4/5 • 2024",
+      "chapter_title": "ជំពូក ៤: Coach RuthKo និងជំនាន់ថ្មី (2024)",
+      "era_label": "CHAPTER 4/5  •  2024",
+      "title_en": "Coach RuthKo Era",
+      "title_km": "គ្រូបង្វឹកលើឆាក The Rapper Cambodia & Rapper Fighter",
+      "key_track": "4 MY G • Rapper Fighter Coach",
+      "milestone": "បណ្តុះបណ្តាលសិល្បកររ៉េបវ័យក្មេងដោយបេះដូងពិត",
+      "monogram": "24",
+      "card_bg": "assets/background/img035.jpg",
+      "accent_rgb": [244, 180, 48],
+      "stats": [94, 97, 96],
+      "is_tribute": false,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "excited",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "ក្នុងឆ្នាំ ពីរពាន់ម្ភៃបួន ទស្សនិកជនកាន់តែស្រឡាញ់គាត់ថែមទៀត ក្នុងតួនាទីជា កូជ លើកម្មវិធី ដឹ រ៉េបភើ ខេមបូឌា និង រ៉េបភើ ហ្វាយធើ!",
+          "caption": "ឆ្នាំ 2024 RuthKo កាន់តួនាទីជា Coach លើ The Rapper Cambodia និង Rapper Fighter!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "impressed",
+          "emotion": "normal",
+          "react_emotion": "happy",
+          "text": "លើឆាក ពី អ៊ិន អ៊ិន, គាត់មិនត្រឹមជាអ្នកវាយតម្លៃទេ ប៉ុន្តែជាគ្រូបង្វឹកដែលយកចិត្តទុកដាក់ និងជំរុញកម្លាំងចិត្តកូនក្រុមដូចបងប្អូន!",
+          "caption": "គាត់ផ្តល់ទាំងបច្ចេកទេស ទាំងកម្លាំងចិត្តដល់កូនក្រុម ដូចគ្រួសារតែមួយ។"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "normal",
+          "text": "បទ ហ្វ័រ ម៉ាយ ជី និងការសម្តែងជាមួយក្រុម រ៉េបភើ ហ្វាយធើ បានបង្ហាញទាំងភ្លើងទឹកចិត្ត និងក្តីស្រឡាញ់ចំពោះសិល្បៈហ៊ីបហបខ្មែរ។",
+          "caption": "បទ 4 MY G និងឆាក Rapper Fighter បង្ហាញពីទឹកចិត្តស្មោះរបស់ Coach RuthKo ចំពោះជំនាន់ថ្មី!"
+        }
+      ]
+    },
+    {
+      "id": "05_era_legacy",
+      "type": "chapter",
+      "era_index": 5,
+      "year_range": "2025",
+      "bgm_mood": "tribute",
+      "section_label": "CHAPTER 5/5 • IN MEMORIAM",
+      "chapter_title": "ជំពូក ៥: កេរ្តិ៍ដំណែលអមតៈ (6 មករា 2025)",
+      "era_label": "IN LOVING MEMORY  •  JAN 6, 2025",
+      "title_en": "Eternal Legacy",
+      "title_km": "អាយុ ២៥ ឆ្នាំ — សំឡេងដែលនៅតែរស់ក្នុងបេះដូង",
+      "key_track": "6 Jan 2025 • Phnom Penh • Forever Remembered",
+      "milestone": "ការគោរពពី KlapYaHandz, សិល្បករ និងស្ថានទូតបារាំង",
+      "monogram": "RK",
+      "card_bg": "assets/background/img024.jpg",
+      "accent_rgb": [255, 206, 78],
+      "stats": [98, 99, 100],
+      "is_tribute": true,
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "sad",
+          "emotion": "sad",
+          "react_emotion": "sad",
+          "text": "ថ្ងៃទី ប្រាំមួយ ខែមករា ឆ្នាំ ពីរពាន់ម្ភៃប្រាំ គឺជាដំណឹងដ៏ក្រៀមក្រំបំផុត ពេល រូតកូ បានលាចាកលោកក្នុងវ័យ ម្ភៃប្រាំ ឆ្នាំ នៅភ្នំពេញ។",
+          "caption": "ថ្ងៃទី 6 មករា 2025 សិល្បៈខ្មែរបានបាត់បង់ RuthKo ក្នុងវ័យ 25 ឆ្នាំ ធ្វើឱ្យគ្រប់គ្នាសោកស្តាយជាពន់ពេក។"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "emotional",
+          "emotion": "sad",
+          "react_emotion": "sad",
+          "text": "ពីគ្រួសារ ខ្លាប់យ៉ាហ៊ែន មិត្តសិល្បករ កូនក្រុម រហូតដល់ស្ថានទូតបារាំងប្រចាំកម្ពុជា សុទ្ធតែបានសម្តែងការសោកស្តាយ និងគោរពវិញ្ញាណក្ខន្ធគាត់។",
+          "caption": "គ្រួសារ KlapYaHandz មិត្តសិល្បករ និងស្ថានទូតបារាំង សុទ្ធតែរំលែកទុក្ខ និងគោរពការលះបង់របស់គាត់។"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "gentle",
+          "emotion": "normal",
+          "react_emotion": "normal",
+          "text": "ទោះរូបកាយគាត់ឃ្លាតឆ្ងាយ ប៉ុន្តែស្នាដៃ ចម្រៀង និងទឹកចិត្ត កូជ រូតកូ នឹងស្ថិតនៅក្នុងបេះដូងហ៊ីបហបខ្មែរជារៀងរហូត។",
+          "caption": "ស្នាដៃ សំឡេង និងទឹកចិត្តរបស់ Coach RuthKo នឹងនៅជាមួយហ៊ីបហបខ្មែរជារៀងរហូត។"
+        }
+      ]
+    },
+    {
+      "id": "06_outro",
+      "type": "outro",
+      "bgm_mood": "byebye",
+      "section_label": "404 OUTRO",
+      "chapter_title": "លាគ្នា និង Comment រំលឹកគុណតម្លៃសិល្បករ",
+      "accent_rgb": [255, 168, 56],
+      "lead_pad": 0.40,
+      "tail_pad": 2.80,
+      "subscribe_overlay": {
+        "video": "assets/socail-medais/subscribe_green_screen.mp4",
+        "at_turn_idx": 0,
+        "offset_sec": 0.35,
+        "cta_text": "LIKE  •  COMMENT  •  SUBSCRIBE 404!",
+        "sfx_hits": [
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 0.65, "max_dur": 0.45, "gain": 0.55 },
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.65, "max_dur": 0.45, "gain": 0.55 },
+          { "file": "assets/sound_meme/whatsapp-notification.mp3", "at_sec": 2.65, "max_dur": 0.90, "gain": 0.52 }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "byebye",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "កុំភ្លេចចុច ឡៃ ស៊ែរ និង សាប់ស្ក្រែប ឆានែល បួនសូន្យបួន ហើយ ខំមិន រំលឹកបទ រូតកូ ដែលអ្នកស្រឡាញ់បំផុត និងប្រវត្តិសិល្បករណាទៀត!",
+          "caption": "កុំភ្លេច Like, Share, Subscribe 404 Channel និង Comment បទ RuthKo ដែលអ្នកស្រឡាញ់ជាងគេ!"
+        },
+        {
+          "speaker": "both",
+          "tune": "byebye",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "បាយៗ! ជួបគ្នាវីដេអូក្រោយ!",
+          "caption": "បាយៗ! ជួបគ្នាភាគក្រោយ!"
+        }
+      ]
+    }
+  ]
+}
