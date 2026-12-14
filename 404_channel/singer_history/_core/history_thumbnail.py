@@ -181,8 +181,9 @@ def generate_history_thumbnails(ep_dir: Path) -> Dict[str, Path]:
     bn_im = _render_outlined_text_pil(top_banner, 30, fill=(255, 148, 36, 255), outline_px=5, outline_rgba=(255, 255, 255, 255))
     yt.alpha_composite(bn_im, (split_x + (rw - bn_im.width) // 2, 24))
 
-    subj_im = _render_outlined_text_pil(subject_en, 96, fill=(255, 212, 55, 255), outline_px=8, outline_rgba=(20, 20, 28, 255))
-    yt.alpha_composite(subj_im, (split_x + 36, 86))
+    subj_sz = 82 if len(subject_en) >= 8 else 96
+    subj_im = _render_outlined_text_pil(subject_en, subj_sz, fill=(255, 212, 55, 255), outline_px=8, outline_rgba=(20, 20, 28, 255))
+    yt.alpha_composite(subj_im, (split_x + 36, 92))
 
     yr_im = _render_outlined_text_pil(lifespan_en, 44, fill=(255, 255, 255, 255), outline_px=6, outline_rgba=(18, 22, 32, 255))
     yt.alpha_composite(yr_im, (split_x + 42, 200))

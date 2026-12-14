@@ -1,0 +1,369 @@
+{
+  "episode_id": "ep02_mc_lisha_history",
+  "series": "singer_history",
+  "title": "ប្រវត្តិពិត MC LISHA (Jessica Srin) — រាជិនីរ៉េបស្រីដំបូងគេនៅកម្ពុជា & កេរ្តិ៍ដំណែលអមតៈ!",
+  "artist_name": "MC Lisha (Jessica Srin)",
+  "track_display": "ប្រវត្តិពិត MC Lisha (Jessica Srin) — Cambodia's First Female Rapper",
+  "aspect_ratio": "4:5",
+  "resolution": [1080, 1350],
+  "fps": 30,
+  "background_image": "assets/background/img034.jpg",
+  "cover_bg": "assets/background/img022.jpg",
+  "cover_artist_en": "MC LISHA",
+  "cover_sub_en": "CAMBODIA'S FIRST FEMALE RAPPER  •  QUEEN OF KHMER HIP-HOP",
+  "cover_khmer_title": "ប្រវត្តិសិល្បការិនី៖ អឹមស៊ី លីសា (MC Lisha)",
+  "cover_timeline_strip": "2002 Radio  >  2007 KYH  >  2011 Queen  >  2025 SOS  >  2026 Legacy",
+  "cover_monogram": "ML",
+  "thumb_bg_left": "assets/background/img022.jpg",
+  "thumb_bg_right": "assets/background/img035.jpg",
+  "thumb_bg_reel": "assets/background/img023.jpg",
+  "thumb_artist_line": "404 SINGER HISTORY",
+  "thumb_lifespan_en": "QUEEN OF RAP",
+  "thumb_hook_km": "រឿងរ៉ាវពិត MC LISHA — រ៉េបស្រីដំបូងគេនៅកម្ពុជា!",
+  "voice_samples": {
+    "reaksa": "assets/voices/reactions/reaksa404.wav",
+    "sitha": "assets/voices/reactions/sitha404.wav"
+  },
+  "metadata": {
+    "title_options": [
+      "ប្រវត្តិពិត MC Lisha (Jessica Srin) — តារារ៉េបស្រីដំបូងគេនៅកម្ពុជា ពីវិទ្យុឆ្នាំ ២០០២ ដល់កេរ្តិ៍ដំណែលអមតៈ | 404 History",
+      "ដំណើរជីវិត MC Lisha — រាជិនីហ៊ីបហបខ្មែរ, KlapYaHandz, Woman, Speak Out Sisters | 404 Channel",
+      "MC LISHA (Jessica Srin) — ស្ត្រីអ្នកបើកផ្លូវឱ្យហ៊ីបហបខ្មែរ ដែលមិនអាចបំភ្លេចបាន! | 404 Singer History"
+    ],
+    "description_intro": "ក្នុងភាគទី ២ នៃកម្មវិធី 404 Singer History, រក្សា (Alex) និង ស៊ីថា សូមនាំទស្សនិកជនមកស្វែងយល់ពីដំណើរជីវិត និងការតស៊ូដ៏អស្ចារ្យរបស់ Jessica Srin ហៅ MC Lisha (អឹមស៊ី លីសា) — តារារ៉េបស្រីដំបូងគេបង្អស់នៅកម្ពុជា និងជាស្ថាបនិកម្នាក់នៃសិល្បៈហ៊ីបហបខ្មែរ។",
+    "cta_line": "តើបទចម្រៀង ឬក្តីស្រឡាញ់ណាមួយរបស់ MC Lisha ដែលអ្នកចងចាំជាងគេ? Comment ខាងក្រោមដើម្បីគោរពរំលឹកដល់គាត់ទាំងអស់គ្នា!",
+    "hashtags": [
+      "#MCLisha",
+      "#JessicaSrin",
+      "#404Channel",
+      "#SingerHistory",
+      "#KhmerHipHop",
+      "#KlapYaHandz",
+      "#QueenOfKhmerHipHop",
+      "#Universe404"
+    ],
+    "tags": [
+      "MC Lisha",
+      "Jessica Srin",
+      "MC Lisha history",
+      "ប្រវត្តិ MC Lisha",
+      "Cambodia first female rapper",
+      "Queen of Cambodian Hip Hop",
+      "KlapYaHandz",
+      "DJ Sope",
+      "Woman MC Lisha",
+      "Lot Doch Besdong",
+      "Sweet Words Lisha",
+      "Speak Out Sisters",
+      "404 Channel",
+      "Reaksa Sitha",
+      "Khmer Hip Hop Documentary"
+    ]
+  },
+  "segments": [
+    {
+      "id": "00_intro",
+      "type": "intro",
+      "bgm_mood": "greeting",
+      "section_label": "404 HISTORY INTRO",
+      "chapter_title": "សេចក្តីផ្តើម — 404 Singer History: MC Lisha",
+      "accent_rgb": [255, 138, 61],
+      "lead_pad": 0.35,
+      "tail_pad": 0.45,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "greeting",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "សួស្តីអ្នកទាំងអស់គ្នា ស្វាគមន៍មកកាន់ឆានែល បួនសូន្យបួន ស៊ីងហ្គើ ហ៊ីស្តូរី ភាគទីពីរ! ខ្ញុំឈ្មោះ រក្សា អេឡិច!",
+          "caption": "សួស្តីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់ 404 Singer History ភាគទី ២ — ខ្ញុំ រក្សា (Alex)!",
+          "sfx": { "file": "assets/sound_meme/bone-crack.mp3", "at_end": false, "offset_sec": -0.15, "max_dur": 0.9, "gain": 0.34 }
+        },
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "normal",
+          "react_emotion": "normal",
+          "text": "ហើយខ្ញុំ ស៊ីថា! ថ្ងៃនេះយើងមកមើលប្រវត្តិពិតរបស់ ជេស៊ីកា ស្រ៊ីន ហៅ អឹមស៊ី លីសា ដែលត្រូវបានគេលើកតម្កើងជា តារារ៉េបស្រីដំបូងគេនៅកម្ពុជា!",
+          "caption": "ហើយខ្ញុំ ស៊ីថា! ថ្ងៃនេះយើងមកមើលប្រវត្តិពិតរបស់ Jessica Srin ហៅ MC Lisha — តារារ៉េបស្រីដំបូងគេនៅកម្ពុជា!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "normal",
+          "text": "មុននឹងហ៊ីបហបខ្មែររីកដុះដាលដូចសព្វថ្ងៃ គាត់គឺជាស្ត្រីម្នាក់ដែលហ៊ានបំបែកគំនាប ហើយឡើងកាន់ម៉ៃរ៉េបតាំងពីដើមទសវត្សរ៍ ពីរពាន់! តោះចាប់ផ្តើម!",
+          "caption": "គាត់ជាស្ត្រីអ្នកបើកផ្លូវ ហ៊ានកាន់ម៉ៃរ៉េបតាំងពីដើមទសវត្សរ៍ 2000! តោះចាប់ផ្តើមពីជំពូកទី ១!"
+        }
+      ]
+    },
+    {
+      "id": "01_era_roots",
+      "type": "chapter",
+      "era_index": 1,
+      "year_range": "2002-2006",
+      "bgm_mood": "nostalgic",
+      "section_label": "CHAPTER 1/5 • 2002-2006",
+      "chapter_title": "ជំពូក ១: ក្មេងស្រីភ្នំពេញ របាំខ្មែរ និងវិទ្យុហ៊ីបហប (2002–2006)",
+      "era_label": "CHAPTER 1/5  •  2002 - 2006",
+      "title_en": "Phnom Penh Radio Roots",
+      "title_km": "ជេស៊ីកា ស្រ៊ីន — របាំបុរាណ ទៅវិទ្យុហ៊ីបហបជាមួយ DJ Sope",
+      "key_track": "2002 Radio Show • Phnom Penh Bad Boyz",
+      "milestone": "ពីសាលារបាំបុរាណខ្មែរ ដល់ឆាក Underground ដំបូងគេ",
+      "monogram": "02",
+      "card_bg": "assets/background/img022.jpg",
+      "accent_rgb": [72, 188, 224],
+      "stats": [94, 86, 92],
+      "is_tribute": false,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/click.mp3", "at_sec": 0.15, "max_dur": 0.45, "gain": 0.32 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "normal",
+          "react_emotion": "normal",
+          "text": "ជេស៊ីកា ស្រ៊ីន ធំដឹងក្តីនៅទីក្រុងភ្នំពេញ ក្នុងគ្រួសារដែលជួបការលំបាកខ្វះខាត ហើយធ្លាប់រៀនជំនាញរបាំប្រពៃណីខ្មែរនៅសាកលវិទ្យាល័យផងដែរ។",
+          "caption": "Jessica Srin ធំដឹងក្តីនៅភ្នំពេញក្នុងជីវភាពតស៊ូ ហើយធ្លាប់សិក្សារបាំប្រពៃណីខ្មែរនៅសាកលវិទ្យាល័យ។"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "impressed",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "ប៉ុន្តែជោគវាសនាបាននាំគាត់ទៅជួប ឌីជេ សូប! នៅឆ្នាំ ពីរពាន់ពីរ គាត់ចាប់ផ្តើមរៀបចំកម្មវិធីវិទ្យុ បង្រៀន និងនាំហ៊ីបហបចូលត្រចៀកអ្នកស្តាប់នៅភ្នំពេញ!",
+          "caption": "ឆ្នាំ 2002 គាត់សហការជាមួយ DJ Sope រៀបចំកម្មវិធីវិទ្យុ និងណែនាំភ្លេង Hip-Hop នៅកម្ពុជា!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ក្រោយមក គាត់ក៏ចូលរួមសម្តែងជាមួយក្រុម ភ្នំពេញ ប៊ែត ប៊យ ដែលជាក្រុមរ៉េបជំនាន់ដំបូងបំផុតលើឆាករាត្រីនៅទីក្រុងភ្នំពេញ!",
+          "caption": "គាត់បានចូលរួមសម្តែងជាមួយក្រុម Phnom Penh Bad Boyz លើឆាក Underground ជំនាន់ដំបូងនៅភ្នំពេញ!"
+        }
+      ]
+    },
+    {
+      "id": "02_era_kyh",
+      "type": "chapter",
+      "era_index": 2,
+      "year_range": "2007-2010",
+      "bgm_mood": "uplifting",
+      "section_label": "CHAPTER 2/5 • 2007-2010",
+      "chapter_title": "ជំពូក ២: KlapYaHandz និងរាជិនី Flow រហ័ស (2007–2010)",
+      "era_label": "CHAPTER 2/5  •  2007 - 2010",
+      "title_en": "KlapYaHandz Pioneer",
+      "title_km": "ចូល KlapYaHandz ឆ្នាំ ២០០៧ — បទល្បី លោតដូចបេះដូង",
+      "key_track": "Sweet Words • លោតដូចបេះដូង • Kingdom Of Wonder",
+      "milestone": "តារារ៉េបស្រីស្នូលជាមួយ Khmer Kid និង Pou Khlaing",
+      "monogram": "07",
+      "card_bg": "assets/background/img034.jpg",
+      "accent_rgb": [255, 134, 48],
+      "stats": [92, 94, 95],
+      "is_tribute": false,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "excited",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "ឆ្នាំ ពីរពាន់ប្រាំពីរ អឹមស៊ី លីសា បានចូលរួមជាផ្លូវការជាមួយផលិតកម្ម ខ្លាប់យ៉ាហ៊ែន ដែលបង្កើតឡើងដោយលោក សុខ វិសាល!",
+          "caption": "ឆ្នាំ 2007 MC Lisha ចូលរួមជាផ្លូវការជាមួយ KlapYaHandz ក្លាយជាតារារ៉េបស្រីស្នូលក្នុងក្រុម!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "គាត់បង្កើតស្តាយល៍រ៉េបលឿន មុតស្រួច ទាំងភាសាខ្មែរ អង់គ្លេស និងភាសាជនជាតិដើមចារ៉ាយ ក្នុងបទ លោតដូចបេះដូង និង ស្វីត វើត!",
+          "caption": "Flow ដ៏លឿននិងមុតស្រួចទាំងខ្មែរ-អង់គ្លេស-ចារ៉ាយ លេចធ្លោក្នុងបទ «លោតដូចបេះដូង» និង «Sweet Words»!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "impressed",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "ជាពិសេសបទ ឃីងដឹម អូហ្វ វ៉ាន់ដឺ ជាមួយ ពូឃ្លាំង និង អល ស្តារ ជាមួយ ខ្មែរឃីដ បានធ្វើឱ្យនាមគាត់ក្លាយជារាជិនីរ៉េបខ្មែរ!",
+          "caption": "«Kingdom Of Wonder» (w/ ពូឃ្លាំង) និង «All Stars» (w/ Khmer Kid) បញ្ជាក់ឋានៈ Queen of Khmer Hip-Hop!"
+        }
+      ]
+    },
+    {
+      "id": "03_era_queen",
+      "type": "chapter",
+      "era_index": 3,
+      "year_range": "2011-2017",
+      "bgm_mood": "hiphop_story",
+      "section_label": "CHAPTER 3/5 • 2011-2017",
+      "chapter_title": "ជំពូក ៣: សំឡេងស្ត្រី និងឆាកអន្តរជាតិ (2011–2017)",
+      "era_label": "CHAPTER 3/5  •  2011 - 2017",
+      "title_en": "Voice For Khmer Women",
+      "title_km": "បទ Woman & ឆាកអន្តរជាតិ — ភាពក្លាហានបំបែកគំនាប",
+      "key_track": "Woman • They Forget About Us • Sweden TV",
+      "milestone": "លើកកម្ពស់សិទ្ធិស្ត្រី និងបញ្ចូលភ្លេងចាប៉ីអាយ៉ៃក្នុងរ៉េប",
+      "monogram": "12",
+      "card_bg": "assets/background/img023.jpg",
+      "accent_rgb": [255, 90, 31],
+      "stats": [96, 95, 96],
+      "is_tribute": false,
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "normal",
+          "react_emotion": "normal",
+          "text": "ក្នុងសម័យដែលស្ត្រីមិនសូវហ៊ានច្រៀងរ៉េប លីសា បានប្រើបទ វូមែន និង ដេ ហ្វ័រហ្គេត អាបៅត៍ អាស់ ដើម្បីនិយាយពីការពិតក្នុងសង្គម និងភាពរឹងមាំរបស់ស្ត្រី!",
+          "caption": "តាមរយៈបទ «Woman» និង «They Forget About Us», Lisha បំផុសភាពក្លាហានឱ្យស្ត្រីខ្មែរ!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "amazed",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "គាត់ថែមទាំងលាយភ្លេងបុរាណ អាយ៉ៃ និងចាប៉ី ចូលក្នុងរ៉េបជាមួយ ដឹ ខេមបូឌៀន ស្ពេស ប្រូជែក និងចេញទូរទស្សន៍ប្រទេសស៊ុយអែតទៀតផង!",
+          "caption": "គាត់បញ្ចូលទំនុកចាប៉ី-អាយ៉ៃជាមួយ Cambodia Space Project ហើយសម្តែងលើឆាក TV ស៊ុយអែតទៀតផង!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "proud",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ពាក្យពេចន៍ដ៏ស្មោះត្រង់អំពីជីវិតអ្នកតស៊ូ បានធ្វើឱ្យទស្សនិកជនជាតិ និងអន្តរជាតិកោតសរសើរគាត់ខ្លាំងណាស់។",
+          "caption": "ទំនុកច្រៀងស្មោះត្រង់ពីជីវិតតស៊ូ បានធ្វើឱ្យទស្សនិកជនជាតិ និងអន្តរជាតិគោរពស្រឡាញ់គាត់។"
+        }
+      ]
+    },
+    {
+      "id": "04_era_voice",
+      "type": "chapter",
+      "era_index": 4,
+      "year_range": "2018-2025",
+      "bgm_mood": "hiphop_story",
+      "section_label": "CHAPTER 4/5 • 2018-2025",
+      "chapter_title": "ជំពូក ៤: ជីវិតពិត DIY & បទ Speak Out, Sisters (2018–2025)",
+      "era_label": "CHAPTER 4/5  •  2018 - 2025",
+      "title_en": "DIY Hustle & Final Song",
+      "title_km": "តស៊ូចិញ្ចឹមគ្រួសារ និងបទចុងក្រោយ Speak Out, Sisters",
+      "key_track": "Speak Out, Sisters (2025 SOS Campaign)",
+      "milestone": "សម្តែងនៅ Meta House & ជំរុញស្ត្រីឱ្យហ៊ាននិយាយការពិត",
+      "monogram": "25",
+      "card_bg": "assets/background/img035.jpg",
+      "accent_rgb": [244, 180, 48],
+      "stats": [95, 93, 97],
+      "is_tribute": false,
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "normal",
+          "react_emotion": "normal",
+          "text": "ក្រៅពីឆាកតន្ត្រី លីសា មិនដែលភ្លេចការតស៊ូឡើយ! គាត់ធ្វើការគ្រប់យ៉ាង ទាំងការកែសម្រួលអត្ថបទ និងលក់អាហារ ម៉ិកស៊ិកូ ដើម្បីចិញ្ចឹមគ្រួសារ។",
+          "caption": "ក្រៅឆាក គាត់តស៊ូធ្វើការកែអត្ថបទ និងលក់អាហារ Mexican ដោយខ្លួនឯងដើម្បីចិញ្ចឹមគ្រួសារ!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "impressed",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "គាត់នៅតែសម្តែងតាមឆាកសិល្បៈ ដូចជា មេតា ហោស៍ ភ្នំពេញ និងប្រើសិល្បៈដើម្បីជួយសង្គមជានិច្ច!",
+          "caption": "គាត់នៅតែបន្តសម្តែងនៅ Meta House ភ្នំពេញ និងប្រើតន្ត្រីជាសំឡេងការពារសង្គមជានិច្ច។"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "normal",
+          "text": "ក្នុងឆ្នាំ ពីរពាន់ម្ភៃប្រាំ គាត់បានថតបទចុងក្រោយមានឈ្មោះថា ស្ពីក អៅត៍ ស៊ីស្ទើ ដើម្បីលើកទឹកចិត្តស្ត្រីឱ្យហ៊ានប្រឆាំងអំពើហិង្សា!",
+          "caption": "ឆ្នាំ 2025 គាត់ថតបទចុងក្រោយ «Speak Out, Sisters» (SOS) ជំរុញស្ត្រីឱ្យហ៊ានប្រឆាំងអំពើហិង្សា!"
+        }
+      ]
+    },
+    {
+      "id": "05_era_legacy",
+      "type": "chapter",
+      "era_index": 5,
+      "year_range": "2026",
+      "bgm_mood": "tribute",
+      "section_label": "CHAPTER 5/5 • IN MEMORIAM",
+      "chapter_title": "ជំពូក ៥: កេរ្តិ៍ដំណែលរាជិនីរ៉េបខ្មែរ (5 កុម្ភៈ 2026)",
+      "era_label": "IN LOVING MEMORY  •  FEB 5, 2026",
+      "title_en": "Eternal Queen Of Hip-Hop",
+      "title_km": "លាចាកលោកដោយកិត្តិយស — អ្នកបើកផ្លូវឱ្យហ៊ីបហបខ្មែរ",
+      "key_track": "July 2025 Illness • Passed Away 5 Feb 2026",
+      "milestone": "ការគោរពពី KlapYaHandz, សិល្បករ និងមហាជនទូទាំងប្រទេស",
+      "monogram": "ML",
+      "card_bg": "assets/background/img024.jpg",
+      "accent_rgb": [255, 206, 78],
+      "stats": [99, 98, 100],
+      "is_tribute": true,
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "sad",
+          "emotion": "sad",
+          "react_emotion": "sad",
+          "text": "ចាប់ពីខែកក្កដា ឆ្នាំ ពីរពាន់ម្ភៃប្រាំ គាត់បានតស៊ូព្យាបាលជំងឺរបេងសួត ដោយមានសិល្បករ និងមហាជនរួមគ្នារៃអង្គាសជួយឧបត្ថម្ភគាត់យ៉ាងកក់ក្តៅ។",
+          "caption": "ចាប់ពីកក្កដា 2025 គាត់តស៊ូព្យាបាលជំងឺរបេងសួត ដោយមានមិត្តសិល្បករ និងមហាជនជួយរៃអង្គាសជំនួយ។"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "emotional",
+          "emotion": "sad",
+          "react_emotion": "sad",
+          "text": "ប៉ុន្តែនៅថ្ងៃទី ប្រាំ ខែកុម្ភៈ ឆ្នាំ ពីរពាន់ម្ភៃប្រាំមួយ អឹមស៊ី លីសា បានលាចាកលោកយ៉ាងស្ងប់ស្ងាត់ បន្សល់ទុកការសោកស្តាយពេញពិភពតន្ត្រីខ្មែរ។",
+          "caption": "ថ្ងៃទី 5 កុម្ភៈ 2026 MC Lisha បានលាចាកលោកយ៉ាងស្ងប់ស្ងាត់ ធ្វើឱ្យវិស័យហ៊ីបហបខ្មែរសោកស្តាយជាពន់ពេក។"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "gentle",
+          "emotion": "normal",
+          "react_emotion": "normal",
+          "text": "កេរ្តិ៍ដំណែលរបស់ ជេស៊ីកា ស្រ៊ីន ក្នុងនាមជាតារារ៉េបស្រីដំបូងគេនៅកម្ពុជា នឹងជាកម្លាំងចិត្តដល់យុវជន និងស្ត្រីជំនាន់ក្រោយជារៀងរហូត។",
+          "caption": "នាម MC Lisha ក្នុងនាមរាជិនីរ៉េបស្រីដំបូងគេនៅកម្ពុជា នឹងស្ថិតនៅជាអមតៈជារៀងរហូត។"
+        }
+      ]
+    },
+    {
+      "id": "06_outro",
+      "type": "outro",
+      "bgm_mood": "byebye",
+      "section_label": "404 OUTRO",
+      "chapter_title": "លាគ្នា និង Comment គោរពកេរ្តិ៍ដំណែល MC Lisha",
+      "accent_rgb": [255, 138, 61],
+      "lead_pad": 0.40,
+      "tail_pad": 2.80,
+      "subscribe_overlay": {
+        "video": "assets/socail-medais/subscribe_green_screen.mp4",
+        "at_turn_idx": 0,
+        "offset_sec": 0.35,
+        "cta_text": "LIKE  •  COMMENT  •  SUBSCRIBE 404!",
+        "sfx_hits": [
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 0.65, "max_dur": 0.45, "gain": 0.55 },
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.65, "max_dur": 0.45, "gain": 0.55 },
+          { "file": "assets/sound_meme/whatsapp-notification.mp3", "at_sec": 2.65, "max_dur": 0.90, "gain": 0.52 }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "byebye",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "កុំភ្លេចចុច ឡៃ ស៊ែរ និង សាប់ស្ក្រែប ឆានែល បួនសូន្យបួន ហើយ ខំមិន រំលឹកបទ អឹមស៊ី លីសា ដែលអ្នកស្រឡាញ់ ឬប្រវត្តិសិល្បករណាទៀត!",
+          "caption": "កុំភ្លេច Like, Share, Subscribe 404 Channel និង Comment បទ MC Lisha ដែលអ្នកចងចាំជាងគេ!"
+        },
+        {
+          "speaker": "both",
+          "tune": "byebye",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "បាយៗ! ជួបគ្នាវីដេអូក្រោយ!",
+          "caption": "បាយៗ! ជួបគ្នាភាគក្រោយ!"
+        }
+      ]
+    }
+  ]
+}
