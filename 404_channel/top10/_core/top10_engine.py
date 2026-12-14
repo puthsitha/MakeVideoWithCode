@@ -332,59 +332,60 @@ def _render_rank_poster_card(seg: dict, cache_dir: Path) -> Tuple[Image.Image, I
     f_name = _pil_font(52 if len(artist_en) <= 12 else 44, bold=True)
     d.text((34, 118), artist_en, font=f_name, fill=(255, 255, 255, 255))
 
-    # Khmer Subtitle
+    # Khmer Subtitle (prevent overlap with chips below via dynamic chip_y)
     artist_km = str(seg.get("artist_km", ""))
+    chip_y = 234
     if artist_km:
         km_im = render_khmer_flex(
             artist_km,
             cache_dir,
-            f"poster_km_{sid}_v3",
-            font_size=28,
-            max_width=525,
+            f"poster_km_{sid}_v5",
+            font_size=21,
+            max_width=532,
             hex_color="FFD43B" if is_champ else "DCE4F5",
             align="left",
             shadow=1,
             font_name="Battambang-Bold",
         )
-        card.alpha_composite(km_im, (34, 184))
+        card.alpha_composite(km_im, (34, 180))
+        chip_y = max(230, 180 + km_im.height + 10)
 
     # Signature Track & Milestone pills (compact left-column fit leaving x>=586 clear for media box)
     sig_track = str(seg.get("signature_track", ""))
     milestone = str(seg.get("milestone", ""))
-    chip_y = 242
     for c_i, chip_txt in enumerate((sig_track, milestone)):
         if not chip_txt:
             continue
         chip_im = render_khmer_flex(
             chip_txt,
             cache_dir,
-            f"poster_chip_{sid}_{c_i}_v3",
-            font_size=18,
-            max_width=502,
+            f"poster_chip_{sid}_{c_i}_v5",
+            font_size=17,
+            max_width=508,
             hex_color="FFFFFF",
             align="left",
             shadow=0,
             font_name="Battambang-Bold",
         )
-        pill_w = min(538, chip_im.width + 32)
-        pill_h = max(40, chip_im.height + 14)
+        pill_w = min(540, chip_im.width + 30)
+        pill_h = max(36, chip_im.height + 12)
         d.rounded_rectangle(
             [34, chip_y, 34 + pill_w, chip_y + pill_h],
-            radius=14,
+            radius=13,
             fill=(16, 20, 30, 224),
             outline=(accent[0], accent[1], accent[2], 185),
             width=2,
         )
-        card.alpha_composite(chip_im, (50, chip_y + (pill_h - chip_im.height) // 2))
-        chip_y += pill_h + 10
+        card.alpha_composite(chip_im, (49, chip_y + (pill_h - chip_im.height) // 2))
+        chip_y += pill_h + 8
 
     # Stat Bars background tracks (animated fill happens per-frame)
     f_stat = _pil_font(18, bold=True)
     stat_labels = ("FLOW", "IMPACT", "LEGACY")
     stats = list(seg.get("stats", [88, 90, 92]))
-    bar_y_base = max(392, chip_y + 10)
+    bar_y_base = min(432, max(388, chip_y + 10))
     for idx, (lbl, val) in enumerate(zip(stat_labels, stats)):
-        ry = bar_y_base + idx * 46
+        ry = bar_y_base + idx * 40
         d.text((34, ry), lbl, font=f_stat, fill=(196, 206, 226, 255))
         d.rounded_rectangle([124, ry + 2, 502, ry + 20], radius=9, fill=(24, 28, 42, 235), outline=(72, 82, 108, 160), width=1)
         d.text((514, ry), f"{int(val)}", font=f_stat, fill=(255, 224, 120, 255) if is_champ else (238, 244, 255, 255))
@@ -610,7 +611,7 @@ def _overlay_animated_poster(
         fill_u = _ease_out_cubic(min(1.0, t_local / 0.90))
         bar_w_max = 374
         for idx, val in enumerate(stats[:3]):
-            ry = bar_y_base + idx * 46
+            ry = bar_y_base + idx * 40
             bw = max(14, int(round(bar_w_max * (float(val) / 100.0) * fill_u)))
             d.rounded_rectangle([126, ry + 4, 126 + bw, ry + 18], radius=7, fill=(accent[0], accent[1], accent[2], 245))
 
