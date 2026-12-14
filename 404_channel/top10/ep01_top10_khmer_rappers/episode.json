@@ -1,0 +1,490 @@
+{
+  "episode_id": "ep01_top10_khmer_rappers",
+  "title": "404 TOP 10 | កំពូលតារារ៉េបខ្មែរទាំង ១០ (Top 10 Khmer Rappers & Hip-Hop Artists)",
+  "track_display": "Top 10 Khmer Rappers / Hip-Hop Artists — 404 Channel Countdown",
+  "background_image": "assets/background/img034.jpg",
+  "cover_bg": "assets/background/img022.jpg",
+  "cover_khmer_title": "តារារ៉េបខ្មែរកំពូលទាំង ១០!",
+  "thumb_bg_left": "assets/background/img022.jpg",
+  "thumb_bg_right": "assets/background/img034.jpg",
+  "thumb_bg_reel": "assets/background/img023.jpg",
+  "thumb_hook_km": "រ៉េបខ្មែរកំពូលទាំង ១០!",
+  "thumb_artist_line": "TOP 10 KHMER RAPPERS",
+  "thumb_mystery_km": "#1 អ្នកណា?",
+  "voice_samples": {
+    "reaksa": "assets/voices/reactions/reaksa404.wav",
+    "sitha": "assets/voices/reactions/sitha404.wav"
+  },
+  "segments": [
+    {
+      "id": "00_intro",
+      "type": "intro",
+      "bgm_mood": "greeting",
+      "section_label": "404 TOP 10 INTRO",
+      "chapter_title": "បើកឆាក & លក្ខខណ្ឌដាក់ចំណាត់ថ្នាក់ Top 10",
+      "accent_rgb": [255, 90, 31],
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bone-crack.mp3", "at_sec": 0.06, "max_dur": 0.80, "gain": 0.42 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "greeting",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "សួស្តីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់កម្មវិធី ថបថេន របស់ឆានែល បួនសូន្យបួន! ខ្ញុំរក្សា ឬ អាឡិច!",
+          "caption": "សួស្តី! ស្វាគមន៍មកកាន់ 404 TOP 10 — ខ្ញុំ រក្សា (Alex)!",
+          "sfx": { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.55, "gain": 0.45 }
+        },
+        {
+          "speaker": "sitha",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "ហើយខ្ញុំស៊ីថា! ថ្ងៃនេះយើងមករាប់ថយក្រោយ កំពូលតារារ៉េប និងសិល្បករហ៊ីបហបខ្មែរទាំងដប់ដួង ដែលជះឥទ្ធិពលខ្លាំងបំផុត! នេះជាចំណាត់ថ្នាក់ផ្ទាល់ខ្លួនរបស់ បួនសូន្យបួន ប៉ុណ្ណោះ តោះចាប់ផ្តើមពីលេខដប់!",
+          "caption": "ខ្ញុំ ស៊ីថា! Top 10 តារារ៉េបខ្មែរមានឥទ្ធិពលខ្លាំងបំផុត (404 Edition) — តោះពី #10!",
+          "sfx": { "file": "assets/sound_meme/vine-boom-meme_cCCpxZG.mp3", "at_end": true, "offset_sec": -0.20, "max_dur": 1.0, "gain": 0.48 }
+        }
+      ]
+    },
+    {
+      "id": "01_rank10_norith",
+      "type": "rank",
+      "rank": 10,
+      "artist_en": "NORITH",
+      "artist_km": "ណូរិទ្ធ • សំឡេងរ៉េបរលូនស្ទីលយុវវ័យ",
+      "monogram": "NR",
+      "era_label": "NEW WAVE PHNOM PENH",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ រ៉េបលាយអរអែនប៊ី & ស្ទីលស្ទូឌីយោទំនើប",
+      "milestone": "🔥 សម្រស់ភ្លេងស្អាត និងល្បឿនពាក្យទាក់ទាញយុវវ័យ",
+      "stats": [84, 80, 78],
+      "card_bg": "assets/background/img035.jpg",
+      "accent_rgb": [34, 184, 207],
+      "section_label": "RANK #10",
+      "chapter_title": "#10 Norith (ណូរិទ្ធ)",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.90, "gain": 0.46 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ចំណាត់ថ្នាក់លេខដប់ បានទៅលើ ណូរិទ្ធ! គាត់លេចធ្លោខ្លាំងជាមួយហ្វ្លូរលូន និងស្ទីលរ៉េបលាយអរអែនប៊ីដ៏ទាក់ទាញ!",
+          "caption": "#10 NORITH (ណូរិទ្ធ) — Flow រលូន ស្ទីល Hip-Hop លាយ R&B ទាក់ទាញ!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "ត្រូវហើយ! ការលេងប៉ារ៉ូលរបស់គាត់ស្តាប់ទៅឡូយ មានរសជាតិទាន់សម័យមែនទែន!",
+          "caption": "ប៉ារ៉ូលរបស់ ណូរិទ្ធ ស្តាប់ទៅឡូយ និងទាន់សម័យខ្លាំង!"
+        }
+      ]
+    },
+    {
+      "id": "02_rank09_songha",
+      "type": "rank",
+      "rank": 9,
+      "artist_en": "SONGHA",
+      "artist_km": "សង្ហា • រសជាតិប៉ារ៉ូលពិត និងអត្ថន័យជ្រៅ",
+      "monogram": "SG",
+      "era_label": "LYRICAL STORYTELLER",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ 2000s (ft. All3rgy & Khat Sokhim)",
+      "milestone": "🏆 ប៉ារ៉ូលច្បាស់ កក់ក្តៅ និងស៊ីជម្រៅគ្រប់បទ",
+      "stats": [86, 83, 80],
+      "card_bg": "assets/background/img024.jpg",
+      "accent_rgb": [255, 138, 42],
+      "section_label": "RANK #9",
+      "chapter_title": "#9 Songha (សង្ហា)",
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "happy",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "លេខប្រាំបួន គឺ សង្ហា! តារារ៉េបដែលពូកែសរសេរប៉ារ៉ូលនិយាយពីជីវិតពិត និងធ្វើឱ្យបទដូច ពីរពាន់ កាន់តែមានព្រលឹង!",
+          "caption": "#9 SONGHA (សង្ហា) — ពូកែសរសេរប៉ារ៉ូលជីវិតពិត និងលេចធ្លោក្នុងបទ 2000s!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "warm",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "សំឡេងគាត់មានទម្ងន់ ហើយស្ពានប៉ារ៉ូលនីមួយនីមួយ ស្តាប់ហើយដក់ជាប់អារម្មណ៍ល្អណាស់!",
+          "caption": "សំឡេង សង្ហា មានទម្ងន់ និងដក់ជាប់អារម្មណ៍អ្នកស្តាប់!"
+        }
+      ]
+    },
+    {
+      "id": "03_rank08_ruthko",
+      "type": "rank",
+      "rank": 8,
+      "artist_en": "RUTHKO",
+      "artist_km": "រូតកូ • ថាមពលរ៉េបបែបថ្មី និងការសម្តែងលើឆាក",
+      "monogram": "RK",
+      "era_label": "KLAPYAHANDZ / TRAP",
+      "signature_track": "🎵 ស្ទីលល្បី៖ Hard Trap & High-Energy Stage Flow",
+      "milestone": "🔥 តារារ៉េបជំនាន់ថ្មីដែលមានទឹកដមរឹងមាំ និងគួរឱ្យចងចាំ",
+      "stats": [88, 85, 84],
+      "card_bg": "assets/background/img023.jpg",
+      "accent_rgb": [235, 68, 88],
+      "section_label": "RANK #8",
+      "chapter_title": "#8 RuthKo (រូតកូ)",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/metal-gear-alert-sound.mp3", "at_sec": 0.12, "max_dur": 0.95, "gain": 0.42 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "ចូលមកដល់លេខប្រាំបី គឺ រូតកូ! ស្តេចថាមពលលើឆាក និងហ្វ្លូរ៉េបដ៏មុតស្រួច ដែលធ្វើឱ្យអ្នកគាំទ្រហ៊ោពេញឆាក!",
+          "caption": "#8 RUTHKO (រូតកូ) — ថាមពលលើឆាកខ្លាំង និង Flow មុតស្រួច!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "proud",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ស្នាដៃរបស់គាត់បានរួមចំណែកបង្កើនពណ៌សម្បុរដល់វិស័យហ៊ីបហបខ្មែរជំនាន់ថ្មីយ៉ាងពិតប្រាកដ!",
+          "caption": "រូតកូ រួមចំណែកធំដល់វិស័យ Hip-Hop ខ្មែរជំនាន់ថ្មី!"
+        }
+      ]
+    },
+    {
+      "id": "04_rank07_tepboprek",
+      "type": "rank",
+      "rank": 7,
+      "artist_en": "TEP BOPREK",
+      "artist_km": "ទេព បូព្រឹក្ស • រាជិនីរ៉េប និងភ្លេងបុរាណ-សម័យ",
+      "monogram": "TB",
+      "era_label": "DIT-WAY  •  FEMALE RAP QUEEN",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ ទិវារាត្រី · វីរៈនារី · រ៉េបលាយប្រពៃណី",
+      "milestone": "👑 រាជិនីហ៊ីបហបនារីខ្មែរដ៏មានថាមពល និងស្ទីលលេចធ្លោ",
+      "stats": [90, 86, 85],
+      "card_bg": "assets/background/img022.jpg",
+      "accent_rgb": [232, 72, 168],
+      "section_label": "RANK #7",
+      "chapter_title": "#7 Tep Boprek (ទេព បូព្រឹក្ស)",
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "លេខប្រាំពីរ មិនអាចខ្វះបានទេ គឺ ទេព បូព្រឹក្ស! រាជិនីហ៊ីបហបនារីដែលមានថាមពលលើឆាកខ្លាំង ស្ទីលរ៉េបដាច់ឆៅ និងច្នៃភ្លេងបុរាណលាយសម័យបានយ៉ាងអស្ចារ្យ!",
+          "caption": "#7 TEP BOPREK (ទេព បូព្រឹក្ស) — រាជិនីរ៉េបនារីខ្មែរ ថាមពលលើឆាកខ្លាំង!",
+          "sfx": { "file": "assets/sound_meme/anime-wow-sound.mp3", "offset_sec": 0.0, "max_dur": 1.6, "gain": 0.42 }
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "proud",
+          "emotion": "happy",
+          "react_emotion": "amazing",
+          "text": "ទាំងរ៉េប ទាំងរាំ និងការសម្តែងដ៏មានទំនុកចិត្ត គាត់បានបើកផ្លូវឱ្យសិល្បការិនីខ្មែរជំនាន់ថ្មីកាន់តែភ្លឺស្វាង!",
+          "caption": "រ៉េប រាំ និងស្ទីលសម្តែងលេចធ្លោ — បំផុសគំនិតសិល្បការិនីជំនាន់ថ្មី!"
+        }
+      ]
+    },
+    {
+      "id": "05_rank06_kmengkhmer",
+      "type": "rank",
+      "rank": 6,
+      "artist_en": "KMENG KHMER",
+      "artist_km": "ក្មេងខ្មែរ • ជើងចាស់នៃរលកអូរីជីណល",
+      "monogram": "KK",
+      "era_label": "ORIGINAL KHMER WAVE",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ បទបែបមិត្តភាព ជីវិត និងភ្លេងអូរីជីណល",
+      "milestone": "🎸 ក្រុមដំបូងដែលនាំរសជាតិរ៉េប-ប៉ុបចូលទីផ្សារធំ",
+      "stats": [87, 91, 92],
+      "card_bg": "assets/background/img034.jpg",
+      "accent_rgb": [56, 178, 255],
+      "section_label": "RANK #6",
+      "chapter_title": "#6 Kmeng Khmer (ក្មេងខ្មែរ)",
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "nostalgic",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "ចំណាត់ថ្នាក់លេខប្រាំមួយ គឺក្រុម ក្មេងខ្មែរ! ឈ្មោះនេះជាផ្នែកមួយនៃការចងចាំយុវវ័យរបស់អ្នកស្តាប់ភ្លេងខ្មែរអូរីជីណល!",
+          "caption": "#6 KMENG KHMER (ក្មេងខ្មែរ) — សសរស្តម្ភនៃរលក Original Song ខ្មែរ!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "warm",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "បទរបស់ពួកគាត់ច្រៀងបណ្តើរ រ៉េបបណ្តើរ ងាយស្រួលស្តាប់ និងចាក់ដោតគ្រប់វ័យ!",
+          "caption": "ស្ទីលរ៉េប-ប៉ុប ងាយស្រួលស្តាប់ និងចាក់ដោតគ្រប់វ័យ!"
+        }
+      ]
+    },
+    {
+      "id": "06_rank05_all3rgy",
+      "type": "rank",
+      "rank": 5,
+      "artist_en": "ALL3RGY",
+      "artist_km": "អាឡឺជី • វីរៈបុរសរ៉េប-អរអែនប៊ី ឆ្លងជំនាន់",
+      "monogram": "AL",
+      "era_label": "CROSS-GEN INNOVATOR",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ 2000s (1.5M+ Views ft. Khat Sokhim)",
+      "milestone": "🔥 ភ្ជាប់រ៉េបទំនើបជាមួយសិល្បៈខ្មែរឆ្នាំ ២០០០ បានយ៉ាងល្អ",
+      "stats": [90, 91, 88],
+      "card_bg": "assets/background/img035.jpg",
+      "accent_rgb": [255, 90, 31],
+      "section_label": "RANK #5",
+      "chapter_title": "#5 All3rgy (អាឡឺជី)",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/cash-register.mp3", "at_sec": 0.10, "max_dur": 0.90, "gain": 0.42 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "laugh",
+          "text": "ចូលមកដល់ថបហ្វាយ លេខប្រាំ គឺ អាឡឺជី! ម្ចាស់បទ ពីរពាន់ ដែលទើបចាប់ដៃគូជាមួយបងស្រី ខាត់ សុឃីម ផ្ទុះជាងមួយចុចប្រាំលានដង!",
+          "caption": "#5 ALL3RGY (អាឡឺជី) — បង្កើតភាពផ្ទុះ 1.5M+ Views ជាមួយបទ 2000s!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "comedy",
+          "emotion": "laugh",
+          "react_emotion": "happy",
+          "text": "ទាំងហ្វ្លូរ៉េប រូបភាព និងគំនិតច្នៃប្រឌិត គាត់លេងដល់កំពូលហ្មង ប្រឡងប៉ូលីសក៏ហ៊ានចូលដណ្តឹងដែរ!",
+          "caption": "ទាំង Flow ទាំងគំនិត MV ច្នៃប្រឌិតលំដាប់កំពូល!",
+          "sfx": { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.55, "gain": 0.46 }
+        }
+      ]
+    },
+    {
+      "id": "07_rank04_gdevith",
+      "type": "rank",
+      "rank": 4,
+      "artist_en": "G-DEVITH",
+      "artist_km": "ជី ដេវីត • ស្ដេចស្វែក ហ្វេសិន និងការផលិតភ្លេង",
+      "monogram": "GD",
+      "era_label": "DIT-WAY ICON",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ រាំញីកែងជើង · Live Large · DIT-WAY",
+      "milestone": "⚡ ផ្លាស់ប្តូរមុខមាត់ហ៊ីបហប និងស្តង់ដារផលិតកម្មខ្មែរ",
+      "stats": [92, 95, 93],
+      "card_bg": "assets/background/img023.jpg",
+      "accent_rgb": [168, 92, 255],
+      "section_label": "RANK #4",
+      "chapter_title": "#4 G-Devith (ជី ដេវីត)",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/vine-boom-meme_cCCpxZG.mp3", "at_sec": 0.12, "max_dur": 1.0, "gain": 0.50 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "លេខបួន បានទៅលើ ជី ដេវីត! ឈ្មោះដែលកសាងចក្រភព ឌីតវ៉េ ដោយខ្លួនឯង ទាំងរ៉េប ទាំងផលិតភ្លេង និងស្ទីលលេងខ្លួន!",
+          "caption": "#4 G-DEVITH (ជី ដេវីត) — ស្ថាបនិក DIT-WAY ទាំងរ៉េប ភ្លេង និង Fashion!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "excited",
+          "emotion": "cool",
+          "react_emotion": "amazing",
+          "text": "បទរបស់គាត់នីមួយនីមួយ តែងតែបង្កើតនិន្នាការថ្មីទូទាំងប្រទេស និងជាកម្លាំងចិត្តដល់យុវជន!",
+          "caption": "បង្កើត Trend ទូទាំងប្រទេស និងលើកកម្ពស់ស្តង់ដារ Hip-Hop!"
+        }
+      ]
+    },
+    {
+      "id": "08_rank03_vanthan",
+      "type": "rank",
+      "rank": 3,
+      "artist_en": "VANTHAN",
+      "artist_km": "វណ្ណថាន • វីរៈសិល្បកររួមឧបករណ៍បុរាណ & រ៉េប",
+      "monogram": "VT",
+      "era_label": "KHMER HERITAGE RAP",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ One Night With You · ខ្លុយ & កំណាព្យ",
+      "milestone": "🥇 បញ្ចូលឧបករណ៍ភ្លេងបុរាណខ្មែរទៅលើឆាកអន្តរជាតិ",
+      "stats": [94, 94, 93],
+      "card_bg": "assets/background/img024.jpg",
+      "accent_rgb": [255, 198, 48],
+      "section_label": "TOP 3  •  RANK #3",
+      "chapter_title": "#3 Vanthan (វណ្ណថាន)",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/dun-dun-dun-sound.mp3", "at_sec": 0.10, "max_dur": 1.35, "gain": 0.48 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "dramatic",
+          "emotion": "amazing",
+          "react_emotion": "amazing",
+          "text": "ឈានចូលថបស្រី លេខបី គឺ វណ្ណថាន! សិល្បករដែលច្នៃឧបករណ៍ភ្លេងបុរាណខ្មែរ មកបញ្ចូលក្នុងបទរ៉េបដ៏ទាក់ទាញគ្មានគូប្រៀប!",
+          "caption": "#3 VANTHAN (វណ្ណថាន) — បញ្ចូលឧបករណ៍បុរាណខ្មែរជាមួយ Hip-Hop!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "proud",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "រាល់ពេលមើលគាត់សម្តែងផ្ទាល់ ព្រឺរោមហ្មង ព្រោះវាបង្ហាញពីអត្តសញ្ញាណជាតិខ្មែរពិតពិត!",
+          "caption": "សម្តែងផ្ទាល់ព្រឺរោម — លើកតម្កើងអត្តសញ្ញាណភ្លេងបុរាណខ្មែរ!"
+        }
+      ]
+    },
+    {
+      "id": "09_rank02_poukhlaing",
+      "type": "rank",
+      "rank": 2,
+      "artist_en": "POU KHLAING",
+      "artist_km": "ពូឃ្លាំង • បិតាស្ថាបនិករលកហ៊ីបហបខ្មែរ",
+      "monogram": "PK",
+      "era_label": "KLAPYAHANDZ PIONEER",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ រ៉េបជំនាន់ដំបូង & ស្ពានតភ្ជាប់សិល្បករថ្មី",
+      "milestone": "🎖️ គ្រឹះដំបូងបង្អស់នៃវប្បធម៌រ៉េបខ្មែរអូរីជីណល",
+      "stats": [92, 96, 99],
+      "card_bg": "assets/background/img022.jpg",
+      "accent_rgb": [255, 206, 62],
+      "section_label": "TOP 2  •  RANK #2",
+      "chapter_title": "#2 Pou Khlaing (ពូឃ្លាំង)",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.10, "max_dur": 1.0, "gain": 0.50 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "nostalgic",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "លេខពីរ គឺជាការគោរពដឹងគុណដល់បិតាហ៊ីបហបខ្មែរ គឺ ពូឃ្លាំង! បើគ្មានគាត់ និងក្លាប់យ៉ាហ៊ែនស៍ទេ ក៏គ្មានផ្លូវឱ្យជំនាន់ថ្មីដើរស្រួលដូចថ្ងៃនេះដែរ!",
+          "caption": "#2 POU KHLAING (ពូឃ្លាំង) — បិតាស្ថាបនិក Hip-Hop ខ្មែរ & KlapYaHandz!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "proud",
+          "emotion": "happy",
+          "react_emotion": "amazing",
+          "text": "ប្រវត្តិសាស្ត្រភ្លេងខ្មែរ តែងតែចារឈ្មោះ ពូឃ្លាំង ទុកជាគ្រូដើម និងអ្នកបើកទ្វារវប្បធម៌រ៉េប!",
+          "caption": "គ្រូដើម និងអ្នកបើកទ្វារវប្បធម៌ Rap នៅកម្ពុជា!"
+        }
+      ]
+    },
+    {
+      "id": "10_rank01_vannda",
+      "type": "rank",
+      "rank": 1,
+      "artist_en": "VANNDA",
+      "artist_km": "វណ្ណដា • ស្ដេចរ៉េបខ្មែរលើឆាកពិភពលោក",
+      "monogram": "VD",
+      "era_label": "BARAMEY  •  GLOBAL KING",
+      "signature_track": "🎵 ស្នាដៃល្បី៖ Time To Rise (100M+ Views) · Solo · Skull",
+      "milestone": "👑 នាំហ៊ីបហបខ្មែរឡើងឆាកអូឡាំពិកប៉ារីស & ពិភពលោក",
+      "stats": [98, 100, 99],
+      "card_bg": "assets/background/img034.jpg",
+      "accent_rgb": [255, 198, 48],
+      "section_label": "👑 NUMBER #1 CHAMPION",
+      "chapter_title": "#1 VannDa (វណ្ណដា) — Champion",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/oh-my-god.mp3", "at_sec": 0.12, "max_dur": 1.35, "gain": 0.45 },
+        { "file": "assets/sound_meme/children-yaysound.mp3", "at_sec": 0.85, "max_dur": 2.20, "gain": 0.40 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "laugh",
+          "text": "និងចំណាត់ថ្នាក់លេខមួយ គឺជារបស់ វណ្ណដា! ពីបទ ថាមធូរ៉ាយ ជាងមួយរយលានដង រហូតដល់ឆាកពិភពលោក និងអូឡាំពិកប៉ារីស គាត់បានសរសេរប្រវត្តិសាស្ត្រថ្មីឱ្យតន្ត្រីខ្មែរ!",
+          "caption": "👑 #1 VANNDA (វណ្ណដា) — Time To Rise 100M+ Views រហូតដល់ឆាកពិភពលោក!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "proud",
+          "emotion": "amazing",
+          "react_emotion": "amazing",
+          "text": "គ្មានអ្វីប្រកែកបានឡើយ ទាំងបច្ចេកទេសរ៉េប ការនិពន្ធ ទស្សនីយភាព និងមោទនភាពជាតិ គាត់សក្តិសមជាកំពូលតារារ៉េបខ្មែរលេខមួយប្រចាំយុគសម័យ!",
+          "caption": "បច្ចេកទេស ទស្សនីយភាព និងមោទនភាពជាតិ — #1 ប្រចាំយុគសម័យ!"
+        }
+      ]
+    },
+    {
+      "id": "11_outro",
+      "type": "outro",
+      "bgm_mood": "byebye",
+      "section_label": "404 OUTRO",
+      "chapter_title": "សន្និដ្ឋាន & Comment ចំណាត់ថ្នាក់របស់អ្នក",
+      "accent_rgb": [255, 90, 31],
+      "subscribe_overlay": {
+        "at_turn_idx": 0,
+        "offset_sec": 0.45,
+        "video": "assets/socail-medais/subscribe_green_screen.mp4",
+        "sfx_hits": [
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.00, "max_dur": 0.45, "gain": 0.62 },
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.67, "max_dur": 0.45, "gain": 0.66 },
+          { "file": "assets/sound_meme/whatsapp-notification.mp3", "at_sec": 2.33, "max_dur": 0.85, "gain": 0.58 }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "persuasive",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "តើចំណាត់ថ្នាក់ ថបថេន ក្នុងដួងចិត្តរបស់អ្នកទាំងអស់គ្នា មានអ្នកណាខ្លះ? កុំភ្លេចចុច ឡៃ ស៊ែរ សាប់ស្ក្រែប ឆានែល បួនសូន្យបួន ហើយខំមិនប្រាប់ថាចង់ឱ្យយើងធ្វើប្រធានបទអ្វីបន្ទាប់ទៀត!",
+          "caption": "Like, Share & Subscribe 404 Channel! Comment Top 10 របស់អ្នកខាងក្រោមផង!"
+        },
+        {
+          "speaker": "both",
+          "tune": "byebye",
+          "emotion": "laugh",
+          "react_emotion": "laugh",
+          "text": "បាយៗ!",
+          "caption": "បាយៗ! (Goodbye!) — 404 CHANNEL"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title_options": [
+      "404 TOP 10 | កំពូលតារារ៉េបខ្មែរទាំង ១០ (Top 10 Khmer Rappers & Hip-Hop Artists)",
+      "អ្នកណាលេខ ១? Top 10 តារារ៉េបខ្មែរមានឥទ្ធិពលបំផុត [រក្សា Alex & ស៊ីថា]",
+      "VannDa, Pou Khlaing, Vanthan, G-Devith... 404 Top 10 Khmer Hip-Hop Countdown!"
+    ],
+    "description_intro": "🏆 404 Channel Top 10 Special! រក្សា (Alex) និង ស៊ីថា មករាប់ថយក្រោយពីលេខ ១០ ដល់លេខ ១ នៃកំពូលតារារ៉េប និងសិល្បករហ៊ីបហបខ្មែរដែលមានស្ទីល ប៉ារ៉ូល និងឥទ្ធិពលខ្លាំងបំផុតក្នុងវិស័យតន្ត្រីខ្មែរ!",
+    "cta_line": "តើចំណាត់ថ្នាក់ Top 10 Khmer Rappers របស់អ្នកយ៉ាងណាដែរ? ចង់ឱ្យ 404 Channel ធ្វើ Top 10 ប្រធានបទណាបន្ទាប់? Comment ខាងក្រោមផង!",
+    "hashtags": [
+      "#404Channel",
+      "#Universe404",
+      "#Top10KhmerRappers",
+      "#KhmerHipHop",
+      "#VannDa",
+      "#Vanthan",
+      "#GDevith",
+      "#All3rgy",
+      "#PouKhlaing",
+      "#KhmerMusic"
+    ],
+    "tags": [
+      "404 Channel",
+      "Universe 404",
+      "Top 10 Khmer Rappers",
+      "Top 10 Khmer Hip Hop",
+      "Reaksa Alex Sitha",
+      "VannDa",
+      "Pou Khlaing",
+      "Vanthan",
+      "G-Devith",
+      "All3rgy",
+      "Kmeng Khmer",
+      "Tep Boprek",
+      "RuthKo",
+      "Songha",
+      "Norith",
+      "តារារ៉េបខ្មែរ"
+    ]
+  }
+}
