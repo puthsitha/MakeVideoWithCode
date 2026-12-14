@@ -5,7 +5,7 @@ Location: personal/reels/season_3/_core/season3_engine.py
 Resolves workspace paths via ROOT_DIR = Path(__file__).resolve().parents[4]
 so scripts work from ANY working directory (workspace root or episode folder).
 Writes all generated audio stems, caption PNG caches, and final 1080x1920 MP4
-reels inside each episode's local `output/` directory (`personal/reels/season_1/topicN/output/`).
+reels inside each episode's local `output/` directory (`personal/reels/season_3/topicN/output/`).
 """
 
 from __future__ import annotations
@@ -123,12 +123,17 @@ def normalize_segment_rms(wav: np.ndarray, target_dbfs: float = -16.5) -> np.nda
     return out.astype(np.float32)
 
 
-def generate_topic_vo(topic_num: int) -> int:
+def generate_topic_vo(
+    topic_num: int,
+    regen_scene_ids: Sequence[str] | None = None,
+    preloaded_model=None,
+) -> int:
     ep_dir = topic_dir(topic_num)
     out_dir = ep_dir / "output"
     manifest = load_manifest(topic_num)
     scenes = manifest["scenes"]
     total_dur = float(manifest["duration_sec"])
+    regen_set = set(regen_scene_ids) if regen_scene_ids is not None else None
 
     voice_samples: Dict[str, Path] = {k: (ROOT_DIR / v) for k, v in manifest["voice_samples"].items()}
     ref_map = {role: prepare_reference_voice(role, path, out_dir) for role, path in voice_samples.items()}
@@ -139,7 +144,10 @@ def generate_topic_vo(topic_num: int) -> int:
     segments_dir.mkdir(parents=True, exist_ok=True)
 
     use_mlx = is_apple_silicon()
-    if use_mlx:
+    if preloaded_model is not None:
+        model = preloaded_model
+        sr = int(getattr(model, "sample_rate", SR)) if use_mlx else int(getattr(getattr(model, "tts_model", None), "sample_rate", SR))
+    elif use_mlx:
         from mlx_audio.tts.utils import load_model
 
         model_path = ensure_voxcpm2_local(HF_MLX_REPO_ID)
@@ -165,27 +173,35 @@ def generate_topic_vo(topic_num: int) -> int:
         lead_in = float(s.get("vo_lead_in", 0.20))
         slot_s = end_s - start_s
         text = str(s["vo_text"])
+        raw_path = segments_dir / f"{sid}_{role}_raw.wav"
 
-        print(f"[TTS-KM:{role.upper()}] Synthesizing T{topic_num} {sid} ({start_s:.1f}s - {end_s:.1f}s)...")
-        if use_mlx:
-            chunks = [
-                np.asarray(res.audio, dtype=np.float32).flatten()
-                for res in model.generate(text=text, ref_audio=str(ref_wav), cfg_value=2.0, inference_timesteps=10)
-            ]
-            wav = np.concatenate(chunks) if chunks else np.zeros(1, dtype=np.float32)
+        if regen_set is not None and sid not in regen_set and raw_path.exists():
+            wav, file_sr = sf.read(str(raw_path), dtype="float32")
+            wav = np.asarray(wav, dtype=np.float32).flatten()
+            assert file_sr == sr, f"Sample rate mismatch for {raw_path}: {file_sr} != {sr}"
+            print(f"[TTS-CACHE:{role.upper()}] Reusing cached T{topic_num} {sid} ({raw_path.name})")
         else:
-            wav = np.asarray(
-                model.generate(text=text, reference_wav_path=str(ref_wav), cfg_value=2.0, inference_timesteps=10),
-                dtype=np.float32,
-            ).flatten()
+            print(f"[TTS-KM:{role.upper()}] Synthesizing T{topic_num} {sid} ({start_s:.1f}s - {end_s:.1f}s)...")
+            if use_mlx:
+                chunks = [
+                    np.asarray(res.audio, dtype=np.float32).flatten()
+                    for res in model.generate(text=text, ref_audio=str(ref_wav), cfg_value=2.0, inference_timesteps=10)
+                ]
+                wav = np.concatenate(chunks) if chunks else np.zeros(1, dtype=np.float32)
+            else:
+                wav = np.asarray(
+                    model.generate(text=text, reference_wav_path=str(ref_wav), cfg_value=2.0, inference_timesteps=10),
+                    dtype=np.float32,
+                ).flatten()
 
-        nz = np.where(np.abs(wav) > 0.008)[0]
-        if len(nz) > 0:
-            wav = wav[max(0, int(nz[0]) - int(0.04 * sr)) : min(len(wav), int(nz[-1]) + int(0.12 * sr))]
+            nz = np.where(np.abs(wav) > 0.008)[0]
+            if len(nz) > 0:
+                wav = wav[max(0, int(nz[0]) - int(0.04 * sr)) : min(len(wav), int(nz[-1]) + int(0.12 * sr))]
 
-        wav = normalize_segment_rms(wav)
+            wav = normalize_segment_rms(wav)
+            sf.write(str(raw_path), wav, samplerate=sr, subtype="PCM_16")
+
         raw_dur = len(wav) / sr
-        sf.write(str(segments_dir / f"{sid}_{role}_raw.wav"), wav, samplerate=sr, subtype="PCM_16")
 
         is_last = idx == len(scenes) - 1
         tail_pad = 0.85 if is_last else 0.15
@@ -960,10 +976,11 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
     if "financ" in low or "money" in low:
         hashtags = [
             "#ហិរញ្ញវត្ថុផ្ទាល់ខ្លួន",
-            "#អ្នកមានពិតប្រាកដ",
+            "#គ្រប់គ្រងប្រាក់ខែ",
             "#សន្សំលុយ",
             "#គ្រប់គ្រងលុយ",
             "#គំនិតអភិវឌ្ឍខ្លួន",
+            "#BubuDudu",
             "#KhmerReels",
             "#PersonalFinanceKhmer",
             "#FinancialMindset",
@@ -974,12 +991,11 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "ហិរញ្ញវត្ថុផ្ទាល់ខ្លួន",
             "វិធីសន្សំលុយ",
             "គ្រប់គ្រងប្រាក់ខែ",
-            "អ្នកមានពិតប្រាកដ",
-            "សម្បកក្រៅអ្នកមាន",
+            "ផែនការហិរញ្ញវត្ថុ",
             "គំនិតអ្នកមាន",
             "អប់រំហិរញ្ញវត្ថុ",
+            "Bubu and Dudu",
             "Khmer Personal Finance",
-            "Looking Rich vs Being Rich",
             "Khmer Motivation Reels",
             "Cambodia Finance Tips",
         ]
@@ -990,6 +1006,7 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "#ជីវិតគូ",
             "#ការយោគយល់គ្នា",
             "#គំនិតជីវិត",
+            "#BubuDudu",
             "#KhmerReels",
             "#RelationshipAdviceKhmer",
             "#HealthyLove",
@@ -1002,6 +1019,7 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "ស្នេហាពិត",
             "ការយោគយល់គ្នា",
             "ដំណោះស្រាយគូស្នេហ៍",
+            "Bubu and Dudu",
             "Khmer Relationship Advice",
             "Khmer Motivation Reels",
             "Cambodia Life Lessons",
@@ -1013,6 +1031,7 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "#ប្រាក់ខែ",
             "#ជីវិតអ្នកធ្វើការ",
             "#គំនិតជីវិត",
+            "#BubuDudu",
             "#KhmerReels",
             "#KhmerCareer",
             "#WorkSmartCambodia",
@@ -1025,6 +1044,7 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "តម្លើងប្រាក់ខែ",
             "ជីវិតអ្នកធ្វើការ",
             "ការងារនៅកម្ពុជា",
+            "Bubu and Dudu",
             "Khmer Career Advice",
             "Khmer Motivation Reels",
             "Cambodia Workplace Tips",
@@ -1036,6 +1056,7 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "#កតញ្ញូ",
             "#ជីវិតអ្នកធ្វើការ",
             "#គំនិតជីវិត",
+            "#BubuDudu",
             "#KhmerReels",
             "#KhmerFamily",
             "#LifeInCambodia",
@@ -1047,6 +1068,7 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "កូនឆ្ងាយផ្ទះ",
             "ជីវិតអ្នកធ្វើការ",
             "ក្តីស្រឡាញ់គ្រួសារ",
+            "Bubu and Dudu",
             "Khmer Family Story",
             "Khmer Motivation Reels",
             "Cambodia Life Lessons",
@@ -1058,6 +1080,7 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "#លើកទឹកចិត្ត",
             "#ជីវិតប្រចាំថ្ងៃ",
             "#ផ្លាស់ប្តូរខ្លួនឯង",
+            "#BubuDudu",
             "#KhmerReels",
             "#SelfImprovementKhmer",
             "#MindsetCambodia",
@@ -1069,6 +1092,7 @@ def _default_tags_for_category(category: str, title_km: str, title_en: str) -> T
             "គំនិតជីវិត",
             "ការលើកទឹកចិត្ត",
             "ទម្លាប់ល្អ",
+            "Bubu and Dudu",
             "Khmer Self Improvement",
             "Khmer Motivation Reels",
             "Cambodia Mindset",

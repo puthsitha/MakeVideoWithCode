@@ -8,6 +8,7 @@ export const DEFAULT_SETTINGS = {
   scheduledReelCounts: {},
   defaultReelTimeSlots: ['09:00', '14:00', '19:00'],
   timezone: 'Asia/Phnom_Penh',
+  subtitleLocale: 'auto',
   defaultPlaylistName: '',
   defaultShareToStory: false,
   businessSuiteAssetId: '',
