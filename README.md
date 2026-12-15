@@ -66,7 +66,8 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │       │   └── topic6/              # Ep 6: សម្បកក្រៅអ្នកមាន vs អ្នកមានពិតប្រាកដ (Looking vs Being Rich, 1080p)
 │       └── season_2/
 │           ├── SEASON2_PLAN.md      # Season 2 Roadmap (Topics #11–#20)
-│           └── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
+│           ├── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
+│           └── topic12/             # EP 12: Mobile System Design (Dark-Green Chalkboard)
 ├── tech/                            # Niche 2: Mobile Development (Flutter, React Native, iOS, Android)
 │   ├── reels/                       # 9:16 Short-Form Tech Reels (1080×1920)
 │   │   ├── season_1/
@@ -79,7 +80,8 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │       │   └── topic2/ … topic10/   # Season 1 episodes (scripts, engines, episode READMEs)
 │       └── season_2/
 │           ├── SEASON2_PLAN.md      # Season 2 Roadmap (Topics #11–#20)
-│           └── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
+│           ├── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
+│           └── topic12/             # EP 12: Mobile System Design (Dark-Green Chalkboard)
 ├── video-skill-links.txt            # Catalog of visual storytelling & video engine skills
 ├── package.json                     # Node utility scripts
 ├── .env.example                     # Optional API keys for cloud I2V generation
@@ -110,6 +112,7 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 #### Season 2 (`tech/youtube/season_2/`)
 - Full 10-episode production roadmap (**Topics #11–#20**): see [`tech/youtube/season_2/SEASON2_PLAN.md`](tech/youtube/season_2/SEASON2_PLAN.md).
 - **Topic #11 (`topic11/`):** *Production Crash Debugging: Firebase Crashlytics & Sentry* — `vox-style-crime-video-engine` (Crime-Board Forensics), Dual Voices (`aba_male` + `Neay_Kroeun_Pity_male`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:54`, metadata in [`tech/youtube/season_2/topic11/METADATA.md`](tech/youtube/season_2/topic11/METADATA.md)).
+- **Topic #12 (`topic12/`):** *Mobile System Design (Junior → Senior): Caching, Pagination & Offline-First* — `Atharva-Kanherkar/chalkboard` (Classic Dark-Green Chalkboard), Dual Voices (`king_male` + `pu_nouy_male`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`6:00`, metadata in [`tech/youtube/season_2/topic12/METADATA.md`](tech/youtube/season_2/topic12/METADATA.md)).
 
 ---
 
