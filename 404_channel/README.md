@@ -8,6 +8,7 @@
 
 | Folder | Content Focus | Target Format |
 | :--- | :--- | :--- |
+| `branding/` | Unified Master (`Universe 404`) + `reaction`, `singer_history`, `top10` brand assets & guide | `2560×1440` YT banner, `1640×624` FB cover, `1080×1080` logos/avatars, `1920×1080` banners, `150×150` watermarks |
 | `reaction/` | Dual-host Khmer music video reactions featuring **Reaksa (Alex)** & **Sitha** | `1080×1350` (`4:5`, `30fps`, supports both Facebook/IG Reels & YouTube) + `1280×720` YouTube & `1080×1350` 4:5 thumbnails |
 | `singer_history/` | Deep-dive documentaries on iconic singers, rappers, and music eras (Hip-Hop, Pop, R&B, Rock) | `1920×1080` (`16:9`) & `1080×1350` (`4:5`) |
 | `top10/` | Curated Top 10 singers, rappers, albums, and classic era countdowns | `1920×1080` (`16:9`) & `1080×1350` (`4:5`) |
@@ -32,6 +33,10 @@
 ├── README.md
 ├── VOICE_TUNES.md                  # Full reference guide of 37 human voice tunes
 ├── voice_tunes.py                  # Shared voice tune profiles (all topics & series)
+├── branding/
+│   ├── BRAND_GUIDE.md              # Unified color palette, typography, bios & asset guide
+│   ├── generate_branding.py        # Generates master & per-series branding PNG packs
+│   └── output/                     # channel/, reaction/, singer_history/, top10/, showcase sheet
 ├── assets/
 │   ├── characters/
 │   │   ├── reaksa_sheet.jpg
