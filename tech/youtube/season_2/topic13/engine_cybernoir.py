@@ -53,6 +53,8 @@ SHIELD_GREEN_HEX = "#34D399"
 _TEXT_RAM_CACHE: Dict[str, Image.Image] = {}
 _LOGO_RAM_CACHE: Dict[Tuple[str, int], Image.Image] = {}
 _GLOW_MASK_CACHE: Dict[Tuple[int, int, int, int], np.ndarray] = {}
+_BG_LOW_NX: Optional[np.ndarray] = None
+_BG_LOW_NY: Optional[np.ndarray] = None
 
 
 def ease_out_cubic(x: float) -> float:
@@ -160,6 +162,174 @@ def build_cybernoir_bg() -> np.ndarray:
         cv2.line(out, (cx - 12, cy), (cx + 12, cy), (140, 32, 48), 2)
         cv2.line(out, (cx, cy - 12), (cx, cy + 12), (140, 32, 48), 2)
     return out
+
+
+def render_animated_cybernoir_bg(global_t: float) -> np.ndarray:
+    """Render fast, smoothly animated Cyber-Noir multi-pool gradient background at global_t."""
+    global _BG_LOW_NX, _BG_LOW_NY
+    bw, bh = W // 4, H // 4
+    if _BG_LOW_NX is None or _BG_LOW_NY is None:
+        yy_l, xx_l = np.mgrid[0:bh, 0:bw].astype(np.float32)
+        _BG_LOW_NX = xx_l / float(bw)
+        _BG_LOW_NY = yy_l / float(bh)
+    nx, ny = _BG_LOW_NX, _BG_LOW_NY
+
+    # Smoothly orbiting color pools & palette shifts
+    p1 = global_t * 0.42
+    p2 = global_t * 0.31
+    p3 = global_t * 0.53
+
+    c1x = 0.76 + 0.16 * math.sin(p1)
+    c1y = 0.28 + 0.15 * math.cos(p1 * 0.85)
+    h1 = np.exp(-((nx - c1x) ** 2 / 0.24 + (ny - c1y) ** 2 / 0.28))
+
+    c2x = 0.24 + 0.16 * math.cos(p2)
+    c2y = 0.74 + 0.14 * math.sin(p2 * 0.90)
+    h2 = np.exp(-((nx - c2x) ** 2 / 0.26 + (ny - c2y) ** 2 / 0.28))
+
+    c3x = 0.50 + 0.24 * math.sin(p3 * 0.70)
+    c3y = 0.54 + 0.20 * math.cos(p3)
+    h3 = np.exp(-((nx - c3x) ** 2 / 0.32 + (ny - c3y) ** 2 / 0.26))
+
+    # Color blend weights [0..1] cycling smoothly across crimson/magenta, cyan/teal, violet/amber
+    m1 = 0.5 + 0.5 * math.sin(global_t * 0.36)
+    m2 = 0.5 + 0.5 * math.cos(global_t * 0.29)
+    m3 = 0.5 + 0.5 * math.sin(global_t * 0.25 + 1.2)
+
+    r = (
+        6.0
+        + h1 * (48.0 * (1.0 - m1) + 40.0 * m1)
+        + h2 * (4.0 * (1.0 - m2) + 8.0 * m2)
+        + h3 * (18.0 * (1.0 - m3) + 42.0 * m3)
+    )
+    g = (
+        8.0
+        + h1 * (7.0 * (1.0 - m1) + 12.0 * m1)
+        + h2 * (20.0 * (1.0 - m2) + 36.0 * m2)
+        + h3 * (12.0 * (1.0 - m3) + 22.0 * m3)
+    )
+    b = (
+        14.0
+        + h1 * (20.0 * (1.0 - m1) + 46.0 * m1)
+        + h2 * (46.0 * (1.0 - m2) + 48.0 * m2)
+        + h3 * (44.0 * (1.0 - m3) + 14.0 * m3)
+    )
+
+    low_rgb = np.clip(np.stack([r, g, b], axis=-1), 0, 255).astype(np.uint8)
+    out = cv2.resize(low_rgb, (W, H), interpolation=cv2.INTER_LINEAR)
+
+    # Subtle tactical grid + CRT scanlines
+    grid_col = np.array([5, 8, 14], dtype=np.uint8)
+    out[::80, :] = cv2.add(out[::80, :], np.broadcast_to(grid_col, out[::80, :].shape))
+    out[:, ::80] = cv2.add(out[:, ::80], np.broadcast_to(grid_col, out[:, ::80].shape))
+    out[::4] = (out[::4].astype(np.float32) * 0.88).astype(np.uint8)
+
+    # Subtle outer tactical border + corner radar crosshair ticks
+    cv2.rectangle(out, (14, 14), (W - 15, H - 15), (42, 16, 24), 2)
+    for cx, cy in [(46, 46), (46, H - 46), (W - 46, H - 46)]:
+        cv2.line(out, (cx - 12, cy), (cx + 12, cy), (140, 32, 48), 2)
+        cv2.line(out, (cx, cy - 12), (cx, cy + 12), (140, 32, 48), 2)
+    return out
+
+
+def draw_bottom_cyber_strip(frame: np.ndarray, global_t: float) -> None:
+    """Draw animated cyber telemetry conduit + 5 animated security icons along the bottom margin (y=1004..1056)."""
+    ry = 1030
+    x_start, x_end = 260, 1660
+
+    # Base conduit rail + moving neon data pulses
+    cv2.line(frame, (x_start, ry), (x_end, ry), (32, 46, 70), 2, cv2.LINE_AA)
+    span = x_end - x_start
+    for idx, (speed, col) in enumerate([(0.22, NEON_CYAN), (0.31, NEON_RED)]):
+        prog = ((global_t * speed + idx * 0.47) % 1.0)
+        if idx == 1:
+            prog = 1.0 - prog
+        px = int(x_start + prog * span)
+        dir_sign = -1 if idx == 0 else 1
+        for k in range(5):
+            tx = max(x_start, min(x_end, px + dir_sign * k * 14))
+            fade = max(0.15, 1.0 - k * 0.2)
+            c = (int(col[0] * fade), int(col[1] * fade), int(col[2] * fade))
+            cv2.circle(frame, (tx, ry), max(2, 4 - k // 2), c, -1, cv2.LINE_AA)
+
+    def icon_backing(cx: int, w_box: int = 50, h_box: int = 44) -> None:
+        cv2.rectangle(
+            frame,
+            (cx - w_box // 2, ry - h_box // 2),
+            (cx + w_box // 2, ry + h_box // 2),
+            (9, 14, 24),
+            -1,
+        )
+
+    # 1. Animated Shield Icon (x=420)
+    cx1 = 420
+    icon_backing(cx1, 52, 46)
+    pulse1 = 0.65 + 0.35 * math.sin(global_t * 3.6)
+    sh_pts = np.array([
+        [cx1, ry - 17],
+        [cx1 + 15, ry - 11],
+        [cx1 + 13, ry + 4],
+        [cx1, ry + 18],
+        [cx1 - 13, ry + 4],
+        [cx1 - 15, ry - 11],
+    ], dtype=np.int32)
+    cv2.fillPoly(frame, [sh_pts], (12, 34, 32), cv2.LINE_AA)
+    cv2.polylines(frame, [sh_pts], True, SHIELD_GREEN, 2, cv2.LINE_AA)
+    core_r = int(4 + 2 * pulse1)
+    cv2.circle(frame, (cx1, ry + 1), core_r, (int(16 + 40 * pulse1), int(185 + 60 * pulse1), 140), -1, cv2.LINE_AA)
+
+    # 2. Animated Padlock Icon (x=640)
+    cx2 = 640
+    icon_backing(cx2, 52, 46)
+    pulse2 = 0.55 + 0.45 * math.sin(global_t * 2.8 + 1.0)
+    lock_col = (int(28 + 16 * pulse2), int(175 + 60 * pulse2), 238)
+    cv2.ellipse(frame, (cx2, ry - 5), (8, 9), 0, 180, 360, lock_col, 2, cv2.LINE_AA)
+    cv2.rectangle(frame, (cx2 - 13, ry - 5), (cx2 + 13, ry + 15), (14, 28, 44), -1)
+    cv2.rectangle(frame, (cx2 - 13, ry - 5), (cx2 + 13, ry + 15), lock_col, 2, cv2.LINE_AA)
+    cv2.circle(frame, (cx2, ry + 5), 3, lock_col, -1, cv2.LINE_AA)
+
+    # 3. Animated Cyber Telemetry Equalizer Bars (center x=960)
+    cx3 = 960
+    icon_backing(cx3, 180, 44)
+    n_bars = 11
+    bar_sp = 14
+    x0_b = cx3 - ((n_bars - 1) * bar_sp) // 2
+    for bi in range(n_bars):
+        wave = 0.5 + 0.5 * math.sin(global_t * 4.5 + bi * 0.65)
+        bh_val = int(5 + wave * 13)
+        bx = x0_b + bi * bar_sp
+        if bi < 3 or bi > 7:
+            b_col = NEON_CYAN
+        elif bi == 5:
+            b_col = NEON_RED
+        else:
+            b_col = SHIELD_GREEN
+        cv2.line(frame, (bx, ry - bh_val), (bx, ry + bh_val), b_col, 5, cv2.LINE_AA)
+
+    # 4. Animated API Key / Token Icon (x=1280)
+    cx4 = 1280
+    icon_backing(cx4, 58, 46)
+    pulse4 = 0.5 + 0.5 * math.sin(global_t * 3.2 + 2.1)
+    key_col = (int(220 + 35 * pulse4), int(145 + 55 * pulse4), int(12 + 40 * pulse4))
+    cv2.circle(frame, (cx4 - 10, ry), 8, (24, 20, 12), -1, cv2.LINE_AA)
+    cv2.circle(frame, (cx4 - 10, ry), 8, key_col, 2, cv2.LINE_AA)
+    cv2.line(frame, (cx4 - 2, ry), (cx4 + 17, ry), key_col, 3, cv2.LINE_AA)
+    cv2.line(frame, (cx4 + 10, ry), (cx4 + 10, ry + 7), key_col, 2, cv2.LINE_AA)
+    cv2.line(frame, (cx4 + 16, ry), (cx4 + 16, ry + 9), key_col, 2, cv2.LINE_AA)
+    shimmer_x = int(cx4 - 2 + ((global_t * 28.0) % 19.0))
+    cv2.circle(frame, (shimmer_x, ry), 3, (255, 245, 200), -1, cv2.LINE_AA)
+
+    # 5. Animated Radar Scanner Icon (x=1500)
+    cx5 = 1500
+    icon_backing(cx5, 52, 46)
+    cv2.circle(frame, (cx5, ry), 17, (18, 12, 18), -1, cv2.LINE_AA)
+    cv2.circle(frame, (cx5, ry), 17, NEON_RED, 2, cv2.LINE_AA)
+    cv2.circle(frame, (cx5, ry), 9, (95, 24, 38), 1, cv2.LINE_AA)
+    ang = global_t * 2.6
+    sx = int(cx5 + math.cos(ang) * 15)
+    sy = int(ry + math.sin(ang) * 15)
+    cv2.line(frame, (cx5, ry), (sx, sy), NEON_CYAN, 2, cv2.LINE_AA)
+    cv2.circle(frame, (cx5, ry), 3, NEON_RED, -1, cv2.LINE_AA)
 
 
 def get_glow_mask(w: int, h: int, radius: int, blur_r: int = 24) -> np.ndarray:
@@ -396,18 +566,18 @@ class CyberCard:
             x0, y0, x1, y1 = pad, pad, w - pad - 1, h - pad - 1
             bg = CYBER_PANEL_DONE if is_done else CYBER_PANEL
             bcol = self.accent_rgb if is_active else (SHIELD_GREEN if (is_done and self.is_checklist) else (46, 58, 82))
-            bw = 3 if is_active else 2
 
-            d.rounded_rectangle([x0, y0, x1, y1], radius=self.radius, fill=bg + (248,), outline=bcol + (250,), width=bw)
-
-            # Corner surveillance targeting brackets when active
             if is_active:
-                br = 26
+                # Corner-only neon targeting brackets on active cards (no full perimeter outline border)
+                d.rounded_rectangle([x0, y0, x1, y1], radius=10, fill=bg + (248,), outline=None)
+                br = 34
                 c_b = self.accent_rgb + (255,)
-                d.line([(x0 + 4, y0 + br), (x0 + 4, y0 + 4), (x0 + br, y0 + 4)], fill=c_b, width=4)
-                d.line([(x1 - br, y0 + 4), (x1 - 4, y0 + 4), (x1 - 4, y0 + br)], fill=c_b, width=4)
-                d.line([(x0 + 4, y1 - br), (x0 + 4, y1 - 4), (x0 + br, y1 - 4)], fill=c_b, width=4)
-                d.line([(x1 - br, y1 - 4), (x1 - 4, y1 - 4), (x1 - 4, y1 - br)], fill=c_b, width=4)
+                d.line([(x0 + 2, y0 + br), (x0 + 2, y0 + 2), (x0 + br, y0 + 2)], fill=c_b, width=5)
+                d.line([(x1 - br, y0 + 2), (x1 - 2, y0 + 2), (x1 - 2, y0 + br)], fill=c_b, width=5)
+                d.line([(x0 + 2, y1 - br), (x0 + 2, y1 - 2), (x0 + br, y1 - 2)], fill=c_b, width=5)
+                d.line([(x1 - br, y1 - 2), (x1 - 2, y1 - 2), (x1 - 2, y1 - br)], fill=c_b, width=5)
+            else:
+                d.rounded_rectangle([x0, y0, x1, y1], radius=self.radius, fill=bg + (248,), outline=bcol + (250,), width=2)
 
             mid_y = (y0 + y1) // 2
             if use_checkbox:
@@ -635,7 +805,7 @@ class PrebuiltCyberScene:
         focus_timeline: List[Dict[str, Any]],
         global_t: float,
     ) -> np.ndarray:
-        frame = base_bg.copy()
+        frame = render_animated_cybernoir_bg(global_t)
         ent = ease_out_cubic(local_t / 0.30)
         dy_ent = int((1.0 - ent) * 14)
 
@@ -729,6 +899,7 @@ class PrebuiltCyberScene:
                 if card.is_checklist:
                     draw_completion_overlay(frame, card, done_p)
 
-        # 5. Top-Right Tech Time Watermark Logo (100% outside Safe Area)
+        # 5. Bottom Animated Cyber Telemetry + Icon Strip & Top-Right Watermark
+        draw_bottom_cyber_strip(frame, global_t)
         paste_rgba_np(frame, watermark_rgba, W - 26 - watermark_rgba.shape[1], 26, opacity=0.86)
         return frame
