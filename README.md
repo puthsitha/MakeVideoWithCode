@@ -84,7 +84,8 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │           ├── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
 │           ├── topic12/             # EP 12: Mobile System Design (Dark-Green Chalkboard)
 │           ├── topic13/             # EP 13: Mobile App Security (Cyber-Noir Thriller)
-│           └── topic14/             # EP 14: Push Notifications & Deep Links (3D Paper-Cut Shadowbox)
+│           ├── topic14/             # EP 14: Push Notifications & Deep Links (3D Paper-Cut Shadowbox)
+│           └── topic15/             # EP 15: Clean Architecture vs Feature-First (3D Claymation Studio)
 ├── video-skill-links.txt            # Catalog of visual storytelling & video engine skills
 ├── package.json                     # Node utility scripts
 ├── .env.example                     # Optional API keys for cloud I2V generation
@@ -118,6 +119,7 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 - **Topic #12 (`topic12/`):** *Mobile System Design (Junior → Senior): Caching, Pagination & Offline-First* — `Atharva-Kanherkar/chalkboard` (Classic Dark-Green Chalkboard), Dual Voices (`king_male` + `pu_nouy_male`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`6:00`, metadata in [`tech/youtube/season_2/topic12/METADATA.md`](tech/youtube/season_2/topic12/METADATA.md)).
 - **Topic #13 (`topic13/`):** *Mobile App Security: Hackers Steal Your API Keys in 60s!* — `2d-horror-story-video-engine` (Cyber-Noir Thriller), Dual Voices (`Neay_Kroeun_Mad_male` + `khunneary_female`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:37`, metadata in [`tech/youtube/season_2/topic13/METADATA.md`](tech/youtube/season_2/topic13/METADATA.md)).
 - **Topic #14 (`topic14/`):** *Push Notifications (FCM/APNs) & Deep Links (Open Exact Screen from Telegram/FB!)* — `0xS4N4TG/papercut-explainer` (3D Paper-Cut Craft Shadowbox), Dual Voices (`like_male` + `khunneary_female`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:43`, metadata in [`tech/youtube/season_2/topic14/METADATA.md`](tech/youtube/season_2/topic14/METADATA.md)).
+- **Topic #15 (`topic15/`):** *Clean Architecture vs Feature-First Folders (Stop Over-Engineering!)* — `jjietay/clayducation` (3D Claymation Studio), Dual Voices (`pu_nouy_male` + `tena_male`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:43`, metadata in [`tech/youtube/season_2/topic15/METADATA.md`](tech/youtube/season_2/topic15/METADATA.md)).
 
 ---
 
