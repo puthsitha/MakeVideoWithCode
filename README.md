@@ -76,6 +76,10 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │   │   │   ├── build_all.py         # Single-load batch builder for Season 1 Tech Reels
 │   │   │   └── topic2/ … topic10/   # All 9 Tech Season 1 Reels (matching YouTube order & voices)
 │   │   └── season_2/
+│   │       ├── _core/               # Shared Season 2 9:16 engine (blur-reveal, strikethrough/checkbox, themes, audio, thumbs)
+│   │       ├── REELS_METADATA.md    # Ready-to-post Reels/Shorts titles, descriptions & tags (EP 11–EP 20)
+│   │       ├── build_all.py         # Single-load batch builder for Season 2 Tech Reels
+│   │       └── topic11/ … topic20/  # All 10 Tech Season 2 Reels (EP 11–EP 20, MyInstants SFX, top-right watermark)
 │   └── youtube/                     # 16:9 Long-Form Tech YouTube Series (1920×1080)
 │       ├── season_1/
 │       │   └── topic2/ … topic10/   # Season 1 episodes (scripts, engines, episode READMEs)
@@ -149,6 +153,22 @@ Mirrors all 9 Tech YouTube Season 1 episodes (`topic2`–`topic10`) with matchin
 | **EP 08** | `topic8/` | `4T5_Male` | `checkbox`, `checkbox` | EP 09 (State Management) |
 | **EP 09** | `topic9/` | `tena_male` + `pu_nouy_male` | `checkbox`, `strikethrough` | EP 10 (AI Coding 10X) |
 | **EP 10** | `topic10/` | `sdach_game_male` | `strikethrough`, `strikethrough` | Season 2 EP 11 (Offline-First) |
+
+#### Season 2 (`tech/reels/season_2/`)
+Mirrors all 10 Tech YouTube Season 2 episodes (`topic11`–`topic20`) with distinct themes, matching voices, MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark, vertical Safe Area (`X: 84..948`, `Y: 216..1580`), `1080×1920` `2027`-stamped vertical covers, progressive **Gaussian blur-reveal** on upcoming items, randomized **`strikethrough` / `checkbox`** completions, and ordered next-episode outros (`EP 11 → … → EP 20 → Season 3`). Ready-to-post Reels/Shorts metadata is documented in [`tech/reels/season_2/REELS_METADATA.md`](tech/reels/season_2/REELS_METADATA.md).
+
+| Episode | Folder | Topic | Theme | Voice Sample(s) | Checklist Styles | Next Episode Teased |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **EP 11** | `topic11/` | Production Crash Debugging (Crashlytics & Sentry) (`60.97s`) | Crime-Board Forensics | `aba_male` + `Neay_Kroeun_Pity_male` | `strikethrough`, `strikethrough` | EP 12 (Mobile System Design) |
+| **EP 12** | `topic12/` | Mobile System Design (Caching, Pagination & Offline-First) (`64.21s`) | Classic Dark-Green Chalkboard | `king_male` + `pu_nouy_male` | `checkbox`, `strikethrough` | EP 13 (Mobile App Security) |
+| **EP 13** | `topic13/` | Mobile App Security (Hackers Steal API Keys in 60s!) (`63.41s`) | Cyber-Noir Thriller | `Neay_Kroeun_Mad_male` + `khunneary_female` | `checkbox`, `checkbox` | EP 14 (Push Noti & Deep Links) |
+| **EP 14** | `topic14/` | Push Notifications (FCM/APNs) & Deep Links (`67.29s`) | 3D Paper-Cut Craft Shadowbox | `like_male` + `khunneary_female` | `strikethrough`, `strikethrough` | EP 15 (Clean Arch vs Feature-First) |
+| **EP 15** | `topic15/` | Clean Architecture vs Feature-First Folders (`68.14s`) | 3D Claymation Studio | `pu_nouy_male` + `tena_male` | `checkbox`, `strikethrough` | EP 16 (Shrink APK 60% & 2X Start) |
+| **EP 16** | `topic16/` | Shrink APK/IPA 60% & Cut Cold Start Time 2X (`71.78s`) | 3D X-Ray Cutaway Lab | `4T5_Male` + `tena_male` | `strikethrough`, `strikethrough` | EP 17 (Mobile CI/CD) |
+| **EP 17** | `topic17/` | Mobile CI/CD (GitHub Actions & Fastlane) (`59.64s`) | Editorial Broadcast Telemetry | `aba_male` | `checkbox`, `checkbox` | EP 18 (Grab Live Map WebSockets) |
+| **EP 18** | `topic18/` | Real-Time Tracking & Chat (Grab / WebSockets) (`71.19s`) | 2.5D Phnom Penh Map Parallax | `4T5_Male` + `khunneary_female` | `checkbox`, `checkbox` | EP 19 (Freelance \$500 vs \$5K) |
+| **EP 19** | `topic19/` | Freelance vs Tech Job (\$500 vs \$5,000) & Avoiding Scams (`66.40s`) | Hand-Inked True-Story Comic | `Neay_Kroeun_Mad_male` + `Neay_Kroeun_Pity_male` | `checkbox`, `strikethrough` | EP 20 (Senior \$2,000+ Roadmap) |
+| **EP 20** | `topic20/` | Junior (\$400) to Senior (\$2,000+) 2027 Roadmap (`70.89s`) | 35mm Archival Documentary | `king_male` + `khunneary_female` | `checkbox`, `checkbox` | Season 3 (AI & Scale) |
 
 ---
 
