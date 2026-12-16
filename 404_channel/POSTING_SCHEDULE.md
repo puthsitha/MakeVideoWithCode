@@ -1,36 +1,45 @@
-# 404 Channel (Universe 404) — Multi-Platform Posting Schedule
+# 404 Channel (Universe 404) — Unified Posting Schedule
 
+**Format:** Single `4:5` (`1080×1350`, `30fps`, `-16.0 LUFS`) Master Video across all 3 platforms  
+**Platforms (Synchronized):** **Facebook Page | TikTok | YouTube**  
 **Timezone:** `GMT+7` (Phnom Penh, Cambodia)
 
 ---
 
-## 1. Weekly Posting Cadence & Peak Windows
+## 1. Unified Weekly Cadence (`8:00 PM GMT+7` Simultaneous Drop)
 
-| Platform | Posts / Week | Posting Days | Best Time (GMT+7) | Rationale |
-| :--- | :---: | :--- | :--- | :--- |
-| **TikTok** _(Reaction Highlights & Top 10 Clips)_ | **5× / week** | **Mon, Wed, Fri, Sat, Sun** | **8:30 PM** | Gen-Z and young adult night entertainment peak in Cambodia; 45–60s punchy Reaksa & Sitha reaction hooks drive comments and song requests. |
-| **Facebook Page** _(4:5 `1080×1350` Videos / Reels)_ | **3× / week** | **Wed, Fri, Sun** | **8:00 PM** | `4:5` vertical-feed format dominates Cambodian Facebook mobile feeds during mid-week chill and weekend music debates/shares. |
-| **YouTube Long Videos** _(Reaction / Singer History / Top 10)_ | **1–2× / week** | **Friday** _(MV Reaction)_<br>**Tuesday** _(Optional: Singer History / Top 10)_ | **8:00 PM** | Friday drop rides newly released Thu/Fri trending MVs; optional Tuesday builds evergreen search traffic while avoiding Tech (Sat) & Personal (Sun) launches. |
-| **YouTube Shorts** _(Optional Funnel)_ | **3× / week** | **Mon, Thu, Sat** | **8:30 PM** | Best reaction moments or countdown entries linking **Related Video** to the full `reaction/`, `singer_history/`, or `top10/` episode. |
+Because `reaction/`, `singer_history/`, and `top10/` all render to the same mobile-first & feed-ready `4:5` (`1080×1350`) aspect ratio, **every episode goes live at the exact same day and time on Facebook Page, TikTok, and YouTube** (`3× / week` core + `1×` optional bonus):
 
----
-
-## 2. Master Weekly Grid (GMT+7)
-
-| Day | Facebook Page _(4:5 / Reel)_ | TikTok | YouTube Long Video | YouTube Short _(Optional)_ |
-| :--- | :--- | :--- | :--- | :--- |
-| **Monday** | — | **8:30 PM** | — | 8:30 PM |
-| **Tuesday** | — | — | **8:00 PM** _(Optional: History / Top 10)_ | — |
-| **Wednesday** | **8:00 PM** | **8:30 PM** | — | — |
-| **Thursday** | — | — | — | 8:30 PM |
-| **Friday** | **8:00 PM** | **8:30 PM** | **8:00 PM (Main Reaction)** | — |
-| **Saturday** | — | **8:30 PM** | — | 8:30 PM |
-| **Sunday** | **8:00 PM** | **8:30 PM** | — | — |
+| Day | Time (`GMT+7`) | Series | Focus & Rationale |
+| :--- | :---: | :--- | :--- |
+| **Monday** | **8:00 PM** | **`singer_history/`** | Artist biography / documentary (`ep01_ruthko_legacy`, `ep02_mc_lisha_history`, etc.) — evergreen storytelling kick-off for the week. |
+| **Wednesday** | **8:00 PM** | **`top10/`** | Curated countdowns & debates (`ep01_top10_khmer_rappers`, etc.) — drives mid-week `Comment` engagement across all three feeds. |
+| **Friday** | **8:00 PM** | **`reaction/`** | Flagship dual-host MV Reaction with **Reaksa (Alex) & ស៊ីថា** — catches fresh Thursday/Friday trending Khmer & international releases. |
+| **Sunday** _(Optional Bonus)_ | **8:00 PM** | **Special / Bonus** | Extra viral MV Reaction, Artist History tribute, or fan-requested ranking when a major release drops over the weekend. |
 
 ---
 
-## 3. Weekly Batch Workflow
+## 2. Synchronized Weekly Grid (Facebook Page | TikTok | YouTube)
 
-1. **Thursday Night / Friday Morning Trend Check & Batch:** Pick the trending Khmer/international MV for Friday's `reaction/` episode, run `download_mv.py` → `generate_vo.py` → `generate_thumbnail.py` → `render_1080p.py`, and schedule weekly clips using `output/topic_metadata.md` (`fb-page-scheduler-extension/`).
-2. **Evergreen Queue Check:** Keep 1–2 `singer_history/` or `top10/` episodes pre-rendered as backup for Tuesday slots or quiet MV weeks.
-3. **2-Week Analytics Review (Wed):** Compare Reaction vs. Singer History vs. Top 10 CTR, comment velocity, and `8:00 PM` vs `8:30 PM` retention, then adjust formats and slots.
+| Day | Series | Facebook Page (`4:5`) | TikTok (`4:5`) | YouTube (`4:5`) |
+| :--- | :--- | :---: | :---: | :---: |
+| **Monday** | **Singer History** | **8:00 PM** | **8:00 PM** | **8:00 PM** |
+| **Tuesday** | — | — | — | — |
+| **Wednesday** | **Top 10** | **8:00 PM** | **8:00 PM** | **8:00 PM** |
+| **Thursday** | — | — | — | — |
+| **Friday** | **Reaction** | **8:00 PM** | **8:00 PM** | **8:00 PM** |
+| **Saturday** | — | — | — | — |
+| **Sunday** | _Bonus Drop (Optional)_ | _8:00 PM_ | _8:00 PM_ | _8:00 PM_ |
+
+---
+
+## 3. Single-Master Publishing Checklist
+
+For each scheduled episode folder (`output/`), upload the exact same video file identically across all three platforms:
+
+1. **Video File (All 3 Platforms):** `*_4x5_1080p.mp4` (`1080×1350`, `30fps`, `-16.0 LUFS`)
+2. **Cover / Thumbnail:**
+   - **Facebook Page & TikTok:** `thumbnail_reel_4x5.png` (`1080×1350`)
+   - **YouTube:** `thumbnail_youtube_16x9.png` (`1280×720`)
+3. **Title, Description, Tags & Comment CTA:** Copy directly from `output/topic_metadata.md` (standardized with **ស៊ីថា** and **Comment** CTA), and upload `*_subtitles.srt` where supported.
+4. **Playlist & Series Branding Assets:** Use matching pack banners/watermarks under [branding/output/](file:///Users/htb/Documents/VideoCode/404_channel/branding/output/brand_showcase_sheet.png).
