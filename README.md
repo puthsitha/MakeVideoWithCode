@@ -85,7 +85,12 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │           ├── topic12/             # EP 12: Mobile System Design (Dark-Green Chalkboard)
 │           ├── topic13/             # EP 13: Mobile App Security (Cyber-Noir Thriller)
 │           ├── topic14/             # EP 14: Push Notifications & Deep Links (3D Paper-Cut Shadowbox)
-│           └── topic15/             # EP 15: Clean Architecture vs Feature-First (3D Claymation Studio)
+│           ├── topic15/             # EP 15: Clean Architecture vs Feature-First (3D Claymation Studio)
+│           ├── topic16/             # EP 16: Shrink APK/IPA 60% & Cold-Start 2X (3D X-Ray Cutaway Lab)
+│           ├── topic17/             # EP 17: Mobile CI/CD (Editorial Broadcast Telemetry)
+│           ├── topic18/             # EP 18: Real-Time Tracking & Chat (2.5D Phnom Penh Map Parallax)
+│           ├── topic19/             # EP 19: Freelance vs Tech Job $500 vs $5,000 (Hand-Inked Comic)
+│           └── topic20/             # EP 20 (Finale): Junior $400 -> Senior $2,000+ (35mm Archival Documentary)
 ├── video-skill-links.txt            # Catalog of visual storytelling & video engine skills
 ├── package.json                     # Node utility scripts
 ├── .env.example                     # Optional API keys for cloud I2V generation
@@ -120,6 +125,11 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 - **Topic #13 (`topic13/`):** *Mobile App Security: Hackers Steal Your API Keys in 60s!* — `2d-horror-story-video-engine` (Cyber-Noir Thriller), Dual Voices (`Neay_Kroeun_Mad_male` + `khunneary_female`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:37`, metadata in [`tech/youtube/season_2/topic13/METADATA.md`](tech/youtube/season_2/topic13/METADATA.md)).
 - **Topic #14 (`topic14/`):** *Push Notifications (FCM/APNs) & Deep Links (Open Exact Screen from Telegram/FB!)* — `0xS4N4TG/papercut-explainer` (3D Paper-Cut Craft Shadowbox), Dual Voices (`like_male` + `khunneary_female`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:43`, metadata in [`tech/youtube/season_2/topic14/METADATA.md`](tech/youtube/season_2/topic14/METADATA.md)).
 - **Topic #15 (`topic15/`):** *Clean Architecture vs Feature-First Folders (Stop Over-Engineering!)* — `jjietay/clayducation` (3D Claymation Studio), Dual Voices (`pu_nouy_male` + `tena_male`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:43`, metadata in [`tech/youtube/season_2/topic15/METADATA.md`](tech/youtube/season_2/topic15/METADATA.md)).
+- **Topic #16 (`topic16/`):** *Why Is Your APK 120MB?! Shrink App Size 60% & Cut Cold Start Time in Half* — `zack-d-films-like-3d-video-prompt-engine` (3D X-Ray Cutaway Lab), Dual Voices (`4T5_Male` + `tena_male`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:49`, metadata in [`tech/youtube/season_2/topic16/METADATA.md`](tech/youtube/season_2/topic16/METADATA.md)).
+- **Topic #17 (`topic17/`):** *Mobile CI/CD: Stop Building APKs on Your Laptop (GitHub Actions & Fastlane!)* — `HeyChengC/wallstreet-explainer` (Editorial Broadcast Telemetry), Broadcast Voice (`aba_male`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:01`, metadata in [`tech/youtube/season_2/topic17/METADATA.md`](tech/youtube/season_2/topic17/METADATA.md)).
+- **Topic #18 (`topic18/`):** *Real-Time Tracking & Chat Under the Hood (Grab / Foodpanda / WebSockets)* — `sanskarprajapati/parallax-doc` (2.5D Phnom Penh Map Parallax + Split-Stage Re-Motion Explainers & Official Reference Overlays), Dual Voices (`4T5_Male` + `khunneary_female`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`5:05`, metadata in [`tech/youtube/season_2/topic18/METADATA.md`](tech/youtube/season_2/topic18/METADATA.md)).
+- **Topic #19 (`topic19/`):** *Freelance vs Tech Job in Cambodia: Pricing Apps (\$500 vs \$5,000) & Avoiding Scams* — `stickman-hand-inked-true-story-video-maker` (Hand-Inked True-Story Comic), Dual Voices (`Neay_Kroeun_Mad_male` + `Neay_Kroeun_Pity_male`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`4:52`, metadata in [`tech/youtube/season_2/topic19/METADATA.md`](tech/youtube/season_2/topic19/METADATA.md)).
+- **Topic #20 (`topic20/`, Season Finale):** *Junior (\$400) to Senior (\$2,000+) Mobile Dev in Cambodia — Complete 2027 Roadmap* — `documentary-archival-film-grade` (35mm Archival Prestige Documentary), Dual Voices (`king_male` + `khunneary_female`), MyInstants SFX (`assets/sound_meme/`), top-right **Tech Time** watermark (`4:56`, metadata in [`tech/youtube/season_2/topic20/METADATA.md`](tech/youtube/season_2/topic20/METADATA.md)).
 
 ---
 
