@@ -13,6 +13,7 @@ Renders 1080x1350 (4:5, 30fps) Top 10 countdown videos with:
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import random
@@ -115,9 +116,21 @@ def _build_gold_champion_border(
 
 
 class Top10StudioBG:
-    """Smooth drifting textured studio background with accent glow & header chrome."""
+    """Smooth drifting background (textured studio or cosmic space multi-universe with twinkling stars & shooting stars)."""
 
-    def __init__(self, bg_path: Path, chrome_premul: np.ndarray, chrome_inv_a: np.ndarray, bw: int = 270, bh: int = 338):
+    def __init__(
+        self,
+        bg_path: Path,
+        chrome_premul: np.ndarray,
+        chrome_inv_a: np.ndarray,
+        bw: int = 270,
+        bh: int = 338,
+        bg_style: str = "studio",
+    ):
+        self.bg_style = str(bg_style or "studio").lower()
+        self.is_space = self.bg_style == "space_universe"
+        if self.is_space:
+            bw, bh = 540, 675
         self.bw = bw
         self.bh = bh
         self.chrome_premul = chrome_premul
@@ -127,14 +140,15 @@ class Top10StudioBG:
             bgr = cv2.imread(str(bg_path))
             rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
         else:
-            rgb = np.full((338, 270, 3), 26, dtype=np.uint8)
+            rgb = np.full((bh, bw, 3), 18 if self.is_space else 26, dtype=np.uint8)
 
         sh, sw = rgb.shape[:2]
         sc = max((bw * 1.16) / float(sw), (bh * 1.16) / float(sh))
         nw, nh = int(round(sw * sc)), int(round(sh * sc))
         res = cv2.resize(rgb, (nw, nh), interpolation=cv2.INTER_AREA)
         x0, y0 = (nw - bw) // 2, (nh - bh) // 2
-        base = res[y0 : y0 + bh, x0 : x0 + bw].astype(np.float32) * 0.34
+        gain_bg = 0.72 if self.is_space else 0.34
+        base = res[y0 : y0 + bh, x0 : x0 + bw].astype(np.float32) * gain_bg
         self.base = base
 
         yy, xx = np.mgrid[0:bh, 0:bw].astype(np.float32)
@@ -142,15 +156,62 @@ class Top10StudioBG:
         ny = yy / float(bh) - 0.38
         self.rad_mask = np.exp(-3.4 * (nx * nx + ny * ny))[..., None].astype(np.float32)
 
+        self.stars: List[Tuple[int, int, int, float, float, Tuple[int, int, int]]] = []
+        self.shooting_stars: List[Tuple[float, float, float, float, float, float]] = []
+        if self.is_space:
+            rng_s = random.Random(4042026)
+            star_cols = [
+                (255, 255, 255),
+                (198, 232, 255),
+                (255, 234, 178),
+                (218, 198, 255),
+            ]
+            for _ in range(150):
+                sx = rng_s.randint(10, W - 11)
+                sy = rng_s.randint(10, H - 11)
+                rad = rng_s.choices([1, 2, 3], weights=[62, 30, 8])[0]
+                ph = rng_s.uniform(0.0, math.tau)
+                spd = rng_s.uniform(1.6, 4.4)
+                col = rng_s.choice(star_cols)
+                self.stars.append((sx, sy, rad, ph, spd, col))
+            self.shooting_stars = [
+                (1.5, 9.0, 120.0, 180.0, 520.0, 290.0),
+                (4.8, 11.5, 940.0, 240.0, -560.0, 260.0),
+                (8.2, 13.0, 260.0, 110.0, 620.0, 340.0),
+            ]
+
     def render_frame(self, accent_rgb: Tuple[int, int, int], beat: float, t: float) -> np.ndarray:
-        drift_deg = 4.5 * math.sin(t * 0.25)
-        zoom = 1.05 + 0.03 * math.sin(t * 0.38)
+        drift_deg = (2.6 if self.is_space else 4.5) * math.sin(t * 0.22)
+        zoom = (1.04 if self.is_space else 1.05) + (0.022 if self.is_space else 0.03) * math.sin(t * 0.34)
         mat = cv2.getRotationMatrix2D((self.bw * 0.5, self.bh * 0.5), drift_deg, zoom)
         drifted = cv2.warpAffine(self.base, mat, (self.bw, self.bh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
         acc = np.array(accent_rgb, dtype=np.float32)[None, None, :]
-        glow = acc * self.rad_mask * (0.20 + 0.16 * beat)
+        glow_str = (0.12 + 0.12 * beat) if self.is_space else (0.20 + 0.16 * beat)
+        glow = acc * self.rad_mask * glow_str
         lit = np.clip(drifted + glow, 0, 255)
         up = cv2.resize(lit, (W, H), interpolation=cv2.INTER_CUBIC)
+        if self.is_space:
+            star_layer = np.zeros((H, W, 3), dtype=np.uint8)
+            for sx, sy, rad, ph, spd, col in self.stars:
+                tw = 0.28 + 0.72 * (0.5 + 0.5 * math.sin(t * spd + ph)) + 0.18 * beat
+                scol = tuple(min(255, int(c * min(1.0, tw))) for c in col)
+                cv2.circle(star_layer, (sx, sy), rad, scol, -1, lineType=cv2.LINE_AA)
+                if rad >= 3 and tw > 0.75:
+                    cv2.line(star_layer, (sx - 5, sy), (sx + 5, sy), scol, 1, lineType=cv2.LINE_AA)
+                    cv2.line(star_layer, (sx, sy - 5), (sx, sy + 5), scol, 1, lineType=cv2.LINE_AA)
+            for t0, period, x0, y0, vx, vy in self.shooting_stars:
+                cyc = (t - t0) % period
+                if 0.0 <= cyc <= 0.72:
+                    u = cyc / 0.72
+                    hx = x0 + vx * u
+                    hy = y0 + vy * u
+                    tx = hx - vx * 0.14
+                    ty = hy - vy * 0.14
+                    fade = math.sin(u * math.pi)
+                    c_head = (min(255, int(255 * fade)), min(255, int(246 * fade)), min(255, int(210 * fade)))
+                    cv2.line(star_layer, (int(tx), int(ty)), (int(hx), int(hy)), c_head, 2, lineType=cv2.LINE_AA)
+                    cv2.circle(star_layer, (int(hx), int(hy)), 3, c_head, -1, lineType=cv2.LINE_AA)
+            up = np.clip(up + star_layer.astype(np.float32), 0, 255)
         out = up * self.chrome_inv_a + self.chrome_premul
         return np.clip(out, 0, 255).astype(np.uint8)
 
@@ -224,8 +285,9 @@ def _render_top10_cover_card(ep: dict, cache_dir: Path) -> Tuple[Image.Image, Im
     # Big TOP 10 English display
     f_big = _pil_font(86, bold=True)
     d.text((40, 96), "TOP 10", font=f_big, fill=(255, 212, 59, 255))
-    f_sub = _pil_font(44, bold=True)
-    d.text((42, 194), "KHMER RAPPERS", font=f_sub, fill=(255, 255, 255, 255))
+    sub_en = str(ep.get("cover_en_subtitle", "KHMER RAPPERS"))
+    f_sub = _pil_font(36 if len(sub_en) > 15 else 44, bold=True)
+    d.text((42, 198 if len(sub_en) > 15 else 194), sub_en, font=f_sub, fill=(255, 255, 255, 255))
 
     km_title = render_khmer_flex(
         str(ep.get("cover_khmer_title", "តារារ៉េបខ្មែរកំពូលទាំង ១០!")),
@@ -260,6 +322,256 @@ def _render_top10_cover_card(ep: dict, cache_dir: Path) -> Tuple[Image.Image, Im
 
     mystery_vinyl = _build_vinyl_disc("#1?", (255, 198, 48), is_champion=True, size=290)
     return card, mystery_vinyl
+
+
+def _fit_text_font(draw: ImageDraw.ImageDraw, text: str, max_w: int, start_sz: int, min_sz: int = 18, bold: bool = True):
+    for sz in range(start_sz, min_sz - 1, -1):
+        f = _pil_font(sz, bold=bold)
+        tb = draw.textbbox((0, 0), text, font=f)
+        if (tb[2] - tb[0]) <= max_w:
+            return f, tb
+    f = _pil_font(min_sz, bold=bold)
+    return f, draw.textbbox((0, 0), text, font=f)
+
+
+def _ease_out_back(u: float) -> float:
+    u = max(0.0, min(1.0, u))
+    c1, c3 = 1.70158, 2.70158
+    return 1.0 + c3 * ((u - 1.0) ** 3) + c1 * ((u - 1.0) ** 2)
+
+
+def _apply_flash_spark_fx(
+    img_rgb: np.ndarray,
+    u: float,
+    is_exit: bool = False,
+    beat: float = 0.5,
+    seed: int = 404,
+) -> np.ndarray:
+    """Apply bright flash bloom + flying golden/cyan spark burst particles for favorite-song highlight transitions."""
+    u = max(0.0, min(1.0, u))
+    h, w = img_rgb.shape[:2]
+    out = img_rgb.astype(np.float32)
+
+    # Radial center white-gold flash burst
+    flash_strength = (u ** 1.4 if is_exit else math.exp(-u * 5.2))
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    nx = (xx / float(w)) - 0.5
+    ny = (yy / float(h)) - 0.5
+    rad = np.exp(-5.0 * (nx * nx + ny * ny))[..., None]
+    flash_rgb = np.array([255.0, 232.0, 168.0], dtype=np.float32)[None, None, :]
+    out = np.clip(out + flash_rgb * rad * (0.78 * flash_strength + 0.14 * flash_strength), 0, 255)
+
+    # Flying spark burst particles radiating outward
+    canvas_u8 = out.astype(np.uint8)
+    rng = random.Random(seed + (101 if is_exit else 0))
+    n_sparks = 22
+    t_burst = (1.0 - u) if is_exit else u
+    alpha_spark = max(0.0, min(1.0, (1.0 - t_burst * 0.92)))
+    if alpha_spark > 0.05:
+        for _ in range(n_sparks):
+            ang = rng.uniform(0.0, math.tau)
+            spd = rng.uniform(110.0, 260.0)
+            r_now = 18.0 + spd * t_burst
+            r_tail = max(4.0, r_now - rng.uniform(18.0, 42.0))
+            sx0 = int(round(w * 0.5 + math.cos(ang) * r_tail))
+            sy0 = int(round(h * 0.5 + math.sin(ang) * r_tail))
+            sx1 = int(round(w * 0.5 + math.cos(ang) * r_now))
+            sy1 = int(round(h * 0.5 + math.sin(ang) * r_now))
+            col = rng.choice([(255, 224, 96), (255, 255, 255), (86, 226, 255), (255, 148, 56)])
+            col_s = tuple(int(c * alpha_spark) for c in col)
+            cv2.line(canvas_u8, (sx0, sy0), (sx1, sy1), col_s, thickness=rng.choice([2, 3]), lineType=cv2.LINE_AA)
+            cv2.circle(canvas_u8, (sx1, sy1), rng.choice([2, 3, 4]), (255, 255, 255), -1, lineType=cv2.LINE_AA)
+    return canvas_u8
+
+
+def _render_album_track_tile(
+    track: Dict[str, Any],
+    idx: int,
+    thumb_path: Optional[Path],
+    accent: Tuple[int, int, int],
+    cache_dir: Path,
+    sid: str,
+) -> Image.Image:
+    """Render one 252x46 playlist item pill for the animated in-order track grid."""
+    tw, th = 252, 46
+    is_fav = bool(track.get("is_fav", False))
+    tile = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tile)
+    fill_c = (38, 30, 14, 240) if is_fav else (16, 20, 32, 232)
+    out_c = (255, 212, 59, 250) if is_fav else (accent[0], accent[1], accent[2], 185)
+    d.rounded_rectangle([0, 0, tw - 1, th - 1], radius=12, fill=fill_c, outline=out_c, width=2)
+
+    # 36x36 rounded track thumbnail on left
+    sz = 36
+    th_im: Optional[Image.Image] = None
+    if thumb_path is not None and thumb_path.exists():
+        bgr = cv2.imread(str(thumb_path))
+        if bgr is not None:
+            rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+            sh, sw = rgb.shape[:2]
+            sc = max(sz / float(sw), sz / float(sh))
+            nw, nh = int(round(sw * sc)), int(round(sh * sc))
+            res = cv2.resize(rgb, (nw, nh), interpolation=cv2.INTER_AREA)
+            x0, y0 = (nw - sz) // 2, (nh - sz) // 2
+            th_im = Image.fromarray(res[y0 : y0 + sz, x0 : x0 + sz], mode="RGB").convert("RGBA")
+    if th_im is None:
+        th_im = Image.new("RGBA", (sz, sz), (accent[0], accent[1], accent[2], 210))
+        ImageDraw.Draw(th_im).text((9, 9), f"{idx + 1}", font=_pil_font(16, bold=True), fill=(255, 255, 255, 255))
+    tmask = Image.new("L", (sz, sz), 0)
+    ImageDraw.Draw(tmask).rounded_rectangle([0, 0, sz - 1, sz - 1], radius=8, fill=255)
+    th_im.putalpha(tmask)
+    tile.alpha_composite(th_im, (5, 5))
+
+    # Track number badge + Title via render_khmer_flex (handles Khmer + English cleanly)
+    num_lbl = f"{idx + 1}."
+    f_n = _pil_font(13, bold=True)
+    d.text((46, 5), num_lbl, font=f_n, fill=(255, 218, 86, 255) if is_fav else (178, 194, 224, 255))
+    if is_fav:
+        # Compact vector star badge on top-right
+        sx, sy = tw - 14, 11
+        star_pts = [
+            (sx, sy - 6), (sx + 2, sy - 2), (sx + 6, sy - 2), (sx + 3, sy + 1),
+            (sx + 4, sy + 6), (sx, sy + 3), (sx - 4, sy + 6), (sx - 3, sy + 1),
+            (sx - 6, sy - 2), (sx - 2, sy - 2),
+        ]
+        d.polygon(star_pts, fill=(255, 214, 59, 255))
+
+    title_txt = str(track.get("title", f"Track {idx + 1}"))
+    h6 = hashlib.md5(title_txt.encode("utf-8")).hexdigest()[:6]
+    t_im = render_khmer_flex(
+        title_txt,
+        cache_dir,
+        f"trk_lbl_{sid}_{idx:02d}_{h6}",
+        font_size=15,
+        max_width=174 if is_fav else 192,
+        hex_color="FFE484" if is_fav else "FFFFFF",
+        align="left",
+        shadow=0,
+        font_name="Battambang-Bold",
+    )
+    if t_im.height > 26:
+        sc_h = 24.0 / float(t_im.height)
+        t_im = t_im.resize((max(8, int(round(t_im.width * sc_h))), 24), Image.Resampling.LANCZOS)
+    tile.alpha_composite(t_im, (46, 20 if t_im.height <= 22 else 18))
+    return tile
+
+
+def _render_collab_page(
+    artists: List[Dict[str, Any]],
+    collabs_dir: Path,
+    accent: Tuple[int, int, int],
+    is_solo: bool = False,
+    solo_note: str = "",
+) -> Image.Image:
+    """Render 532x112 collaborating artist portrait strip (or solo instrument callout)."""
+    pw, ph = 532, 112
+    panel = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+    d = ImageDraw.Draw(panel)
+    d.rounded_rectangle([0, 0, pw - 1, ph - 1], radius=16, fill=(14, 17, 28, 224), outline=(accent[0], accent[1], accent[2], 185), width=2)
+
+    if is_solo or not artists:
+        d.text((16, 12), "SOLO ARTIST PROJECT  •  NO COLLABS", font=_pil_font(15, bold=True), fill=(255, 214, 72, 255))
+        note = solo_note or "Original Solo Flow & Traditional Khmer Instruments"
+        f_n, _ = _fit_text_font(d, note, max_w=496, start_sz=21, min_sz=14, bold=True)
+        d.text((16, 48), note, font=f_n, fill=(238, 244, 255, 255))
+        return panel
+
+    d.text((14, 8), "FEATURING & COLLAB ARTISTS:", font=_pil_font(13, bold=True), fill=(196, 208, 232, 245))
+    n = min(5, len(artists))
+    slot_w = (pw - 24) // max(1, n)
+    av_sz = 54
+    for i, art in enumerate(artists[:5]):
+        cx = 12 + slot_w * i + slot_w // 2
+        cy = 56
+        slug = str(art.get("slug", "")).strip()
+        p_img = collabs_dir / f"{slug}.png" if slug else None
+        av: Optional[Image.Image] = None
+        if p_img is not None and p_img.exists():
+            bgr = cv2.imread(str(p_img))
+            if bgr is not None:
+                rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+                sh, sw = rgb.shape[:2]
+                sc = max(av_sz / float(sw), av_sz / float(sh))
+                nw, nh = int(round(sw * sc)), int(round(sh * sc))
+                res = cv2.resize(rgb, (nw, nh), interpolation=cv2.INTER_AREA)
+                x0, y0 = (nw - av_sz) // 2, (nh - av_sz) // 2
+                av = Image.fromarray(res[y0 : y0 + av_sz, x0 : x0 + av_sz], mode="RGB").convert("RGBA")
+        if av is None:
+            av = Image.new("RGBA", (av_sz, av_sz), (accent[0], accent[1], accent[2], 220))
+            inits = str(art.get("name", "?"))[:2].upper()
+            ImageDraw.Draw(av).text((13, 15), inits, font=_pil_font(20, bold=True), fill=(255, 255, 255, 255))
+
+        cmask = Image.new("L", (av_sz, av_sz), 0)
+        ImageDraw.Draw(cmask).ellipse([0, 0, av_sz - 1, av_sz - 1], fill=255)
+        av.putalpha(cmask)
+        d.ellipse([cx - av_sz // 2 - 2, cy - av_sz // 2 - 2, cx + av_sz // 2 + 2, cy + av_sz // 2 + 2], fill=(255, 255, 255, 235))
+        panel.alpha_composite(av, (cx - av_sz // 2, cy - av_sz // 2))
+
+        nm = str(art.get("name", ""))
+        f_nm, tb_nm = _fit_text_font(d, nm, max_w=slot_w - 6, start_sz=13, min_sz=10, bold=True)
+        d.text((cx - (tb_nm[2] - tb_nm[0]) // 2 - tb_nm[0], 89), nm, font=f_nm, fill=(255, 240, 200, 255))
+    return panel
+
+
+MEDIA_BOX_X, MEDIA_BOX_Y = 586, 98
+MEDIA_BOX_W, MEDIA_BOX_H = 396, 344
+MOTION_FX_LIST = ("pop_up", "zoom_in", "zoom_out", "fade", "glitch", "slide_up")
+
+
+def _load_album_revival_assets(
+    ep_dir: Path,
+    seg: dict,
+    media_dir: Path,
+    cache_dir: Path,
+    box_w: int = MEDIA_BOX_W,
+    box_h: int = MEDIA_BOX_H,
+) -> Optional[Dict[str, Any]]:
+    """Pre-load animated playlist tiles, paginated collab portrait strips, and highlight song MV frames."""
+    if not seg.get("playlist_tracks"):
+        return None
+    sid = str(seg["id"])
+    accent = tuple(int(c) for c in seg.get("accent_rgb", [255, 90, 31]))
+    tracks = list(seg.get("playlist_tracks", []))
+    tracks_dir = media_dir / "tracks"
+    tiles: List[Image.Image] = []
+    for idx, tr in enumerate(tracks):
+        tp = tracks_dir / f"track_{idx + 1:02d}.png"
+        if not tp.exists():
+            alt = media_dir / f"evidence_{(idx % 3) + 1:02d}.png"
+            tp = alt if alt.exists() else tp
+        tiles.append(_render_album_track_tile(tr, idx, tp, accent, cache_dir, sid))
+
+    collabs = list(seg.get("collab_artists", []))
+    collabs_dir = media_dir / "collabs"
+    is_solo = bool(seg.get("is_solo", False))
+    solo_note = str(seg.get("solo_note", ""))
+    collab_pages: List[Image.Image] = []
+    if is_solo or not collabs:
+        collab_pages.append(_render_collab_page([], collabs_dir, accent, is_solo=True, solo_note=solo_note))
+    else:
+        for i in range(0, len(collabs), 5):
+            collab_pages.append(_render_collab_page(collabs[i : i + 5], collabs_dir, accent, is_solo=False))
+
+    hl_frames: List[np.ndarray] = []
+    hw = seg.get("highlight_window")
+    if isinstance(hw, dict) and hw.get("video"):
+        vp = Path(str(hw["video"]))
+        if not vp.is_absolute():
+            vp = (ep_dir / vp) if (ep_dir / vp).exists() else (ROOT_DIR / vp)
+        if vp.exists() and vp.stat().st_size > 10_000:
+            cmd = [
+                FFMPEG, "-hide_banner", "-loglevel", "error",
+                "-i", str(vp),
+                "-vf", f"scale={box_w}:{box_h}:force_original_aspect_ratio=increase,crop={box_w}:{box_h},fps={FPS}",
+                "-frames:v", "400",
+                "-f", "rawvideo", "-pix_fmt", "rgb24", "pipe:1",
+            ]
+            raw = subprocess.check_output(cmd)
+            fb = box_w * box_h * 3
+            for i in range(len(raw) // fb):
+                hl_frames.append(np.frombuffer(raw[i * fb : (i + 1) * fb], dtype=np.uint8).reshape((box_h, box_w, 3)).copy())
+
+    return {"tiles": tiles, "collab_pages": collab_pages, "hl_frames": hl_frames}
 
 
 def _render_rank_poster_card(seg: dict, cache_dir: Path) -> Tuple[Image.Image, Image.Image]:
@@ -327,10 +639,57 @@ def _render_rank_poster_card(seg: dict, cache_dir: Path) -> Tuple[Image.Image, I
     d.rounded_rectangle([MV_W - 28 - ew, 34, MV_W - 28, 72], radius=19, fill=(14, 17, 26, 225), outline=(accent[0], accent[1], accent[2], 220), width=2)
     d.text((MV_W - 28 - ew + 16, 44), era, font=f_era, fill=(255, 236, 178, 255) if is_champ else (238, 242, 252, 255))
 
-    # Artist English Hero Name
+    # Artist / Song English Hero Name (keep strictly left of MEDIA_BOX_X=586)
+    is_album_revival = bool(seg.get("playlist_tracks"))
     artist_en = str(seg.get("artist_en", "")).upper()
-    f_name = _pil_font(52 if len(artist_en) <= 12 else 44, bold=True)
-    d.text((34, 118), artist_en, font=f_name, fill=(255, 255, 255, 255))
+    if is_album_revival:
+        f_name, _ = _fit_text_font(d, artist_en, max_w=526, start_sz=44, min_sz=26, bold=True)
+        d.text((34, 108), artist_en, font=f_name, fill=(255, 255, 255, 255))
+
+        artist_km = str(seg.get("artist_km", ""))
+        if artist_km:
+            km_h6 = hashlib.md5(artist_km.encode("utf-8")).hexdigest()[:6]
+            km_im = render_khmer_flex(
+                artist_km,
+                cache_dir,
+                f"poster_km_{sid}_{km_h6}",
+                font_size=19,
+                max_width=526,
+                hex_color="FFD43B" if is_champ else "9CEBFF",
+                align="left",
+                shadow=1,
+                font_name="Battambang-Bold",
+            )
+            card.alpha_composite(km_im, (34, 156))
+
+        milestone = str(seg.get("milestone", ""))
+        if milestone:
+            ms_im = render_khmer_flex(
+                milestone,
+                cache_dir,
+                f"poster_chip_{sid}_0_v5",
+                font_size=15,
+                max_width=504,
+                hex_color="FFFFFF",
+                align="left",
+                shadow=0,
+                font_name="Battambang-Bold",
+            )
+            pw = min(532, ms_im.width + 26)
+            ph = max(32, ms_im.height + 10)
+            d.rounded_rectangle([34, 194, 34 + pw, 194 + ph], radius=11, fill=(16, 20, 30, 224), outline=(accent[0], accent[1], accent[2], 185), width=2)
+            card.alpha_composite(ms_im, (47, 194 + (ph - ms_im.height) // 2))
+
+        # Playlist showcase panel shell [34, 234, 566, 422] (animated tiles composite dynamically per frame)
+        d.rounded_rectangle([34, 234, 566, 422], radius=16, fill=(12, 15, 24, 210), outline=(accent[0], accent[1], accent[2], 165), width=2)
+        d.text((48, 242), "PLAYLIST TRACKS  •  SITHA FAVS IN GOLD", font=_pil_font(13, bold=True), fill=(255, 218, 92, 245))
+        monogram = str(seg.get("monogram", artist_en[:2] or "404")).upper()
+        vinyl = _build_vinyl_disc(monogram, accent, is_champion=is_champ, size=290)
+        return card, vinyl, 426
+
+    name_sz = 52 if len(artist_en) <= 11 else (42 if len(artist_en) <= 14 else 35)
+    f_name = _pil_font(name_sz, bold=True)
+    d.text((34, 122 if name_sz < 44 else 118), artist_en, font=f_name, fill=(255, 255, 255, 255))
 
     # Khmer Subtitle (prevent overlap with chips below via dynamic chip_y)
     artist_km = str(seg.get("artist_km", ""))
@@ -393,11 +752,6 @@ def _render_rank_poster_card(seg: dict, cache_dir: Path) -> Tuple[Image.Image, I
     monogram = str(seg.get("monogram", artist_en[:2] or "404")).upper()
     vinyl = _build_vinyl_disc(monogram, accent, is_champion=is_champ, size=290)
     return card, vinyl, bar_y_base
-
-
-MEDIA_BOX_X, MEDIA_BOX_Y = 586, 98
-MEDIA_BOX_W, MEDIA_BOX_H = 396, 344
-MOTION_FX_LIST = ("pop_up", "zoom_in", "zoom_out", "fade", "glitch", "slide_up")
 
 
 def _load_artist_media_pack(media_dir: Path, box_w: int = MEDIA_BOX_W, box_h: int = MEDIA_BOX_H) -> Optional[Dict[str, Any]]:
@@ -601,13 +955,78 @@ def _overlay_animated_poster(
     media_pack: Optional[Dict[str, Any]] = None,
     media_mask: Optional[np.ndarray] = None,
     rank_num: int = 10,
+    album_assets: Optional[Dict[str, Any]] = None,
+    playlist_reveal_times: Optional[List[float]] = None,
+    highlight_window: Optional[Dict[str, Any]] = None,
 ) -> np.ndarray:
-    """Composite live artist video/evidence + motion FX + vinyl emblem + stat bars onto poster card."""
+    """Composite live artist video/evidence + motion FX + animated playlist & highlight flash/spark onto poster card."""
     comp = base_card.copy()
     d = ImageDraw.Draw(comp)
 
-    # Animate 3 stat bars over first 0.90s
-    if stats:
+    if album_assets is not None:
+        # 1) Animated In-Order Playlist Pop-Up Grid (2 cols x 3 rows inside [34, 234, 566, 422])
+        tiles = album_assets.get("tiles", [])
+        n_total_tiles = len(tiles)
+        n_pages = max(1, (n_total_tiles + 5) // 6)
+        if n_pages == 1:
+            rev_times = playlist_reveal_times or []
+            for idx, tile in enumerate(tiles[:6]):
+                t_rev = float(rev_times[idx]) if idx < len(rev_times) else (0.5 + idx * 0.55)
+                if t < t_rev:
+                    continue
+                u_pop = min(1.0, (t - t_rev) / 0.34)
+                eu = _ease_out_back(u_pop)
+                col_i, row_i = idx % 2, idx // 2
+                tx = 44 + col_i * 260
+                ty_target = 266 + row_i * 50
+                ty = int(round(ty_target + (1.0 - eu) * 24.0))
+                sc = max(0.45, min(1.06, 0.55 + 0.45 * eu))
+                if abs(sc - 1.0) > 0.015:
+                    sw, sh = max(20, int(round(tile.width * sc))), max(10, int(round(tile.height * sc)))
+                    t_draw = tile.resize((sw, sh), Image.Resampling.LANCZOS)
+                    comp.alpha_composite(t_draw, (tx + (tile.width - sw) // 2, ty + (tile.height - sh) // 2))
+                else:
+                    comp.alpha_composite(tile, (tx, ty))
+        else:
+            page_dur = 5.8
+            t_pl = max(0.0, t_local - 0.35)
+            p_pl_idx = int(t_pl // page_dur) % n_pages
+            t_in_page = t_pl % page_dur
+            page_tiles = tiles[p_pl_idx * 6 : (p_pl_idx + 1) * 6]
+            for i, tile in enumerate(page_tiles):
+                t_trigger = i * 0.28
+                if t_in_page < t_trigger:
+                    continue
+                u_pop = min(1.0, (t_in_page - t_trigger) / 0.30)
+                eu = _ease_out_back(u_pop)
+                col_i, row_i = i % 2, i // 2
+                tx = 44 + col_i * 260
+                ty_target = 266 + row_i * 50
+                ty = int(round(ty_target + (1.0 - eu) * 24.0))
+                sc = max(0.45, min(1.06, 0.55 + 0.45 * eu))
+                if abs(sc - 1.0) > 0.015:
+                    sw, sh = max(20, int(round(tile.width * sc))), max(10, int(round(tile.height * sc)))
+                    t_draw = tile.resize((sw, sh), Image.Resampling.LANCZOS)
+                    comp.alpha_composite(t_draw, (tx + (tile.width - sw) // 2, ty + (tile.height - sh) // 2))
+                else:
+                    comp.alpha_composite(tile, (tx, ty))
+            d_pl = ImageDraw.Draw(comp)
+            s_num = p_pl_idx * 6 + 1
+            e_num = min(n_total_tiles, (p_pl_idx + 1) * 6)
+            pg_lbl = f"PAGE {p_pl_idx + 1}/{n_pages} ({s_num}-{e_num}/{n_total_tiles})"
+            f_pg = _pil_font(12, bold=True)
+            tb_pg = d_pl.textbbox((0, 0), pg_lbl, font=f_pg)
+            pg_w = tb_pg[2] - tb_pg[0]
+            d_pl.text((554 - pg_w - tb_pg[0], 242), pg_lbl, font=f_pg, fill=(255, 218, 92, 245))
+
+        # 2) Collaborating Artist Portrait Strip (or Solo Instrument Banner)
+        pages = album_assets.get("collab_pages", [])
+        if pages:
+            p_idx = int(t_local // 5.5) % len(pages)
+            comp.alpha_composite(pages[p_idx], (34, 428))
+        d = ImageDraw.Draw(comp)
+    elif stats:
+        # Animate 3 stat bars over first 0.90s
         fill_u = _ease_out_cubic(min(1.0, t_local / 0.90))
         bar_w_max = 374
         for idx, val in enumerate(stats[:3]):
@@ -615,8 +1034,37 @@ def _overlay_animated_poster(
             bw = max(14, int(round(bar_w_max * (float(val) / 100.0) * fill_u)))
             d.rounded_rectangle([126, ry + 4, 126 + bw, ry + 18], radius=7, fill=(accent[0], accent[1], accent[2], 245))
 
+    in_highlight = False
+    hl_title = ""
+    hl_prog = 0.0
+    if isinstance(highlight_window, dict) and float(highlight_window.get("start", -1)) <= t <= float(highlight_window.get("end", -1)):
+        in_highlight = True
+        hl_s = float(highlight_window["start"])
+        hl_e = float(highlight_window["end"])
+        hl_d = max(0.5, hl_e - hl_s)
+        hl_t = t - hl_s
+        hl_prog = max(0.0, min(1.0, hl_t / hl_d))
+        hl_title = str(highlight_window.get("title", "FAVORITE TRACK"))
+
     if media_pack is not None and media_mask is not None:
-        media_rgb, shot_badge = _sample_rank_media_frame(media_pack, rank_num, t_local, t, beat)
+        if in_highlight:
+            hl_vid = (album_assets or {}).get("hl_frames") or media_pack.get("video", [])
+            if hl_vid:
+                fi = int(round((t - float(highlight_window["start"])) * FPS)) % len(hl_vid)
+                raw_hl = hl_vid[fi]
+            else:
+                raw_hl = media_pack.get("stills", [np.zeros((MEDIA_BOX_H, MEDIA_BOX_W, 3), dtype=np.uint8)])[0]
+            t_in = t - float(highlight_window["start"])
+            t_rem = float(highlight_window["end"]) - t
+            if t_in < 0.55:
+                media_rgb = _apply_flash_spark_fx(raw_hl, t_in / 0.55, is_exit=False, beat=beat, seed=400 + rank_num)
+            elif t_rem < 0.36:
+                media_rgb = _apply_flash_spark_fx(raw_hl, 1.0 - (t_rem / 0.36), is_exit=True, beat=beat, seed=500 + rank_num)
+            else:
+                media_rgb = _zoom_crop_rgb(raw_hl, 1.03 + 0.03 * beat)
+            shot_badge = f"● FAV SONG: {hl_title[:22]}"
+        else:
+            media_rgb, shot_badge = _sample_rank_media_frame(media_pack, rank_num, t_local, t, beat)
         comp_rgb = np.array(comp.convert("RGB"), dtype=np.uint8, copy=True)
         roi = comp_rgb[MEDIA_BOX_Y : MEDIA_BOX_Y + MEDIA_BOX_H, MEDIA_BOX_X : MEDIA_BOX_X + MEDIA_BOX_W].astype(np.float32)
         blended = media_rgb.astype(np.float32) * media_mask + roi * (1.0 - media_mask)
@@ -624,14 +1072,19 @@ def _overlay_animated_poster(
         comp = Image.fromarray(comp_rgb, mode="RGB").convert("RGBA")
         d = ImageDraw.Draw(comp)
 
-        # Glowing rounded media frame stroke
+        # Glowing rounded media frame stroke (gold during favorite highlight playback!)
         glow_b = min(255, int(round(190 + 65 * beat)))
+        frame_col = (255, 212, 59, glow_b) if in_highlight else (accent[0], accent[1], accent[2], glow_b)
         d.rounded_rectangle(
             [MEDIA_BOX_X, MEDIA_BOX_Y, MEDIA_BOX_X + MEDIA_BOX_W - 1, MEDIA_BOX_Y + MEDIA_BOX_H - 1],
             radius=18,
-            outline=(accent[0], accent[1], accent[2], glow_b),
-            width=3,
+            outline=frame_col,
+            width=4 if in_highlight else 3,
         )
+        if in_highlight:
+            pb_x0, pb_x1, pb_y = MEDIA_BOX_X + 16, MEDIA_BOX_X + MEDIA_BOX_W - 16, MEDIA_BOX_Y + MEDIA_BOX_H - 12
+            d.rounded_rectangle([pb_x0, pb_y, pb_x1, pb_y + 5], radius=2, fill=(255, 255, 255, 80))
+            d.rounded_rectangle([pb_x0, pb_y, int(round(pb_x0 + (pb_x1 - pb_x0) * hl_prog)), pb_y + 5], radius=2, fill=(255, 212, 59, 250))
 
         # Clean top-left shot badge pill inside media box
         f_sh = _pil_font(15, bold=True)
@@ -696,7 +1149,7 @@ def render_top10_video(ep_dir: Path) -> Path:
 
     bg_path = ROOT_DIR / str(ep.get("background_image", "assets/background/img034.jpg"))
     chrome_premul, chrome_inv_a = _build_top10_header_chrome(str(ep["track_display"]), cache_dir)
-    studio_bg = Top10StudioBG(bg_path, chrome_premul, chrome_inv_a)
+    studio_bg = Top10StudioBG(bg_path, chrome_premul, chrome_inv_a, bg_style=str(ep.get("bg_style", "studio")))
 
     mv_mask = _build_rounded_mask(MV_W, MV_H, radius=22)
     glow_pad = 26
@@ -723,11 +1176,14 @@ def render_top10_video(ep_dir: Path) -> Path:
     cover_card, cover_vinyl = _render_top10_cover_card(ep, cache_dir)
     rank_posters: Dict[str, Tuple[Image.Image, Image.Image, int]] = {}
     rank_media: Dict[str, Optional[Dict[str, Any]]] = {}
+    rank_album_fx: Dict[str, Optional[Dict[str, Any]]] = {}
     caption_cards: Dict[str, Image.Image] = {}
     for s_idx, seg in enumerate(segments):
         if seg["type"] == "rank":
             rank_posters[seg["id"]] = _render_rank_poster_card(seg, cache_dir)
-            rank_media[seg["id"]] = _load_artist_media_pack(media_root / str(seg["id"]), MEDIA_BOX_W, MEDIA_BOX_H)
+            m_dir = media_root / str(seg["id"])
+            rank_media[seg["id"]] = _load_artist_media_pack(m_dir, MEDIA_BOX_W, MEDIA_BOX_H)
+            rank_album_fx[seg["id"]] = _load_album_revival_assets(ep_dir, seg, m_dir, cache_dir, MEDIA_BOX_W, MEDIA_BOX_H)
         for t_idx, turn in enumerate(seg["turns"]):
             caption_cards[f"turn_{s_idx}_{t_idx}"] = _render_caption_card(turn["caption"], turn["speaker"], cache_dir, f"turn_{s_idx}_{t_idx}")
 
@@ -812,6 +1268,9 @@ def render_top10_video(ep_dir: Path) -> Path:
                     media_pack=rank_media.get(seg["id"]),
                     media_mask=media_mask,
                     rank_num=int(seg.get("rank", 10)),
+                    album_assets=rank_album_fx.get(seg["id"]),
+                    playlist_reveal_times=seg.get("playlist_reveal_times"),
+                    highlight_window=seg.get("highlight_window"),
                 )
                 is_champ = int(seg.get("rank", 10)) <= 3
             else:

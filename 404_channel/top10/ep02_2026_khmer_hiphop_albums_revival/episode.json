@@ -1,0 +1,814 @@
+{
+  "episode_id": "ep02_2026_khmer_hiphop_albums_revival",
+  "title": "404 TOP 10 | 2026 Khmer Hip-Hop Albums, Mixtapes & EPs Revival",
+  "track_display": "Top 10 2026 Khmer Hip-Hop Albums, Mixtapes & EPs — 404 Channel",
+  "background_image": "404_channel/top10/asset/space_universe_bg.png",
+  "bg_style": "space_universe",
+  "cover_bg": "assets/background/img022.jpg",
+  "cover_khmer_title": "អាល់ប៊ុម & EP ហ៊ីបហបខ្មែរ ២០២៦!",
+  "thumb_bg_left": "assets/background/img022.jpg",
+  "thumb_bg_right": "assets/background/img035.jpg",
+  "thumb_bg_reel": "assets/background/img023.jpg",
+  "thumb_hook_km": "កំពូល Albums, Mixtab & Ep 2026",
+  "thumb_artist_line": "404 CHANNEL • KHMER HIP-HOP",
+  "thumb_mystery_km": "",
+  "voice_samples": {
+    "reaksa": "assets/voices/reactions/reaksa404.wav",
+    "sitha": "assets/voices/reactions/sitha404.wav"
+  },
+  "segments": [
+    {
+      "id": "00_intro",
+      "type": "intro",
+      "bgm_mood": "greeting",
+      "bgm_file": "404_channel/top10/asset/background_instrument/Legendary.mp3",
+      "section_label": "404 TOP 10 INTRO",
+      "chapter_title": "បើកឆាក | Top 10 2026 Khmer Hip-Hop Albums, Mixtapes & EPs",
+      "accent_rgb": [255, 90, 31],
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bone-crack.mp3", "at_sec": 0.06, "max_dur": 0.80, "gain": 0.42 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "greeting",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "សួស្តីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់ ថបថេន អេភីសូដថ្មី របស់ឆានែល បួនសូន្យបួន! ខ្ញុំរក្សា ឬ អាឡិច!",
+          "caption": "សួស្តី! ស្វាគមន៍មកកាន់ 404 TOP 10 EP2 — ខ្ញុំ រក្សា (Alex)!",
+          "sfx": { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.55, "gain": 0.44 }
+        },
+        {
+          "speaker": "sitha",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "ហើយខ្ញុំស៊ីថា! ថ្ងៃនេះយើងមកដាក់ចំណាត់ថ្នាក់ អាល់ប៊ុម មិចថេប និង អ៊ីភី ហ៊ីបហបខ្មែរ ឆ្នាំពីរពាន់ម្ភៃប្រាំមួយ ទាំងដប់ស្នាដៃដែលផ្ទុះខ្លាំងបំផុតតាមការវាយតម្លៃរបស់ បួនសូន្យបួន! តោះចាប់ផ្តើមពីលេខដប់!",
+          "caption": "ខ្ញុំ ស៊ីថា! Top 10 2026 Khmer Hip-Hop Albums, Mixtapes & EPs Revival (404 Rate) — #10!",
+          "sfx": { "file": "assets/sound_meme/vine-boom-meme_cCCpxZG.mp3", "at_end": true, "offset_sec": -0.18, "max_dur": 0.95, "gain": 0.46 }
+        }
+      ]
+    },
+    {
+      "id": "01_rank10_legendary",
+      "type": "rank",
+      "rank": 10,
+      "artist_en": "LEGENDARY EP",
+      "artist_km": "កៅ ពន្លឺ (Koa Punleur) • ៦ បទ + Young Artists",
+      "monogram": "KP",
+      "era_label": "KOA PUNLEUR • 6-TRACK EP",
+      "accent_rgb": [255, 138, 42],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/Legendary.mp3",
+      "section_label": "RANK #10 • LEGENDARY EP",
+      "chapter_title": "#10 Legendary EP — Koa Punleur (កៅ ពន្លឺ)",
+      "is_solo": false,
+      "playlist_tracks": [
+        { "title": "ទៅមុន", "is_fav": true },
+        { "title": "ចក្រវាល", "is_fav": false },
+        { "title": "Fly High", "is_fav": false },
+        { "title": "ទៅណា?", "is_fav": false },
+        { "title": "Dollar", "is_fav": false },
+        { "title": "2U", "is_fav": false }
+      ],
+      "collab_artists": [
+        { "name": "Koa Punleur", "slug": "punleur" },
+        { "name": "Ranngo", "slug": "ranngo" },
+        { "name": "Jze Roi", "slug": "jzeroi" },
+        { "name": "Twnty Ten", "slug": "twntyten" },
+        { "name": "Toro", "slug": "toro" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 7.5,
+        "title": "ទៅមុន — Koa Punleur & Young Collabs",
+        "artist": "Koa Punleur ft. Ranngo, Jze Roi, Twnty Ten, Toro",
+        "audio": "output/artist_media/01_rank10_legendary/highlight_audio.mp3",
+        "video": "output/artist_media/01_rank10_legendary/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/capture_sound.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.90, "gain": 0.45 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "លេខដប់ គឺ អ៊ីភី ឡេជេនដឺរី របស់ កៅ ពន្លឺ! គាត់បានបើកឱកាសសហការជាមួយតារាវ័យក្មេងដូចជា រ៉ាន់ហ្គោ ជេហ្ស៊ី រ៉ោយ ធ្វេនធីថេន និង តូរ៉ូ ក្នុងបទទាំងប្រាំមួយ គឺ ទៅមុន ចក្រវាល ហ្វ្លាយហាយ ទៅណា ដុល្លារ និង ធូយូ!",
+          "caption": "#10 LEGENDARY EP — Koa Punleur ft. Ranngo, Jze Roi, Twnty Ten & Toro (៦ បទ)"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "បទដែលខ្ញុំចូលចិត្តខ្លាំងគឺបទ ទៅមុន!",
+          "caption": "បទដែលខ្ញុំចូលចិត្តខ្លាំង «ទៅមុន»!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "ភ្លេងនិងការបញ្ចូលជំនាន់ថ្មីរបស់ កៅ ពន្លឺ ពិតជាម៉ាអែមហ្មង!",
+          "caption": "ការជ្រោមជ្រែងតារាវ័យក្មេងខ្មែរពិតជាមានតម្លៃ!"
+        }
+      ]
+    },
+    {
+      "id": "02_rank09_starblvd",
+      "type": "rank",
+      "rank": 9,
+      "artist_en": "STAR BLVD EP",
+      "artist_km": "ជេហ្ស៊ី រ៉ោយ (Jze Roi) • ៥ បទ Solo + ភ្លេងខ្មែរ",
+      "monogram": "JR",
+      "era_label": "JZE ROI • SOLO EP + KHMER VIBE",
+      "accent_rgb": [56, 200, 152],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/StarBLVD.mp3",
+      "section_label": "RANK #9 • STAR BLVD EP",
+      "chapter_title": "#9 Star BLVD EP — Jze Roi (ជេហ្ស៊ី រ៉ោយ)",
+      "is_solo": true,
+      "solo_note": "Solo 5-Track EP • Bright Flow + Traditional Khmer Instruments",
+      "playlist_tracks": [
+        { "title": "Star Prophecy", "is_fav": true },
+        { "title": "Green Product", "is_fav": false },
+        { "title": "Story About Her", "is_fav": false },
+        { "title": "Hollywood Scars", "is_fav": false },
+        { "title": "Lost In Nature", "is_fav": false }
+      ],
+      "collab_artists": [
+        { "name": "Jze Roi (Solo)", "slug": "jzeroi" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 7.5,
+        "title": "Star Prophecy — Jze Roi (Star BLVD EP)",
+        "artist": "Jze Roi (Solo Project)",
+        "audio": "output/artist_media/02_rank09_starblvd/highlight_audio.mp3",
+        "video": "output/artist_media/02_rank09_starblvd/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/anime-wow-sound.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.44 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ចំណាត់ថ្នាក់លេខប្រាំបួន បានទៅលើ អ៊ីភី ស្តារ ប៊ូលេវ៉ាដ របស់ ជេហ្ស៊ី រ៉ោយ! នេះជាសូឡូអាល់ប៊ុម ដែលមានប្រាំបទ ដោយគាត់បង្ហាញ Bright Flow រួមជាមួយឧបករណ៍ភ្លេងខ្មែរដ៏ពីរោះ!",
+          "caption": "#9 STAR BLVD EP — Jze Roi (ជេហ្ស៊ី រ៉ោយ) | Solo 5 បទ + ឧបករណ៍ភ្លេងខ្មែរ!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "បទដូចជា ស្តារ ប្រូហ្វេស៊ី គឺលាយភ្លេងបុរាណជាមួយហ៊ីបហបសម័យថ្មីបានល្អណាស់!",
+          "caption": "Highlight: Star Prophecy — Bright Flow + ភ្លេងខ្មែរ!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "ប្រាំបទសុទ្ធតែសូឡូ តែគុណភាពផលិតស្តង់ដារខ្ពស់មែនទែន!",
+          "caption": "Jze Roi បង្ហាញស្នាដៃ Solo EP ប្រកបដោយអត្តសញ្ញាណ!"
+        }
+      ]
+    },
+    {
+      "id": "03_rank08_omega",
+      "type": "rank",
+      "rank": 8,
+      "artist_en": "OMEGA EP",
+      "artist_km": "Changster • Omega EP (ft. Stezzy & Sunny)",
+      "monogram": "OM",
+      "era_label": "CHANGSTER • STEZZY & SUNNY",
+      "accent_rgb": [235, 87, 87],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/Omega.mp3",
+      "section_label": "RANK #8 • OMEGA EP",
+      "chapter_title": "#8 Omega EP — Changster ft. Stezzy & Sunny",
+      "is_solo": false,
+      "playlist_tracks": [
+        { "title": "No Disrespect", "is_fav": false },
+        { "title": "Invasion", "is_fav": false },
+        { "title": "In Love", "is_fav": false },
+        { "title": "Flow 101", "is_fav": false },
+        { "title": "Cancer of Life", "is_fav": false },
+        { "title": "Awaken", "is_fav": false },
+        { "title": "Theat Mnus", "is_fav": false },
+        { "title": "Ultimatum", "is_fav": true }
+      ],
+      "collab_artists": [
+        { "name": "Stezzy", "slug": "stezzy" },
+        { "name": "Sunny", "slug": "sunny" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 11.0,
+        "title": "Ultimatum — Changster Shoutout OGs",
+        "artist": "Changster — HENG, KmengKhmer, GMengz & Khmer1Jivit",
+        "audio": "output/artist_media/03_rank08_omega/highlight_audio.mp3",
+        "video": "output/artist_media/03_rank08_omega/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/vine-boom-meme_cCCpxZG.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.44 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "cool",
+          "text": "លេខប្រាំបី គឺ អ៊ីភី អូមេហ្គា របស់ ឆាងស្ទើ ដែលមានការសហការជាមួយ ស្តេស៊ី និង សាន់នី! ក្នុងអាល់ប៊ុមនេះ គាត់បានរៀបរាប់ពីជីវិតខ្លួនឯងតាមរយៈហ្វ្លូក្នុងបទ ធាតុមនុស្ស អាវេកខេន និង ហ្វ្លូ វ័នអូរវ័ន!",
+          "caption": "#8 OMEGA EP — Changster ft. Stezzy & Sunny | Theat Mnus · Awaken · Flow 101"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "ជាពិសេសបទ អាល់ទីម៉ាទឹម គាត់បានដឹងគុណរៀមច្បងដូចជា ហេង ក្មេងខ្មែរ ជីម៉េង និង ខ្មែរមួយជីវិត!",
+          "caption": "បទ «Ultimatum» — ដឹងគុណ H.E.N.G, ក្មេងខ្មែរ, GMengz, ខ្មែរមួយជីវិត!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "respect រៀមច្បងពេញទំហឹង! ទំនុកច្រៀងពិតជាមានទម្ងន់មែន!",
+          "caption": "Respect! អត្ថន័យដឹងគុណរៀមច្បងក្នុងបទ Ultimatum!"
+        }
+      ]
+    },
+    {
+      "id": "04_rank07_legacycode",
+      "type": "rank",
+      "rank": 7,
+      "artist_en": "THE LEGACY CODE",
+      "artist_km": "La Cima Cartel • ១៥ បទ · Young Blud & Rain Drop",
+      "monogram": "LC",
+      "era_label": "LA CIMA • 15-TRACK ALBUM",
+      "accent_rgb": [245, 166, 35],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/TheLagacyCode.mp3",
+      "section_label": "RANK #7 • THE LEGACY CODE",
+      "chapter_title": "#7 The Legacy Code Album — La Cima (១៥ បទ)",
+      "is_solo": false,
+      "playlist_tracks": [
+        { "title": "Money Talks", "is_fav": false },
+        { "title": "SOSSIDE", "is_fav": false },
+        { "title": "could be Us", "is_fav": false },
+        { "title": "Rain Drop", "is_fav": true },
+        { "title": "1 Out 1", "is_fav": false },
+        { "title": "29", "is_fav": false },
+        { "title": "Sometimes", "is_fav": false },
+        { "title": "Enough", "is_fav": false },
+        { "title": "YCannot", "is_fav": false },
+        { "title": "Can?", "is_fav": false },
+        { "title": "Mirror", "is_fav": false },
+        { "title": "Honey", "is_fav": false },
+        { "title": "Muy Muy", "is_fav": false },
+        { "title": "Young Blud", "is_fav": true },
+        { "title": "CAP", "is_fav": false }
+      ],
+      "collab_artists": [
+        { "name": "All3rgy", "slug": "all3rgy" },
+        { "name": "Mut Phearin", "slug": "phearin" },
+        { "name": "YCN Rakhie", "slug": "rakhie" },
+        { "name": "YCN Dizzy", "slug": "dizzy" },
+        { "name": "Hasha", "slug": "hasha" },
+        { "name": "YCN Tomie", "slug": "tomie" },
+        { "name": "NPN", "slug": "npn" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 8.0,
+        "title": "Young Blud & Rain Drop — La Cima Highlight",
+        "artist": "La Cima Cartel (The Legacy Code)",
+        "audio": "output/artist_media/04_rank07_legacycode/highlight_audio.mp3",
+        "video": "output/artist_media/04_rank07_legacycode/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/capture_sound.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.44 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "លេខប្រាំពីរ គឺអាល់ប៊ុម ដឹ ឡេហ្គាស៊ី កូដ របស់ក្រុម ឡាស៊ីម៉ា! មានរហូតដល់ដប់ប្រាំបទពេញ ដែលសុទ្ធតែប្រមូលផ្តុំស្នាដៃសមាជិកទាំងអស់ក្នុងក្រុម!",
+          "caption": "#7 THE LEGACY CODE — La Cima Album (១៥ បទពេញ!)"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "cool",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "បទដែលខ្ញុំចូលចិត្តជាងគេក្នុងអាល់ប៊ុមនេះ គឺបទ យ៉ាំង ប្លាត់ និងបទ រ៉េន ដ្រប!",
+          "caption": "បទដែលខ្ញុំចូលចិត្ត: «Young Blud» & «Rain Drop»!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "persuasive",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "អូខេ! ខំមិនបទដែរអ្នកទាំងអស់គ្នាចូលចិត្តក្នុងអាល់ប៊ុមនេះ ផងណា!",
+          "caption": "Comment បទដែលអ្នកទាំងអស់គ្នាចូលចិត្តក្នុងអាល់ប៊ុមនេះ ផងណា!"
+        }
+      ]
+    },
+    {
+      "id": "05_rank06_93album",
+      "type": "rank",
+      "rank": 6,
+      "artist_en": "93 ALBUM",
+      "artist_km": "KingChi (CG) • ១០ បទ · បង្វឹក & សហការ Rapper Fighter",
+      "monogram": "93",
+      "era_label": "KINGCHI • CG MOVEMENT",
+      "accent_rgb": [230, 68, 122],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/93.mp3",
+      "section_label": "RANK #6 • 93 ALBUM",
+      "chapter_title": "#6 93 Album — KingChi (CG Movement • ១០ បទ)",
+      "is_solo": false,
+      "playlist_tracks": [
+        { "title": "Unpredictable", "is_fav": true },
+        { "title": "Reason of Life", "is_fav": true },
+        { "title": "Responsibility", "is_fav": false },
+        { "title": "3/4 Cypher", "is_fav": false },
+        { "title": "93 Intro", "is_fav": false },
+        { "title": "Can I?", "is_fav": false }
+      ],
+      "collab_artists": [
+        { "name": "KingChi", "slug": "kingchi" },
+        { "name": "Tee Yaa", "slug": "teeyaa" },
+        { "name": "Li Tianfu", "slug": "litianfu" },
+        { "name": "Bross La", "slug": "brossla" },
+        { "name": "NPN", "slug": "npn" },
+        { "name": "Punleur Koa", "slug": "punleur" },
+        { "name": "HENG (MC)", "slug": "heng" },
+        { "name": "Juvie (Prod)", "slug": "juvie" },
+        { "name": "Vuthea", "slug": "vuthea" },
+        { "name": "Socheat", "slug": "socheat" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 8.0,
+        "title": "Unpredictable & Reason of Life — KingChi (93 Album)",
+        "artist": "KingChi ft. Bross La & Li Tianfu",
+        "audio": "output/artist_media/05_rank06_93album/highlight_audio.mp3",
+        "video": "output/artist_media/05_rank06_93album/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/anime-wow-sound.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.44 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "លេខប្រាំមួយ គឺអាល់ប៊ុម កៅសិបបី របស់ ឃីងឈី ពី ស៊ីជី មូហ្វមឹន! ដប់បទដែលសហការជាមួយ ធីយ៉ា ប្រូឌ្យូស័រ ស៊ីជី, លី ធៀនហ្វ៊ូ សិស្សពី the rapper cambodia, ប្រូសឡា អ្នកមានគុណនិងជាមេ ស៊ីជី, អឹនភីអឹន និង កៅ ពន្លឺ!",
+          "caption": "#6 93 ALBUM — KingChi (១០ បទ) ft. Tee Yaa, Li Tianfu, Bross La, NPN & Punleur Koa"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "ហើយចុងក្រោយថែមទាំងជុំមិត្តរួមការងារ រ៉េបភើហ្វៃធើ ដូចជា ហេង ជាអឹមស៊ី, ជូវី ប្រូឌ្យូស័រ និងគ្រូបង្វឹក វុទ្ធា សុជាតិ ពន្លឺ! បទដែលខ្ញុំចូលចិត្តគឺ អាន់ព្រីឌីកថឹប៊ល និង រីហ្សិន អហ្វ ឡាយហ្វ៍!",
+          "caption": "បូកក្រុម Rapper Fighter (HENG, Juvie, Vuthea, Socheat, Punleur)! Play: Unpredictable!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "ការរួមបញ្ចូលគ្រួសារ ស៊ីជី និង រ៉េបភើហ្វៃធើ ក្នុងអាល់ប៊ុម កៅសិបបី ពិតជាពិសេសណាស់!",
+          "caption": "CG Movement x Rapper Fighter Legacy!"
+        }
+      ]
+    },
+    {
+      "id": "06_rank05_oneshot",
+      "type": "rank",
+      "rank": 5,
+      "artist_en": "ONESHOT MIXTAPE",
+      "artist_km": "YCN Tomie (La Cima) • ១០ បទ · Locked In & Steppin",
+      "monogram": "OS",
+      "era_label": "YCN TOMIE • 10-TRACK MIXTAPE",
+      "accent_rgb": [155, 92, 246],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/OneShot.mp3",
+      "section_label": "RANK #5 • ONESHOT MIXTAPE",
+      "chapter_title": "#5 OneShot Mixtape — YCN Tomie (១០ បទ)",
+      "is_solo": false,
+      "playlist_tracks": [
+        { "title": "Locked In", "is_fav": true },
+        { "title": "Steppin", "is_fav": true },
+        { "title": "OneShot", "is_fav": false },
+        { "title": "V.I.P", "is_fav": false },
+        { "title": "Nonstop", "is_fav": false },
+        { "title": "Overthinking", "is_fav": false }
+      ],
+      "collab_artists": [
+        { "name": "YCN Tomie", "slug": "tomie" },
+        { "name": "Tep Piseth", "slug": "teppiseth" },
+        { "name": "Changster", "slug": "changster" },
+        { "name": "H.E.N.G", "slug": "heng" },
+        { "name": "Dia", "slug": "dia" },
+        { "name": "NPN", "slug": "npn" },
+        { "name": "YCN Rakhie", "slug": "rakhie" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 7.5,
+        "title": "Locked In & Steppin — YCN Tomie (OneShot)",
+        "artist": "YCN Tomie (La Cima)",
+        "audio": "output/artist_media/06_rank05_oneshot/highlight_audio.mp3",
+        "video": "output/artist_media/06_rank05_oneshot/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/capture_sound.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.44 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ចូលដល់ថបហ្វាយ លេខប្រាំ គឺមិចថេប វ័នសត របស់ វ៉ាយស៊ីអិន ថូមី សមាជិកក្រុម ឡាស៊ីម៉ា! ដប់បទនេះមានសហការជាមួយ ទេព ពិសិដ្ឋ, ឆាងស្ទើ និង ហេង, ដៃយ និង អឹនភីអឹន ព្រមទាំងមិត្តរួមក្រុម វ៉ាយស៊ីអិន រ៉ាឃី!",
+          "caption": "#5 ONESHOT MIXTAPE — YCN Tomie (១០ បទ) ft. Tep Piseth, Changster, HENG, Dia, NPN & Rakhie"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "cool",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "បទដែលខ្ញុំចាក់ស្តាប់រាល់ថ្ងៃ គឺ ឡក់ អ៊ីន និង ស្ទេបភីន!",
+          "caption": "បទដែលខ្ញុំចូលចិត្ត: «Locked In» & «Steppin»!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "បេតប៉ះហ្វ្លូ ថូមី លើមិចថេបនេះ គឺស្លូកក៏អែម ញាប់ក៏ដាច់!",
+          "caption": "YCN Tomie កំពុងបង្ហាញកម្រិតកំពូលក្នុងឆ្នាំ ២០២៦!"
+        }
+      ]
+    },
+    {
+      "id": "07_rank04_iiblue",
+      "type": "rank",
+      "rank": 4,
+      "artist_en": "II:BLUE EP (BLUE V2)",
+      "artist_km": "Jady • Blue វគ្គ ២ (៥ បទ) · ft. YuuHai",
+      "monogram": "BL",
+      "era_label": "JADY • BLUE PART 2 EP",
+      "accent_rgb": [54, 146, 255],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/iiblue.mp3",
+      "section_label": "RANK #4 • II:BLUE (BLUE វគ្គ ២)",
+      "chapter_title": "#4 ii:blue (Blue វគ្គ ២) EP — Jady ft. YuuHai",
+      "is_solo": false,
+      "playlist_tracks": [
+        { "title": "VETANEA", "is_fav": false },
+        { "title": "FAR AWAY", "is_fav": false },
+        { "title": "MA LYFE", "is_fav": false },
+        { "title": "NEAR ME (feat. YUUHAI)", "is_fav": true },
+        { "title": "KRYPTONITE", "is_fav": true }
+      ],
+      "collab_artists": [
+        { "name": "Jady", "slug": "jady" },
+        { "name": "YuuHai", "slug": "yuuhai" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 7.5,
+        "title": "Near Me & Kryptonite — Jady (ii:blue)",
+        "artist": "Jady ft. YuuHai",
+        "audio": "output/artist_media/07_rank04_iiblue/highlight_audio.mp3",
+        "video": "output/artist_media/07_rank04_iiblue/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/blush-rizz-sound.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.44 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "លេខបួន បានទៅលើ អ៊ីភី ប្ល៊ូ វគ្គ ពីរ របស់ ជេឌី! អ៊ីភីនេះមានប្រាំបទ និងសហការជាមួយមិត្តភក្តិជិតស្និទ្ធរបស់គាត់គឺ យូហៃ ដែលចេញមេឡូឌីរំជួលចិត្ត!",
+          "caption": "#4 ii:blue (Blue វគ្គ ២) EP — Jady ft. YuuHai (៥ បទ)"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "ខ្ញុំជាប់ចិត្តបទ នៀរ មី និង គ្រីបតូណាយ ខ្លាំងមែនទែន!",
+          "caption": "បទដែលខ្ញុំចូលចិត្ត: «Near Me» & «Kryptonite»!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "វ៉ូខល អរអែនប៊ី លាយរ៉េបរបស់ ជេឌី និង យូហៃ ស៊ីចង្វាក់គ្នាល្អឥតខ្ចោះ!",
+          "caption": "Melodic Trap & R&B Vibe ដ៏ទាក់ទាញ!"
+        }
+      ]
+    },
+    {
+      "id": "08_rank03_playtowin",
+      "type": "rank",
+      "rank": 3,
+      "artist_en": "PLAY TO WIN EP",
+      "artist_km": "ទេព ពិសិដ្ឋ (Tep Piseth) • Solo ៤ បទ + ខ្លុយ រនាត ឈឹង",
+      "monogram": "TP",
+      "era_label": "TEP PISETH • SOLO + KHMER INSTRUMENTS",
+      "accent_rgb": [255, 194, 48],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/PlaytoWin.mp3",
+      "section_label": "RANK #3 • PLAY TO WIN EP",
+      "chapter_title": "#3 Play to Win EP — Tep Piseth (Solo + ភ្លេងខ្មែរ)",
+      "is_solo": true,
+      "solo_note": "Solo EP (4 Tracks) • Khmer Flute (Khloy), Roneat & Ching",
+      "playlist_tracks": [
+        { "title": "លេខមួយ", "is_fav": false },
+        { "title": "ដប់បីឆ្នាំ", "is_fav": false },
+        { "title": "ដំណើរជីវិត", "is_fav": true },
+        { "title": "បទពិសោធន៍ដំបូង", "is_fav": true }
+      ],
+      "collab_artists": [
+        { "name": "Tep Piseth (Solo)", "slug": "teppiseth" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 8.0,
+        "title": "ដំណើរជីវិត & បទពិសោធន៍ដំបូង — Tep Piseth",
+        "artist": "Tep Piseth (Play to Win Solo EP)",
+        "audio": "output/artist_media/08_rank03_playtowin/highlight_audio.mp3",
+        "video": "output/artist_media/08_rank03_playtowin/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/anime-wow-sound.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.45 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "ឈានចូលថបស្រី លេខបី គឺ អ៊ីភី ផ្លេ ធូ វីន របស់ ទេព ពិសិដ្ឋ! មានបួនបទសុទ្ធតែសូឡូ គ្មានការសហការទេ តែអស្ចារ្យត្រង់គាត់ប្រើឧបករណ៍ភ្លេងខ្មែរដូចជា ខ្លុយ រនាត ឈឹង និងឧបករណ៍បុរាណជាច្រើនទៀត!",
+          "caption": "#3 PLAY TO WIN EP — Tep Piseth (Solo ៤ បទ) | ខ្លុយ · រនាត · ឈឹង & ភ្លេងខ្មែរ!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "បទដែលខ្ញុំស្តាប់ហើយព្រឺសម្បុរ គឺបទ ដំណើរជីវិត និង បទពិសោធន៍ដំបូង!",
+          "caption": "បទដែលខ្ញុំចូលចិត្ត: «ដំណើរជីវិត» & «បទពិសោធន៍ដំបូង»!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "សូឡូតែបួនបទប៉ុណ្ណោះ តែនាំព្រលឹងឧបករណ៍ភ្លេងខ្មែរចូលហ៊ីបហបបានកម្រិតកំពូល!",
+          "caption": "មរតកតន្ត្រីខ្មែររស់រវើកក្នុងបទរ៉េបសម័យថ្មី!"
+        }
+      ]
+    },
+    {
+      "id": "09_rank02_gmzway",
+      "type": "rank",
+      "rank": 2,
+      "artist_en": "GMZ WAY ALBUM",
+      "artist_km": "GMengz • ១០ បទ · ft. 4Len & Dia (Alaindelon · UFO)",
+      "monogram": "GZ",
+      "era_label": "GMENGZ • 10-TRACK ALBUM",
+      "accent_rgb": [24, 214, 168],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/GMZWay.mp3",
+      "section_label": "RANK #2 • GMZ WAY ALBUM",
+      "chapter_title": "#2 GMZ Way Album — GMengz ft. 4Len & Dia",
+      "is_solo": false,
+      "playlist_tracks": [
+        { "title": "Alaindelon", "is_fav": true },
+        { "title": "UFO", "is_fav": true },
+        { "title": "Outdahood", "is_fav": true },
+        { "title": "GMZ Way", "is_fav": false },
+        { "title": "Kala Karo", "is_fav": false },
+        { "title": "Out of Time", "is_fav": false }
+      ],
+      "collab_artists": [
+        { "name": "GMengz", "slug": "gmengz" },
+        { "name": "4Len", "slug": "4len" },
+        { "name": "Dia", "slug": "dia" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 1,
+        "dur": 8.0,
+        "title": "Alaindelon / UFO / Outdahood — GMengz",
+        "artist": "GMengz ft. 4Len & Dia",
+        "audio": "output/artist_media/09_rank02_gmzway/highlight_audio.mp3",
+        "video": "output/artist_media/09_rank02_gmzway/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/capture_sound.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.45 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "ចំណាត់ថ្នាក់លេខពីរ បានទៅលើអាល់ប៊ុម ជីអឹមហ្ស៊ី វេ របស់ ជីម៉េង! ដប់បទដែលគាត់សហការជាមួយ ហ្វ័រឡេន និង ដៃយ បង្ហាញ Bright Flow និងចង្វាក់ប្លែកគ្មានពីរតាមស្ទីល ជីម៉េង!",
+          "caption": "#2 GMZ WAY ALBUM — GMengz (១០ បទ) ft. 4Len & Dia | Bright Flow & Rhythm!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "បទដែលខ្ញុំស្រលាញ់បំផុត គឺ អាឡាំងដឺឡុង, យូអេហ្វអូ និង អៅត៍ដាហ៊ូដ!",
+          "caption": "បទដែលខ្ញុំចូលចិត្ត: «Alaindelon», «UFO» & «Outdahood»!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "ដប់បទពេញនៃ ជីអឹមហ្ស៊ី វេ គឺសុទ្ធតែបេតលោត និងហ្វ្លូចាក់ចំបេះដូងយុវវ័យ!",
+          "caption": "Unique Flow & Energy លំដាប់កំពូលពី GMengz!"
+        }
+      ]
+    },
+    {
+      "id": "10_rank01_4life5back",
+      "type": "rank",
+      "rank": 1,
+      "artist_en": "4LIFE5BACK ALBUM",
+      "artist_km": "4T5 (BMC ភូមិពីរ) • ១៧ បទ · ft. MC Sey (2024–2026 Direct Sale)",
+      "monogram": "4T5",
+      "era_label": "BMC PHUM 2 • 17-TRACK CHAMPION",
+      "accent_rgb": [255, 212, 59],
+      "card_bg": "404_channel/top10/asset/space_universe_bg.png",
+      "bgm_file": "404_channel/top10/asset/background_instrument/4Life5Back.mp3",
+      "section_label": "CHAMPION #1 • 4LIFE5BACK",
+      "chapter_title": "#1 4Life5Back Album — 4T5 ft. MC Sey (១៧ បទ)",
+      "is_solo": false,
+      "playlist_tracks": [
+        { "title": "Move 4This", "is_fav": true },
+        { "title": "V Got No Time", "is_fav": true },
+        { "title": "Doch Jing", "is_fav": true },
+        { "title": "4Life5Back", "is_fav": false },
+        { "title": "BMC ភូមិពីរ", "is_fav": false },
+        { "title": "Underground Legacy", "is_fav": false }
+      ],
+      "collab_artists": [
+        { "name": "4T5 (BMC)", "slug": "4t5" },
+        { "name": "MC Sey", "slug": "mcsey" }
+      ],
+      "highlight_clip": {
+        "after_turn_idx": 2,
+        "dur": 8.0,
+        "title": "Move 4This / V Got No Time / Doch Jing — 4T5",
+        "artist": "4T5 ft. MC Sey (BMC ភូមិពីរ)",
+        "audio": "output/artist_media/10_rank01_4life5back/highlight_audio.mp3",
+        "video": "output/artist_media/10_rank01_4life5back/highlight_clip.mp4",
+        "entry_sfx": "assets/sound_meme/vine-boom-meme_cCCpxZG.mp3"
+      },
+      "sfx_cues": [
+        { "file": "assets/sound_meme/anime-wow-sound.mp3", "at_sec": 0.06, "max_dur": 1.25, "gain": 0.50 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "cool",
+          "text": "និងចំណាត់ថ្នាក់លេខមួយ អាល់ប៊ុមប្រចាំឆ្នាំ គឺ ហ្វ័រឡាយ ហ្វាយប៊ែក របស់ ហ្វ័រធីហ្វាយ! ដប់ប្រាំពីរបទសហការជាមួយ អឹមស៊ី សី អតីតមិត្តរួមការងារនៅ ស៊ីជី!",
+          "caption": "👑 #1 4LIFE5BACK — 4T5 ft. MC Sey (១៧ បទ) | Underground Champion!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "cool",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "តារា អាន់ដឺក្រោន រូបនេះបាននាំហ្វ្លូ និងសំឡេងឯករាជ្យពី បន្ទាយមានជ័យ ភូមិពីរ ទៅកាន់ពិភពលោក!",
+          "caption": "Underground Flow ពី BMC ភូមិពីរ ទៅកាន់ពិភពលោក!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "បទល្បីដែលខ្ញុំពេញចិត្តបំផុតគឺ មូហ្វ ហ្វ័រឌីស, វី ហ្កត់ ណូ ថាម និង ដូចចឹង!",
+          "caption": "បទដែលខ្ញុំចូលចិត្ត: «Move 4This», «V Got No Time» & «Doch Jing»!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "គួរកត់សម្គាល់ថា អាល់ប៊ុមនេះប្រកាសតាំងពីឆ្នាំពីរពាន់ម្ភៃបួន និងមិនទាន់ផុសលើ យូធូប ឬ ស្ព័រធីហ្វាយ នៅឡើយទេ គឺគាត់លក់ផ្ទាល់តាមអនឡាញរហូតដល់ចុងឆ្នាំពីរពាន់ម្ភៃប្រាំមួយ តែស្នាដៃពិតជាលំដាប់កំពូលមែន!",
+          "caption": "ប្រកាសតាំងពី ២០២៤ • លក់ផ្ទាល់ Online ដល់ចុង ២០២៦ (មិនទាន់ចុះ Platform ធំៗ)!"
+        }
+      ]
+    },
+    {
+      "id": "11_outro",
+      "type": "outro",
+      "bgm_mood": "byebye",
+      "bgm_file": "404_channel/top10/asset/background_instrument/4Life5Back.mp3",
+      "section_label": "404 OUTRO",
+      "chapter_title": "សន្និដ្ឋាន & Comment អាល់ប៊ុមលេខ ១ របស់អ្នក",
+      "accent_rgb": [255, 90, 31],
+      "subscribe_overlay": {
+        "at_turn_idx": 0,
+        "offset_sec": 0.45,
+        "video": "assets/socail-medais/subscribe_green_screen.mp4",
+        "sfx_hits": [
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.00, "max_dur": 0.45, "gain": 0.62 },
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.67, "max_dur": 0.45, "gain": 0.66 },
+          { "file": "assets/sound_meme/whatsapp-notification.mp3", "at_sec": 2.33, "max_dur": 0.85, "gain": 0.58 }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "persuasive",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "តើក្នុងចំណោម អាល់ប៊ុម មិចថេប និង អ៊ីភី ហ៊ីបហបខ្មែរទាំងដប់នេះ អ្នកចូលចិត្តស្នាដៃណាជាងគេ? កុំភ្លេចចុច ឡៃ ស៊ែរ សាប់ស្ក្រែប ឆានែល បួនសូន្យបួន ហើយខំមិនប្រាប់ខាងក្រោមផង!",
+          "caption": "Like, Share & Subscribe 404 Channel! Comment អាល់ប៊ុម ២០២៦ ដែលអ្នកស្រលាញ់!"
+        },
+        {
+          "speaker": "both",
+          "tune": "byebye",
+          "emotion": "laugh",
+          "react_emotion": "laugh",
+          "text": "បាយៗ!",
+          "caption": "បាយៗ! (Goodbye!) — 404 CHANNEL"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title_options": [
+      "404 TOP 10 | 2026 Khmer Hip-Hop Albums, Mixtapes & EPs Revival (4T5, GMengz, Tep Piseth, Jady...)",
+      "អាល់ប៊ុម ២០២៦ លេខ ១ បានលើ 4T5 - 4Life5Back? Top 10 Khmer Hip-Hop Albums & EPs [404 Channel]",
+      "La Cima, KingChi, YCN Tomie, Changster, Jze Roi, Koa Punleur — Top 10 អាល់ប៊ុមហ៊ីបហប ២០២៦!"
+    ],
+    "description_intro": "🏆 404 Channel Top 10 Special EP2! រក្សា (Alex) និង ស៊ីថា មករាប់ថយក្រោយកំពូលអាល់ប៊ុម Mixtape និង EP ហ៊ីបហបខ្មែរឆ្នាំ ២០២៦ ទាំង ១០៖ Legendary EP (Koa Punleur), Star BLVD EP (Jze Roi), Omega EP (Changster), The Legacy Code (La Cima), 93 Album (KingChi), OneShot Mixtape (YCN Tomie), ii:blue (Jady), Play to Win EP (Tep Piseth), GMZ Way (GMengz) និង 4Life5Back (4T5 ft. MC Sey)!",
+    "cta_line": "តើអាល់ប៊ុម ឬ EP ហ៊ីបហបខ្មែរណាជាលេខ ១ ក្នុងចិត្តអ្នក? Comment ចម្រៀងដែលអ្នកចូលចិត្តខាងក្រោមផង!",
+    "hashtags": [
+      "#404Channel",
+      "#Universe404",
+      "#KhmerHipHop",
+      "#4Life5Back",
+      "#4T5",
+      "#GMZWay",
+      "#PlayToWinEP",
+      "#TheLegacyCode",
+      "#93Album",
+      "#OneShotMixtape"
+    ],
+    "tags": [
+      "404 Channel",
+      "2026 Khmer Hip Hop Albums",
+      "Khmer Hip Hop EPs Mixtapes",
+      "4T5 4Life5Back",
+      "GMengz GMZ Way",
+      "Tep Piseth Play to Win",
+      "Jady iiblue",
+      "YCN Tomie OneShot",
+      "KingChi 93 Album",
+      "La Cima The Legacy Code",
+      "Changster Omega EP",
+      "Jze Roi Star BLVD",
+      "Koa Punleur Legendary EP",
+      "Khmer Rap 2026"
+    ]
+  }
+}

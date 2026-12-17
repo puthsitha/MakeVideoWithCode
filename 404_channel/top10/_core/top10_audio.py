@@ -38,6 +38,7 @@ from reaction_audio import (
     SR,
     _apply_vocal_tune,
     _compute_fps_rms,
+    _equalize_voice_loudness,
     _fmt_srt_time,
     _load_sfx_clip,
     _load_tts_model,
@@ -145,6 +146,82 @@ def _synth_hiphop_countdown_bed(n_samples: int, intensity: float = 0.65) -> np.n
     return np.tile(loop_st, (reps, 1))[:n_samples].astype(np.float32)
 
 
+def _probe_audio_duration(path: Path) -> float:
+    try:
+        out = subprocess.check_output(
+            [FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(path)],
+            stderr=subprocess.DEVNULL,
+        ).decode().strip()
+        return float(out)
+    except Exception:
+        return 0.0
+
+
+def _load_bgm_file_loop(
+    rel_path: str,
+    n_samples: int,
+    start_sec: float = 12.0,
+    target_dbfs: float = -22.5,
+) -> np.ndarray:
+    """Decode custom album/EP background instrument MP3/WAV at 48kHz stereo and normalize cleanly."""
+    if n_samples <= 0:
+        return np.zeros((0, 2), dtype=np.float32)
+    src = Path(rel_path) if Path(rel_path).is_absolute() else (ROOT_DIR / rel_path)
+    if not src.exists():
+        return _synth_hiphop_countdown_bed(n_samples, intensity=0.65)
+    dur = _probe_audio_duration(src)
+    need_sec = max(12.0, n_samples / float(SR) + 2.0)
+    eff_start = start_sec if (dur <= 0 or dur > start_sec + 12.0) else 0.0
+    cmd = [
+        FFMPEG, "-hide_banner", "-loglevel", "error",
+        "-ss", f"{eff_start:.2f}",
+        "-i", str(src),
+        "-t", f"{need_sec:.2f}",
+        "-ar", str(SR), "-ac", "2", "-f", "f32le", "pipe:1",
+    ]
+    raw = subprocess.check_output(cmd)
+    st = np.frombuffer(raw, dtype=np.float32).reshape((-1, 2)).copy()
+    if st.shape[0] == 0:
+        return _synth_hiphop_countdown_bed(n_samples, intensity=0.65)
+    rms = float(np.sqrt(np.mean(st ** 2)))
+    if rms > 1e-6:
+        st = st * ((10 ** (target_dbfs / 20.0)) / rms)
+    if st.shape[0] < n_samples:
+        reps = (n_samples // st.shape[0]) + 1
+        st = np.tile(st, (reps, 1))
+    out = st[:n_samples].astype(np.float32)
+    return out
+
+
+def _load_highlight_audio_clip(ep_dir: Path, rel_path: str, max_dur: float, target_dbfs: float = -14.2) -> np.ndarray:
+    """Decode highlight song audio snippet at 48kHz stereo, normalized for clean showcase playback."""
+    src = Path(rel_path)
+    if not src.is_absolute():
+        src = (ep_dir / rel_path) if (ep_dir / rel_path).exists() else (ROOT_DIR / rel_path)
+    if not src.exists():
+        return np.zeros((0, 2), dtype=np.float32)
+    cmd = [
+        FFMPEG, "-hide_banner", "-loglevel", "error",
+        "-i", str(src),
+        "-t", f"{max_dur:.2f}",
+        "-ar", str(SR), "-ac", "2", "-f", "f32le", "pipe:1",
+    ]
+    raw = subprocess.check_output(cmd)
+    st = np.frombuffer(raw, dtype=np.float32).reshape((-1, 2)).copy()
+    if st.shape[0] == 0:
+        return st
+    rms = float(np.sqrt(np.mean(st ** 2)))
+    if rms > 1e-6:
+        st = st * ((10 ** (target_dbfs / 20.0)) / rms)
+    fi = min(int(0.14 * SR), st.shape[0] // 5)
+    fo = min(int(0.28 * SR), st.shape[0] // 4)
+    if fi > 0:
+        st[:fi] *= np.linspace(0.0, 1.0, fi, dtype=np.float32)[:, None]
+    if fo > 0:
+        st[-fo:] *= np.linspace(1.0, 0.0, fo, dtype=np.float32)[:, None]
+    return st.astype(np.float32)
+
+
 def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
     ep_path = ep_dir / "episode.json"
     if not ep_path.exists():
@@ -187,9 +264,38 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                 tts_bundle = _load_tts_model()
             print(f"[TTS:{speaker.upper()}] {cache_key} [tune={tune_key}] -> {text}")
             raw_wav = _synthesize_line(tts_bundle, text, ref_map[speaker], tune=tune_key)
+            if len(text.strip()) <= 20 and (len(raw_wav) / float(SR)) > 3.2:
+                best_wav = raw_wav
+                for _ in range(2):
+                    cand = _synthesize_line(tts_bundle, text, ref_map[speaker], tune=tune_key)
+                    if 0.45 * SR <= len(cand) < len(best_wav):
+                        best_wav = cand
+                    if (len(best_wav) / float(SR)) <= 2.6:
+                        break
+                raw_wav = best_wav
+                if (len(raw_wav) / float(SR)) > 3.2:
+                    abs_w = np.abs(raw_wav)
+                    thr = max(0.015, float(np.max(abs_w)) * 0.08)
+                    idx_hi = np.where(abs_w > thr)[0]
+                    i_start = int(idx_hi[0]) if len(idx_hi) > 0 else 0
+                    win = int(0.35 * SR)
+                    cut_i = min(len(raw_wav), i_start + int(2.2 * SR))
+                    for p in range(i_start + int(0.45 * SR), cut_i - win, int(0.05 * SR)):
+                        if float(np.mean(abs_w[p : p + win])) < thr * 0.45:
+                            cut_i = p + int(0.08 * SR)
+                            break
+                    raw_wav = raw_wav[:cut_i].copy()
+                    fo = min(int(0.08 * SR), len(raw_wav) // 3)
+                    if fo > 0:
+                        raw_wav[-fo:] *= np.linspace(1.0, 0.0, fo, dtype=np.float32)
             sf.write(str(raw_p), raw_wav, samplerate=SR, subtype="PCM_16")
 
         tuned_wav = _apply_vocal_tune(raw_wav, SR, tune=tune_key, is_unison=is_unison)
+        tuned_wav = _equalize_voice_loudness(
+            tuned_wav,
+            SR,
+            target_dbfs=(-15.4 if is_unison else -14.2),
+        )
         sf.write(str(wav_p), tuned_wav, samplerate=SR, subtype="PCM_16")
         return tuned_wav
 
@@ -217,6 +323,10 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
 
         turns = []
         local_t = lead_pad
+        hl_spec = seg.get("highlight_clip") if stype == "rank" else None
+        hl_after_idx = int(hl_spec.get("after_turn_idx", max(0, len(seg.get("dialogue", [])) - 1))) if isinstance(hl_spec, dict) else -99
+        hl_window: Optional[Dict[str, Any]] = None
+
         for idx, d in enumerate(seg.get("dialogue", [])):
             spk = str(d["speaker"])
             txt = str(d["text"])
@@ -261,6 +371,30 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                 })
             local_t += dur_s + turn_gap
 
+            if isinstance(hl_spec, dict) and idx == hl_after_idx:
+                hl_dur_req = float(hl_spec.get("dur", 7.5))
+                hl_aud_p = str(hl_spec.get("audio", ""))
+                hl_resolved = (ep_dir / hl_aud_p) if not Path(hl_aud_p).is_absolute() else Path(hl_aud_p)
+                if hl_aud_p and hl_resolved.exists():
+                    real_hl_d = _probe_audio_duration(hl_resolved)
+                    eff_hl_dur = min(hl_dur_req, real_hl_d) if real_hl_d > 0.5 else hl_dur_req
+                else:
+                    eff_hl_dur = hl_dur_req
+                if eff_hl_dur >= 1.5:
+                    hl_s = seg_start + local_t + 0.12
+                    hl_e = hl_s + eff_hl_dur
+                    hl_window = {
+                        "start": round(hl_s, 4),
+                        "end": round(hl_e, 4),
+                        "duration": round(eff_hl_dur, 4),
+                        "title": str(hl_spec.get("title", "")),
+                        "artist": str(hl_spec.get("artist", "")),
+                        "audio": hl_aud_p,
+                        "video": str(hl_spec.get("video", "")),
+                        "entry_sfx": str(hl_spec.get("entry_sfx", "assets/sound_meme/capture_sound.mp3")),
+                    }
+                    local_t += eff_hl_dur + 0.42
+
         seg_dur = max(2.2, local_t - turn_gap + tail_pad)
         resolved_seg: Dict[str, Any] = {
             "id": sid,
@@ -277,9 +411,30 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
             "turns": turns,
         }
         if stype == "rank":
-            for k in ("rank", "artist_en", "artist_km", "monogram", "era_label", "signature_track", "milestone", "stats", "card_bg"):
+            for k in (
+                "rank",
+                "artist_en",
+                "artist_km",
+                "monogram",
+                "era_label",
+                "signature_track",
+                "milestone",
+                "stats",
+                "card_bg",
+                "bgm_file",
+                "playlist_tracks",
+                "collab_artists",
+                "is_solo",
+                "solo_note",
+            ):
                 if k in seg:
                     resolved_seg[k] = seg[k]
+            if seg.get("playlist_tracks"):
+                n_tr = min(6, len(seg["playlist_tracks"]))
+                gap_pop = min(0.62, max(0.38, (seg_dur - 2.4) / max(1, n_tr)))
+                resolved_seg["playlist_reveal_times"] = [round(seg_start + 0.60 + i * gap_pop, 4) for i in range(n_tr)]
+            if hl_window is not None:
+                resolved_seg["highlight_window"] = hl_window
         resolved_segments.append(resolved_seg)
         cur_t = seg_start + seg_dur
 
@@ -291,8 +446,10 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
     reaksa_mono = np.zeros(total_samples, dtype=np.float32)
     sitha_mono = np.zeros(total_samples, dtype=np.float32)
     sfx_stereo = np.zeros((total_samples, 2), dtype=np.float32)
+    music_hl_stereo = np.zeros((total_samples, 2), dtype=np.float32)
     bgm_raw = np.zeros((total_samples, 2), dtype=np.float32)
     bgm_weight = np.zeros(total_samples, dtype=np.float32)
+    hl_duck_mask = np.zeros(total_samples, dtype=np.float32)
 
     pop_sfx = _synth_click_sfx("pop")
     click_sfx = _load_sfx_clip("assets/sound_meme/click.mp3", max_dur=0.40, gain=0.48)
@@ -320,11 +477,39 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                 first_rank_seen = True
             else:
                 add_sfx(seg["start"], pop_sfx)
-            intensity = 0.50 + 0.50 * ((10.0 - max(1, min(10, rank_num))) / 9.0)
-            seg_bed_fn = lambda n, it=intensity: _synth_hiphop_countdown_bed(n, intensity=it)
+            bgm_file = seg.get("bgm_file")
+            if bgm_file:
+                seg_bed_fn = lambda n, bf=str(bgm_file): _load_bgm_file_loop(bf, n, start_sec=14.0, target_dbfs=-22.5)
+                print(f"  [BGM:INSTRUMENT] {seg['id']} <- {Path(str(bgm_file)).name}")
+            else:
+                intensity = 0.50 + 0.50 * ((10.0 - max(1, min(10, rank_num))) / 9.0)
+                seg_bed_fn = lambda n, it=intensity: _synth_hiphop_countdown_bed(n, intensity=it)
+
+            # In-order playlist track pop SFX cues
+            for p_i, p_t in enumerate(seg.get("playlist_reveal_times", [])):
+                add_sfx(float(p_t), pop_sfx * (0.45 if p_i % 2 == 0 else 0.34))
+
+            # Highlight favorite song audio + flash transition SFX + full BGM ducking
+            hw = seg.get("highlight_window")
+            if isinstance(hw, dict) and hw.get("audio"):
+                hl_audio = _load_highlight_audio_clip(ep_dir, str(hw["audio"]), max_dur=float(hw["duration"]), target_dbfs=-14.2)
+                if len(hl_audio) > 0:
+                    hi0 = max(0, int(round(float(hw["start"]) * SR)))
+                    hi1 = min(total_samples, hi0 + len(hl_audio))
+                    if hi1 > hi0:
+                        music_hl_stereo[hi0:hi1] += hl_audio[: hi1 - hi0]
+                        hl_duck_mask[max(0, hi0 - int(0.18 * SR)) : min(total_samples, hi1 + int(0.18 * SR))] = 1.0
+                        entry_sfx = _load_sfx_clip(str(hw.get("entry_sfx", "assets/sound_meme/capture_sound.mp3")), max_dur=0.9, gain=0.48)
+                        add_sfx(float(hw["start"]) - 0.08, entry_sfx)
+                        add_sfx(float(hw["end"]) - 0.05, click_sfx * 0.85)
+                        print(f"  [HIGHLIGHT:SONG] {seg['id']} {hw['title']} @{hw['start']:.2f}s-{hw['end']:.2f}s")
         else:
             mood = str(seg.get("bgm_mood", "greeting"))
-            seg_bed_fn = lambda n, m=mood: _synth_mood_studio_bed(n, mood=m)
+            bgm_file = seg.get("bgm_file")
+            if bgm_file:
+                seg_bed_fn = lambda n, bf=str(bgm_file): _load_bgm_file_loop(bf, n, start_sec=10.0, target_dbfs=-23.5)
+            else:
+                seg_bed_fn = lambda n, m=mood: _synth_mood_studio_bed(n, mood=m)
 
         s0_b = max(0, int(round(seg["start"] * SR)) - xfade_n // 2)
         s1_b = min(total_samples, int(round(seg["end"] * SR)) + xfade_n // 2)
@@ -408,17 +593,27 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                     anchor = float(turn["end"]) if sfx_item.get("at_end") else float(turn["start"])
                     add_sfx(anchor + float(sfx_item.get("offset_sec", 0.0)), clip)
 
+    def _act_db(m: np.ndarray) -> float:
+        sq = m.astype(np.float64) ** 2
+        act = sq[sq > 10.0 ** (-4.5)]
+        rms = float(np.sqrt(np.mean(act))) if act.size else float(np.sqrt(np.mean(sq) + 1e-12))
+        return 20.0 * math.log10(max(rms, 1e-9))
+
+    r_db, s_db = _act_db(reaksa_mono), _act_db(sitha_mono)
+    print(f"[VOICE SYMMETRY] Reaksa active={r_db:.2f} dBFS | Sitha active={s_db:.2f} dBFS | diff={abs(r_db - s_db):.2f} dB")
+
     bgm_stereo = bgm_raw / np.maximum(bgm_weight, 1.0)[:, None]
 
-    # Voice-synced ducking on countdown beat so VO always dominates cleanly (-3.5 dB under speech)
+    # Voice-synced ducking + full BGM mute during highlight song playback
     vo_mono = reaksa_mono + sitha_mono
     vo_env = maximum_filter1d(np.abs(vo_mono), size=int(0.24 * SR))
     vo_env = uniform_filter1d(vo_env, size=int(0.28 * SR))
     duck = np.clip(vo_env / 0.025, 0.0, 1.0)
-    bgm_gain = 1.0 - 0.34 * duck
+    hl_smooth = uniform_filter1d(hl_duck_mask, size=int(0.22 * SR)) if np.any(hl_duck_mask > 0) else hl_duck_mask
+    bgm_gain = (1.0 - 0.34 * duck) * (1.0 - 0.96 * np.clip(hl_smooth, 0.0, 1.0))
 
     vo_stereo = np.stack([vo_mono, vo_mono], axis=1)
-    mixed = vo_stereo * 1.32 + bgm_stereo * bgm_gain[:, None] + sfx_stereo
+    mixed = vo_stereo * 1.32 + bgm_stereo * bgm_gain[:, None] + music_hl_stereo + sfx_stereo
 
     # Smooth 2.6s outro audio fade-out matching fade-to-black
     outro_fade_n = min(total_samples, int(round(2.6 * SR)))
@@ -442,7 +637,7 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
         str(master_wav),
     ])
 
-    beat_env_src = bgm_stereo + sfx_stereo * 0.65
+    beat_env_src = bgm_stereo + music_hl_stereo * 0.85 + sfx_stereo * 0.65
     timeline = {
         "episode_id": ep_id,
         "title": ep["title"],

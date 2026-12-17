@@ -8,6 +8,7 @@ to build crisp, uncluttered Top 10 countdown thumbnails using assets/background/
 
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -48,7 +49,10 @@ def generate_top10_thumbnails(ep_dir: Path) -> Dict[str, Path]:
 
     hook_km = str(ep.get("thumb_hook_km", "រ៉េបខ្មែរកំពូលទាំង ១០!"))
     top_banner = str(ep.get("thumb_artist_line", "KHMER HIP-HOP EDITION"))
-    mystery_km = str(ep.get("thumb_mystery_km", "#1 អ្នកណា?"))
+    mystery_km = str(ep.get("thumb_mystery_km", "#1 អ្នកណា?")).strip()
+    vinyl_lbl = str(ep.get("thumb_vinyl_label", "#1?" if mystery_km else "2026"))
+    hk_h6 = hashlib.md5(hook_km.encode("utf-8")).hexdigest()[:6]
+    mys_h6 = hashlib.md5(mystery_km.encode("utf-8")).hexdigest()[:6]
 
     # ==================== 1. YOUTUBE 16:9 THUMBNAIL (1280x720) ====================
     W16, H16 = 1280, 720
@@ -85,20 +89,27 @@ def generate_top10_thumbnails(ep_dir: Path) -> Dict[str, Path]:
     t10_im = _render_outlined_text_pil("TOP 10", 122, fill=(255, 212, 55, 255), outline_px=9, outline_rgba=(20, 20, 28, 255))
     yt.alpha_composite(t10_im, (split_x + (rw - t10_im.width) // 2, 84))
 
-    vinyl = _build_vinyl_disc("#1?", (255, 198, 48), is_champion=True, size=258)
+    vinyl = _build_vinyl_disc(vinyl_lbl, (255, 198, 48), is_champion=True, size=258)
     v_glow = Image.new("RGBA", (320, 320), (0, 0, 0, 0))
     ImageDraw.Draw(v_glow).ellipse([24, 24, 296, 296], fill=(255, 196, 48, 90))
     v_glow = v_glow.filter(ImageFilter.GaussianBlur(radius=18))
     v_glow.alpha_composite(vinyl, (31, 31))
-    yt.alpha_composite(v_glow, (split_x + rw - 332, 224))
 
-    mys_raw = render_khmer_flex(mystery_km, cache_dir, "yt_mys_km", font_size=62, max_width=320, hex_color="FF5500", align="center", shadow=0, font_name="Battambang-Black")
-    mys_stk = _add_sticker_outline(mys_raw, outline_px=8, outline_rgba=(255, 255, 255, 255), shadow=True)
-    yt.alpha_composite(mys_stk.rotate(7, resample=Image.Resampling.BICUBIC, expand=True), (split_x + 42, 288))
-
-    hk_raw = render_khmer_flex(hook_km, cache_dir, "yt_t10_hook", font_size=52, max_width=640, hex_color="FF6214", align="center", shadow=0, font_name="Battambang-Black")
-    hk_stk = _add_sticker_outline(hk_raw, outline_px=8, outline_rgba=(255, 255, 255, 255), shadow=True)
-    yt.alpha_composite(hk_stk, (split_x + (rw - hk_stk.width) // 2, 548))
+    if mystery_km:
+        yt.alpha_composite(v_glow, (split_x + rw - 332, 224))
+        mys_raw = render_khmer_flex(mystery_km, cache_dir, f"yt_mys_km_{mys_h6}", font_size=62, max_width=320, hex_color="FF5500", align="center", shadow=0, font_name="Battambang-Black")
+        mys_stk = _add_sticker_outline(mys_raw, outline_px=8, outline_rgba=(255, 255, 255, 255), shadow=True)
+        yt.alpha_composite(mys_stk.rotate(7, resample=Image.Resampling.BICUBIC, expand=True), (split_x + 42, 288))
+        hk_raw = render_khmer_flex(hook_km, cache_dir, f"yt_t10_hook_{hk_h6}", font_size=52, max_width=640, hex_color="FF6214", align="center", shadow=0, font_name="Battambang-Black")
+        hk_stk = _add_sticker_outline(hk_raw, outline_px=8, outline_rgba=(255, 255, 255, 255), shadow=True)
+        yt.alpha_composite(hk_stk, (split_x + (rw - hk_stk.width) // 2, 548))
+    else:
+        yt.alpha_composite(v_glow, (split_x + (rw - v_glow.width) // 2, 206))
+        yt_hk_sz = 46 if len(hook_km) > 20 else 52
+        hk_raw = render_khmer_flex(hook_km, cache_dir, f"yt_t10_hook_{hk_h6}", font_size=yt_hk_sz, max_width=660, hex_color="FF6214", align="center", shadow=0, font_name="Battambang-Black")
+        hk_stk = _add_sticker_outline(hk_raw, outline_px=8, outline_rgba=(255, 255, 255, 255), shadow=True)
+        hk_y = 524 if hk_stk.height <= 165 else max(504, H16 - hk_stk.height - 18)
+        yt.alpha_composite(hk_stk, (split_x + (rw - hk_stk.width) // 2, hk_y))
 
     yt_path = out_dir / "thumbnail_youtube_16x9.png"
     yt.convert("RGB").save(yt_path, format="PNG", optimize=True)
@@ -119,8 +130,8 @@ def generate_top10_thumbnails(ep_dir: Path) -> Dict[str, Path]:
     r_sub = _render_outlined_text_pil(top_banner, 38, fill=(255, 132, 28, 255), outline_px=6, outline_rgba=(255, 255, 255, 255))
     r45.alpha_composite(r_sub, ((W45 - r_sub.width) // 2, 152))
 
-    # Mystery #1 Vinyl Centerpiece
-    v45 = _build_vinyl_disc("#1?", (255, 198, 48), is_champion=True, size=340)
+    # Centerpiece Vinyl
+    v45 = _build_vinyl_disc(vinyl_lbl, (255, 198, 48), is_champion=True, size=340)
     vg45 = Image.new("RGBA", (420, 420), (0, 0, 0, 0))
     ImageDraw.Draw(vg45).ellipse([32, 32, 388, 388], fill=(255, 196, 48, 100))
     vg45 = vg45.filter(ImageFilter.GaussianBlur(radius=20))
@@ -128,15 +139,17 @@ def generate_top10_thumbnails(ep_dir: Path) -> Dict[str, Path]:
     r45.alpha_composite(vg45, ((W45 - vg45.width) // 2, 214))
 
     # Khmer Hook across divider
-    r_hk_raw = render_khmer_flex(hook_km, cache_dir, "r45_t10_hook", font_size=68, max_width=880, hex_color="FF5500", align="center", shadow=0, font_name="Battambang-Black")
+    r45_hk_sz = 54 if len(hook_km) > 20 else 68
+    r_hk_raw = render_khmer_flex(hook_km, cache_dir, f"r45_t10_hook_{hk_h6}", font_size=r45_hk_sz, max_width=940, hex_color="FF5500", align="center", shadow=0, font_name="Battambang-Black")
     r_hk_stk = _add_sticker_outline(r_hk_raw, outline_px=9, outline_rgba=(255, 255, 255, 255), shadow=True)
-    r45.alpha_composite(r_hk_stk, ((W45 - r_hk_stk.width) // 2, 650))
+    r45.alpha_composite(r_hk_stk, ((W45 - r_hk_stk.width) // 2, 646))
 
     # Dual hosts lower section
     _draw_host_bust(r45, reaksa["amazing"], cx=304, bottom_y=1294, head_size=296, shoulder_color=(42, 46, 58, 255), vest_color=(28, 32, 44, 255))
     _draw_host_bust(r45, sitha["cool"], cx=776, bottom_y=1294, head_size=296, shoulder_color=(36, 48, 62, 255), vest_color=(24, 34, 46, 255))
 
-    r_hosts = _render_outlined_text_pil("ALEX  &  SITHA  •  #1 WHO?", 44, fill=(255, 216, 72, 255), outline_px=7, outline_rgba=(18, 20, 28, 255))
+    host_bar_txt = "ALEX  &  SITHA  •  #1 WHO?" if mystery_km else "ALEX  &  SITHA  •  404 CHANNEL"
+    r_hosts = _render_outlined_text_pil(host_bar_txt, 44, fill=(255, 216, 72, 255), outline_px=7, outline_rgba=(18, 20, 28, 255))
     r45.alpha_composite(r_hosts, ((W45 - r_hosts.width) // 2, 1228))
 
     r45_path = out_dir / "thumbnail_reel_4x5.png"
