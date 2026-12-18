@@ -80,6 +80,8 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │   │       ├── REELS_METADATA.md    # Ready-to-post Reels/Shorts titles, descriptions & tags (EP 11–EP 20)
 │   │       ├── build_all.py         # Single-load batch builder for Season 2 Tech Reels
 │   │       └── topic11/ … topic20/  # All 10 Tech Season 2 Reels (EP 11–EP 20, MyInstants SFX, top-right watermark)
+│   ├── season_1_branding/           # Season 1 Facebook cover, YouTube banner & playlist kit
+│   ├── season_2_branding/           # Season 2 (2027) Facebook cover, YouTube banner & playlist kit
 │   └── youtube/                     # 16:9 Long-Form Tech YouTube Series (1920×1080)
 │       ├── season_1/
 │       │   └── topic2/ … topic10/   # Season 1 episodes (scripts, engines, episode READMEs)
