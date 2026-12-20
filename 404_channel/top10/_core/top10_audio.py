@@ -661,7 +661,7 @@ def build_top10_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
     cue_idx = 1
     for seg in resolved_segments:
         for turn in seg["turns"]:
-            spk_label = "រក្សា & ស៊ីថា" if turn["speaker"] == "both" else ("រក្សា" if turn["speaker"] == "reaksa" else "ស៊ីថា")
+            spk_label = "Alex & ស៊ីថា" if turn["speaker"] == "both" else ("Alex" if turn["speaker"] == "reaksa" else "ស៊ីថា")
             sents = _split_khmer_sentences(turn["text"])
             if not sents:
                 continue

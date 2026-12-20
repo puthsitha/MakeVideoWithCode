@@ -611,7 +611,7 @@ def _alpha_composite_rgb(dst_rgb: np.ndarray, overlay_rgba: Image.Image, x0: int
 def _render_caption_card(text: str, speaker: Optional[str], cache_dir: Path, key: str) -> Image.Image:
     if speaker == "reaksa":
         accent = REAKSA_COLOR + (245,)
-        tag = "REAKSA"
+        tag = "ALEX"
     elif speaker == "sitha":
         accent = SITHA_COLOR + (245,)
         tag = "SITHA"
@@ -783,7 +783,7 @@ def render_reaction_video(ep_dir: Path) -> Path:
         MV_W, MV_H, radius=22, glow_pad=glow_pad
     )
 
-    pod_reaksa = _build_host_pod_card("REAKSA (ALEX)", REAKSA_COLOR)
+    pod_reaksa = _build_host_pod_card("ALEX", REAKSA_COLOR)
     pod_sitha = _build_host_pod_card("SITHA", SITHA_COLOR)
     yt_evidence_card = _render_youtube_evidence_card(ep, out_dir, cache_dir)
     reaksa_sprites = load_character_sprites("reaksa")

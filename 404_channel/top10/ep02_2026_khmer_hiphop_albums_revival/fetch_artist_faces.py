@@ -23,7 +23,7 @@ from PIL import Image, ImageDraw, ImageFont
 EP_DIR = Path(__file__).resolve().parent
 FACES_DIR = EP_DIR / "output" / "artist_faces"
 MEDIA_ROOT = EP_DIR / "output" / "artist_media"
-QA_SHEET = Path("/Users/htb/.gemini/antigravity/brain/139712a1-c66e-4dc1-a34e-ab5528221834/scratch/collab_faces_qa.png")
+QA_SHEET = EP_DIR / "output" / "collab_faces_qa.png"
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 

@@ -308,7 +308,7 @@ def _render_top10_cover_card(ep: dict, cache_dir: Path) -> Tuple[Image.Image, Im
     d.text((64, 390), "#10  ›  #7  ›  #4  ›  #3  ›  #2  ›  #1 ?", font=f_cd, fill=(255, 224, 130, 255))
 
     km_hosts = render_khmer_flex(
-        "វិភាគ & ដាក់ចំណាត់ថ្នាក់ដោយ រក្សា (Alex) & ស៊ីថា",
+        "វិភាគ & ដាក់ចំណាត់ថ្នាក់ដោយ Alex & ស៊ីថា",
         cache_dir,
         "cover_hosts",
         font_size=26,
@@ -1158,7 +1158,7 @@ def render_top10_video(ep_dir: Path) -> Path:
     )
     mv_glow_gold, mv_stroke_gold = _build_gold_champion_border(MV_W, MV_H, radius=22, glow_pad=glow_pad)
 
-    pod_reaksa = _build_host_pod_card("REAKSA (ALEX)", REAKSA_COLOR)
+    pod_reaksa = _build_host_pod_card("ALEX", REAKSA_COLOR)
     pod_sitha = _build_host_pod_card("SITHA", SITHA_COLOR)
     reaksa_sprites = load_character_sprites("reaksa")
     sitha_sprites = load_character_sprites("sitha")

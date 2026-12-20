@@ -185,7 +185,7 @@ def _render_history_cover_card(ep: dict, cache_dir: Path, portrait_path: Optiona
     d.text((tx_cd, ty_cd), timeline_str, font=f_cd, fill=(255, 226, 138, 255))
 
     km_hosts = render_khmer_flex(
-        "និទានប្រវត្តិដោយ រក្សា (Alex) និង ស៊ីថា",
+        "និទានប្រវត្តិដោយ Alex និង ស៊ីថា",
         cache_dir,
         "history_cover_hosts",
         font_size=24,
@@ -581,7 +581,7 @@ def render_history_video(ep_dir: Path) -> Path:
     )
     mv_glow_gold, mv_stroke_gold = _build_gold_champion_border(MV_W, MV_H, radius=22, glow_pad=glow_pad)
 
-    pod_reaksa = _build_host_pod_card("REAKSA (ALEX)", REAKSA_COLOR)
+    pod_reaksa = _build_host_pod_card("ALEX", REAKSA_COLOR)
     pod_sitha = _build_host_pod_card("SITHA", SITHA_COLOR)
     reaksa_sprites = load_character_sprites("reaksa")
     sitha_sprites = load_character_sprites("sitha")

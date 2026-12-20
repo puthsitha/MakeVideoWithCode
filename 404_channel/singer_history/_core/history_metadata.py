@@ -75,7 +75,7 @@ def generate_history_metadata(ep_dir: Path) -> Path:
         "- **Channel:** 404 Channel (Universe 404)",
         "- **Series:** Singer History Documentary",
         f"- **Subject:** {ep.get('artist_name', ep.get('track_display', ''))}",
-        "- **Hosts:** Reaksa (Alex) & Sitha",
+        "- **Hosts:** Alex & Sitha",
         f"- **Format:** `1080×1350` (`4:5`, `30fps`, `{_fmt_mmss(dur_s)}` — Reels & YouTube compatible)",
         "",
         "---",

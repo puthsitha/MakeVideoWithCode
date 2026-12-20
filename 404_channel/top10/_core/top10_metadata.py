@@ -71,7 +71,7 @@ def generate_top10_metadata(ep_dir: Path) -> Path:
         "",
         "### Episode Info",
         "- **Channel:** 404 Channel (Universe 404)",
-        "- **Hosts:** Reaksa (Alex) & Sitha",
+        "- **Hosts:** Alex & Sitha",
         f"- **Topic:** {ep['track_display']}",
         f"- **Format:** `1080×1350` (`4:5`, `30fps`, `{_fmt_mmss(dur_s)}` — Reels & YouTube compatible)",
         "",
