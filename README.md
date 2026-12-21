@@ -64,7 +64,10 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │       │   ├── topic4/              # Ep 4: លុយតូចៗដែលស៊ីលុយធំ (Micro-Leaks & Smart Swaps, 1080p)
 │       │   ├── topic5/              # Ep 5: ក្តីស្រឡាញ់មិនមែនទាល់តែរបស់ថ្លៃ (True Love vs Price Tags, 1080p)
 │       │   ├── topic6/              # Ep 6: សម្បកក្រៅអ្នកមាន vs អ្នកមានពិតប្រាកដ (Looking vs Being Rich, 1080p)
-│       │   └── topic7/              # Ep 7: កុំប្រៀបធៀបជីវិតខ្លួនឯងនឹងអ្នកដទៃ (Stop Comparing Your Life, 1080p)
+│       │   ├── topic7/              # Ep 7: កុំប្រៀបធៀបជីវិតខ្លួនឯងនឹងអ្នកដទៃ (Stop Comparing Your Life, 1080p)
+│       │   ├── topic8/              # Ep 8: ឈ្លោះគ្នាបែបណា កុំឲ្យបែកបាក់ (Team vs Problem Fights, 1080p)
+│       │   ├── topic9/              # Ep 9: ការផ្លាស់ប្តូរ ១% ជារៀងរាល់ថ្ងៃ (1% Daily Habits, 1080p)
+│       │   └── topic10/             # Ep 10 (Finale): ទម្ងន់ដែលអ្នកផ្ទះមិនបានឃើញ (Silent Weight, 1080p)
 │       ├── season_2/
 │       │   ├── SEASON2_PLAN.md      # Season 2 Roadmap (Topics #11–#20)
 │       │   ├── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
@@ -190,6 +193,9 @@ Mirrors all 10 Tech YouTube Season 2 episodes (`topic11`–`topic20`) with disti
 | **Topic #5** | `topic5/` | ក្តីស្រឡាញ់មិនមែនទាល់តែរបស់ថ្លៃ! ហេតុអ្វីកាដូថ្លៃមិនអាចទិញសុភមង្គលពិតបាន? (*Love Doesn't Have to Be Expensive — Thoughtful Presence vs Luxury Price Tags*, 4:16) | Honey-Linen & Botanical Sage Editorial Studio (`engine_love_value.py`) | `chavchet_male` + `khunneary_female` |
 | **Topic #6** | `topic6/` | សម្បកក្រៅអ្នកមាន vs អ្នកមានពិតប្រាកដ! ហេតុអ្វីអ្នកប្រើរបស់ប្រ៊េនខ្លះ ជាប់បំណុលពេញខ្លួន? (*Looking Rich vs. Being Rich — Stealth Wealth & Real Net Worth*, 3:54) | Cool Alabaster-Silver & Architectural Slate Studio (`engine_stealth_wealth.py`) | `aba_male` + `king_male` |
 | **Topic #7** | `topic7/` | កុំប្រៀបធៀបជីវិតខ្លួនឯងនឹងអ្នកដទៃ! ឈប់យកក្រោយឆាកយើង មកប្រៀបនឹងរូបភាពល្អបំផុតរបស់គេ (*Stop Comparing Your Behind-the-Scenes to Someone Else's Highlight Reel*, 3:50) | Soft Twilight-Lavender & Warm Ivory Mind-Studio (`engine_comparison.py`) | `khunneary_female` + `chavchet_male` |
+| **Topic #8** | `topic8/` | ឈ្លោះគ្នាបែបណា កុំឲ្យបែកបាក់! គោលការណ៍ «យើង ២ នាក់ vs បញ្ហា» ដើម្បីរក្សាស្នេហាឲ្យរឹងមាំ (*Team vs. Problem — Healthy Couple Fights & Repair*, 3:33) | Warm Linen-Coral & Ocean-Teal Harmony Studio (`engine_conflict.py`) | `khunneary_female` + `chavchet_male` |
+| **Topic #9** | `topic9/` | ការផ្លាស់ប្តូរ ១% ជារៀងរាល់ថ្ងៃ! ហេតុអ្វីទម្លាប់តូចៗឈ្នះការប្តេជ្ញាចិត្តធំ? (*Why 1% Every Day Beats Overnight Change — Atomic Habits*, 3:19) | Crisp Nordic-Mint & Warm Ochre Habit-Lab Studio (`engine_habits.py`) | `king_male` + `aba_male` |
+| **Topic #10** | `topic10/` | ទម្ងន់ដែលអ្នកផ្ទះមិនបានឃើញ! រឿងក្នុងចិត្តរបស់កូនអ្នកធ្វើការឆ្ងាយផ្ទះ (*The Silent Weight of Working Far from Home — Season 1 Finale*, 3:52) | Golden-Dusk Amber & Deep Indigo Home-Light Studio (`engine_home.py`) | `chavchet_male` + `mom_female_old` |
 
 #### Season 2 (`personal/youtube/season_2/`)
 - Full 10-episode production roadmap (**Topics #11–#20**): see [`personal/youtube/season_2/SEASON2_PLAN.md`](personal/youtube/season_2/SEASON2_PLAN.md).
