@@ -53,20 +53,20 @@ Every single Reel (`A`, `B`, `C`, `D`) MUST follow this 4-beat standalone struct
 
 ---
 
-## 4. Season 3 — 10-Week Synced Launch Calendar (`personal/youtube/season_3/`)
+## 4. Season 4 — 10-Week Synced Launch Calendar (`personal/youtube/season_4/`)
 
 | Week | Topic | YouTube Long (Sun) | Reel A *(Sun)* | Reel B *(Mon/Tue)* | Reel C *(Wed/Thu)* | Reel D *(Fri/Sat)* |
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **W1** | **#21** Doomsday Money Plan | Full Crisis Plan | 3-Tier Survival Check | 3 Slow-Economy Mistakes | Shelter/Core/Reserve Math | 4-Point Crisis Checklist |
-| **W2** | **#22** No One Is Coming to Save You | Radical Ownership | Stop Waiting Hook | 3 Excuses Killing Your 20s | Circle of Control Visual | 7-Day No-Complaint Reset |
-| **W3** | **#23** 90-Day Monk Mode | Complete Protocol | 90-Day Transformation Hook | Why Resolutions Fail Day 14 | 3+2 Monk Mode Rule | First 90-Day Schedule |
-| **W4** | **#24** Defeating Your Inner Villain | Stop Self-Sabotage | Know-Better-Do-Worse Hook | The Motivation Lie | 2-Min & Friction Design | 3 Escape Signs Checklist |
-| **W5** | **#25** Build Your Inner Circle | Avengers Circle | 5-People Energy Audit | 3 Toxic Friend Signs | 4 Roles You Need | Calm Boundary Script |
-| **W6** | **#26** Debt Escape Protocol | Payoff Blueprint | Multi-Debt Triage Hook | Minimum Payment Trap | Snowball vs Avalanche Math | 4-Step Payoff Checklist |
-| **W7** | **#27** Calm Under Fire | Pressure Mastery | 10-Sec vs 10-Yr Warning | Why Anger Loses Leverage | 90-Sec Rule + 4-4-6 Reset | 3 Composed Reply Lines |
-| **W8** | **#28** The Comeback Blueprint | Rising After Loss | Fall vs Quit Hook | Backward-Comparison Trap | Accept → Learn → Step | 3 Recovery Signs |
-| **W9** | **#29** AI-Proof Second Income | 2027 Skill Weapons | 3 Human-Edge Pillars | Tutorial-Hoarding Trap | Skill + AI + Comm Stack | 1 Hr/Day Build Plan |
-| **W10** | **#30** Family Shield *(Finale)* | Season 3 Finale | Real Power = Family Safety | 3 Fake-Strength Myths | 4 Pillars of Strength | Finale Message & Next CTA |
+| **W1** | **#31** Doomsday Money Plan | Full Crisis Plan | 3-Tier Survival Check | 3 Slow-Economy Mistakes | Shelter/Core/Reserve Math | 4-Point Crisis Checklist |
+| **W2** | **#32** No One Is Coming to Save You | Radical Ownership | Stop Waiting Hook | 3 Excuses Killing Your 20s | Circle of Control Visual | 7-Day No-Complaint Reset |
+| **W3** | **#33** 90-Day Monk Mode | Complete Protocol | 90-Day Transformation Hook | Why Resolutions Fail Day 14 | 3+2 Monk Mode Rule | First 90-Day Schedule |
+| **W4** | **#34** Defeating Your Inner Villain | Stop Self-Sabotage | Know-Better-Do-Worse Hook | The Motivation Lie | 2-Min & Friction Design | 3 Escape Signs Checklist |
+| **W5** | **#35** Build Your Inner Circle | Avengers Circle | 5-People Energy Audit | 3 Toxic Friend Signs | 4 Roles You Need | Calm Boundary Script |
+| **W6** | **#36** Debt Escape Protocol | Payoff Blueprint | Multi-Debt Triage Hook | Minimum Payment Trap | Snowball vs Avalanche Math | 4-Step Payoff Checklist |
+| **W7** | **#37** Calm Under Fire | Pressure Mastery | 10-Sec vs 10-Yr Warning | Why Anger Loses Leverage | 90-Sec Rule + 4-4-6 Reset | 3 Composed Reply Lines |
+| **W8** | **#38** The Comeback Blueprint | Rising After Loss | Fall vs Quit Hook | Backward-Comparison Trap | Accept → Learn → Step | 3 Recovery Signs |
+| **W9** | **#39** AI-Proof Second Income | 2027 Skill Weapons | 3 Human-Edge Pillars | Tutorial-Hoarding Trap | Skill + AI + Comm Stack | 1 Hr/Day Build Plan |
+| **W10** | **#40** Family Shield *(Finale)* | Season 4 Finale | Real Power = Family Safety | 3 Fake-Strength Myths | 4 Pillars of Strength | Finale Message & Next CTA |
 
 *(Note: Season 2 Topics `#11–#20` can also use this exact same 1-Topic → 1 YT + 4 Reels weekly rhythm!)*
 

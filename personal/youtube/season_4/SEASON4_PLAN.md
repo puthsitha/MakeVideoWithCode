@@ -1,22 +1,22 @@
-# Personal Channel (`My Experience | បទពិសោធន៍ខ្ញុំ`) — Season 3 Production Plan (Topics #21 – #30)
+# Personal Channel (`My Experience | បទពិសោធន៍ខ្ញុំ`) — Season 4 Production Plan (Topics #31 – #40)
 
-**Season 3 Theme:** *Doomsday Mindset — Crisis-Proof Money, Ruthless Focus, Emotional Mastery & Comeback Power*  
+**Season 4 Theme:** *Doomsday Mindset — Crisis-Proof Money, Ruthless Focus, Emotional Mastery & Comeback Power*  
 *(ផ្នត់គំនិតរឹងមាំក្នុងវិបត្តិ វិន័យដែក ការពារទ្រព្យ & ការងើបឡើងវិញ)*
 
-> **Note:** Existing Bubu & Dudu archive under `personal/reels/season_3/` is preserved untouched. All new Season 3 synchronized YouTube + Atomized Micro-Reel assets live under `personal/youtube/season_3/`.
+> **Note:** Existing Bubu & Dudu archive under `personal/reels/season_3/` is preserved untouched. All new Season 4 synchronized YouTube + Atomized Micro-Reel assets live under `personal/youtube/season_4/`.
 
 ---
 
 ## 1. Avengers: Doomsday Cast Roster (`character_sheets/`)
 
-Every Season 3 episode pulls from 4 cohesive 2D cel-shaded reference sheets (`16:9` off-white studio sheet, 1 full-body + 6 expressive busts, ZERO text):
+Every Season 4 episode pulls from 4 cohesive 2D cel-shaded reference sheets (`16:9` off-white studio sheet, 1 full-body + 6 expressive busts, ZERO text):
 
 | Archetype | File Path | Visual Signature | Role / Personality | Suggested Khmer Voice(s) |
 | :--- | :--- | :--- | :--- | :--- |
-| **The Emerald-Cloaked Strategist** *(Doctor Doom-inspired)* | `personal/youtube/season_3/character_sheets/doomsday_doom_sheet.jpg` | Forest-emerald hooded tactical coat/cloak, charcoal turtleneck, silver collar clasp, emerald-rimmed glasses | Blunt strategist exposing hidden traps, excuses & harsh truths | `king_male.wav` *(or `angry_male_old.wav` for stern hooks)* |
-| **The Rugged Bearded Protector** *(Captain archetype)* | `personal/youtube/season_3/character_sheets/doomsday_captain_sheet.jpg` | Swept brown hair, short beard, dark navy-charcoal tactical henley | Grounded leader, resilience, family duty & comeback grit | `chavchet_male.wav` |
-| **The Calm Tech Strategist** *(Reed / F4 archetype)* | `personal/youtube/season_3/character_sheets/doomsday_architect_sheet.jpg` | Silver-streaked temples, sleek white & cobalt-blue zip jacket | Systems thinker breaking down math, debt plans & AI skills | `aba_male.wav` |
-| **The Fearless Realist Heroine** *(Yelena / IW archetype)* | `personal/youtube/season_3/character_sheets/doomsday_heroine_sheet.jpg` | Blonde shoulder-length hair, dark-slate & emerald-trimmed vest | Sharp emotional clarity, boundaries, toxic-circle audits | `khunneary_female.wav` |
+| **The Emerald-Cloaked Strategist** *(Doctor Doom-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_doom_sheet.jpg` | Forest-emerald hooded tactical coat/cloak, charcoal turtleneck, silver collar clasp, emerald-rimmed glasses | Blunt strategist exposing hidden traps, excuses & harsh truths | `king_male.wav` *(or `angry_male_old.wav` for stern hooks)* |
+| **The Rugged Bearded Protector** *(Captain archetype)* | `personal/youtube/season_4/character_sheets/doomsday_captain_sheet.jpg` | Swept brown hair, short beard, dark navy-charcoal tactical henley | Grounded leader, resilience, family duty & comeback grit | `chavchet_male.wav` |
+| **The Calm Tech Strategist** *(Reed / F4 archetype)* | `personal/youtube/season_4/character_sheets/doomsday_architect_sheet.jpg` | Silver-streaked temples, sleek white & cobalt-blue zip jacket | Systems thinker breaking down math, debt plans & AI skills | `aba_male.wav` |
+| **The Fearless Realist Heroine** *(Yelena / IW archetype)* | `personal/youtube/season_4/character_sheets/doomsday_heroine_sheet.jpg` | Blonde shoulder-length hair, dark-slate & emerald-trimmed vest | Sharp emotional clarity, boundaries, toxic-circle audits | `khunneary_female.wav` |
 
 ---
 
@@ -42,18 +42,18 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
 
 ---
 
-## 3. Season 3 Draft Topics & 4-Reel Atomization Blueprint (`topic21/` – `topic30/`)
+## 3. Season 4 Draft Topics & 4-Reel Atomization Blueprint (`topic31/` – `topic40/`)
 
-### Topic #21 (`topic21/`) — Personal Crisis-Proof "Doomsday Plan"
+### Topic #31 (`topic31/`) — Personal Crisis-Proof "Doomsday Plan"
 - **Title (KH / EN):** **ផែនការការពារខ្លួនមុនវិបត្តិសេដ្ឋកិច្ច & បាត់បង់ការងារ!** (*Your Personal "Doomsday Plan" — Surviving Layoffs & Slow Economy*)
 - **Pillar:** Crisis-Proof Money · **Visual Studio:** Dark Obsidian-Emerald War Room & Crisis Ledger · **Cast:** Doom Strategist + Architect
 - **4 Standalone Reels (Same Topic, Own Intro & Outro):**
   - **Reel A (Wake-Up Hook):** *បើស្អែកក្រុមហ៊ុនកាត់បុគ្គលិក តើអ្នករស់បានប៉ុន្មានខែ?* — Quick 3-tier survival check (`<1 mo`, `3 mo`, `6 mo+`) + call to build your shield today.
   - **Reel B (Hidden Trap):** *កំហុស ៣ យ៉ាងដែលមនុស្សធ្វើភ្លាមពេលសេដ្ឋកិច្ចយឺត* — Panic spending, keeping high-interest debt, relying on 1 paycheck.
   - **Reel C (System / Math):** *បែងចែកលុយ «Shelter / Core / Reserve» ពេលមានអាសន្ន* — Cut non-essentials instantly to stretch every `$100` twice as long.
-  - **Reel D (Checklist & Tease):** *Checklist ការពារខ្លួន ៤ ចំណុចមុនវិបត្តិមកដល់* — Pause & save checklist + soft bridge to full episode & Topic #22.
+  - **Reel D (Checklist & Tease):** *Checklist ការពារខ្លួន ៤ ចំណុចមុនវិបត្តិមកដល់* — Pause & save checklist + soft bridge to full episode & Topic #32.
 
-### Topic #22 (`topic22/`) — "No One Is Coming to Save You"
+### Topic #32 (`topic32/`) — "No One Is Coming to Save You"
 - **Title (KH / EN):** **គ្មាននរណាមកជួយសង្គ្រោះអ្នកទេ — ក្រៅពីខ្លួនអ្នកផ្ទាល់!** (*Radical Ownership vs. Victim Mindset*)
 - **Pillar:** Mindset & Ownership · **Visual Studio:** Stormy Slate-Steel & Amber Spotlight Arena · **Cast:** Doom Strategist + Captain
 - **4 Standalone Reels:**
@@ -62,7 +62,7 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
   - **Reel C (System / Shift):** *រង្វង់គ្រប់គ្រង (Circle of Control)* — Stop wasting 80% energy on things you can't control; pour 100% into daily actions.
   - **Reel D (Checklist & Tease):** *កិច្ចសន្យាផ្ទាល់ខ្លួន ៧ ថ្ងៃ «គ្មានការរអ៊ូ»* — Complete 7-day ownership challenge + CTA.
 
-### Topic #23 (`topic23/`) — 90-Day Monk Mode Discipline
+### Topic #33 (`topic33/`) — 90-Day Monk Mode Discipline
 - **Title (KH / EN):** **បាត់ខ្លួន ៩០ ថ្ងៃ ដើម្បីត្រឡប់មកខ្លាំងជាងមុន ១០ ដង!** (*The 90-Day Monk Mode Protocol*)
 - **Pillar:** Ruthless Focus · **Visual Studio:** Deep Charcoal-Mint Minimalist Vault · **Cast:** Architect + Captain
 - **4 Standalone Reels:**
@@ -71,7 +71,7 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
   - **Reel C (System / Math):** *ច្បាប់ Monk Mode 3+2 (៣ ទម្លាប់ត្រូវធ្វើ + ២ ទម្លាប់ត្រូវកាត់)* — Sleep/Skill/Workout + Cut Doomscroll/Late-Night Junk.
   - **Reel D (Checklist & Tease):** *វិធីរៀបកាលវិភាគ ៩០ ថ្ងៃដំបូងរបស់អ្នក* — Saveable blueprint card + CTA.
 
-### Topic #24 (`topic24/`) — Defeating Your Inner Villain
+### Topic #34 (`topic34/`) — Defeating Your Inner Villain
 - **Title (KH / EN):** **សត្រូវធំបំផុតមិនមែនអ្នកដទៃទេ — គឺទម្លាប់បំផ្លាញខ្លួនឯង!** (*Defeating Self-Sabotage & Comfort Addiction*)
 - **Pillar:** Discipline & Psychology · **Visual Studio:** Crimson-vs-Emerald Mirror Duel Stage · **Cast:** Doom Strategist + Realist Heroine
 - **4 Standalone Reels:**
@@ -80,7 +80,7 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
   - **Reel C (System / Shift):** *ក្បួន ២ នាទី + កាត់ផ្តាច់ការទាក់ទាញ (Friction Design)* — Make bad habits hard (10 steps), good habits easy (1 step).
   - **Reel D (Checklist & Tease):** *វិធីសម្គាល់សញ្ញា ៣ យ៉ាងពេលខ្លួនឯងកំពុងរត់គេច* — Pause, name it, execute 1 micro-step.
 
-### Topic #25 (`topic25/`) — Build Your Inner Circle ("Avengers Circle")
+### Topic #35 (`topic35/`) — Build Your Inner Circle ("Avengers Circle")
 - **Title (KH / EN):** **ជ្រើសរើសមនុស្សជុំវិញខ្លួន ៤ ប្រភេទ ដើម្បីរីកចម្រើនជាមួយគ្នា!** (*Building Your Inner Circle vs. Cutting Toxic Energy*)
 - **Pillar:** Relationships & Circle · **Visual Studio:** Tactical Cobalt-Gold Roundtable Studio · **Cast:** Captain + Realist Heroine + Architect
 - **4 Standalone Reels:**
@@ -89,7 +89,7 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
   - **Reel C (System / Shift):** *ក្រុម «Avengers» ៤ ប្រភេទដែលអ្នកត្រូវការក្នុងជីវិត* — The Builder (action), The Thinker (strategy), The Truth-Teller (honesty), The Safe Harbor (support).
   - **Reel D (Checklist & Tease):** *វិធីកំណត់ព្រំដែនជាមួយមនុស្សអវិជ្ជមាន ដោយមិនបង្កជម្លោះ* — Calm distance playbook + CTA.
 
-### Topic #26 (`topic26/`) — Debt Escape Protocol
+### Topic #36 (`topic36/`) — Debt Escape Protocol
 - **Title (KH / EN):** **ផែនការរត់គេចពីបំណុលម្តងមួយជំហាន — កុំឲ្យការប្រាក់លេបអនាគត!** (*Snowball vs. Avalanche Debt Escape System*)
 - **Pillar:** Crisis-Proof Money · **Visual Studio:** Slate-Amber Vault Payoff Lab · **Cast:** Architect + Captain
 - **4 Standalone Reels:**
@@ -98,7 +98,7 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
   - **Reel C (System / Math):** *Snowball (សងតូចមុន ឈ្នះចិត្ត) vs Avalanche (សងការប្រាក់ខ្ពស់មុន ចំណេញលុយ)* — Side-by-side numeric comparison.
   - **Reel D (Checklist & Tease):** *ជំហានបិទបំណុលទាំង ៤ ដើម្បីគេងលក់ស្រួលវិញ* — Stop new debt + list rates + automate extra payment + celebrate 1 payoff.
 
-### Topic #27 (`topic27/`) — Calm Under Fire
+### Topic #37 (`topic37/`) — Calm Under Fire
 - **Title (KH / EN):** **គ្រប់គ្រងកំហឹង & សម្ពាធដូចអ្នកដឹកនាំ — កុំឲ្យ ១០ វិនាទីបំផ្លាញ ១០ ឆ្នាំ!** (*Emotional Mastery Under Extreme Pressure*)
 - **Pillar:** Emotional Mastery · **Visual Studio:** Midnight-Indigo & Soft Ice-Gold Calm Room · **Cast:** Doom Strategist + Realist Heroine
 - **4 Standalone Reels:**
@@ -107,7 +107,7 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
   - **Reel C (System / Shift):** *បច្ចេកទេស 90-Second Rule + 4-4-6 Reset* — Neuroscience of anger wave dying down in 90 seconds if you stop feeding it.
   - **Reel D (Checklist & Tease):** *ឃ្លាឆ្លាតវៃ ៣ ឃ្លាពេលត្រូវគេសួរ/ស្ដីបន្ទោសចំៗ* — Saveable response scripts + CTA.
 
-### Topic #28 (`topic28/`) — The Comeback Blueprint
+### Topic #38 (`topic38/`) — The Comeback Blueprint
 - **Title (KH / EN):** **ពេលជីវិតដួល ងើបឡើងវិញយ៉ាងម៉េចឲ្យរឹងមាំជាងមុន?** (*Rising After Failure, Loss, or Breakup*)
 - **Pillar:** Comeback Power · **Visual Studio:** Dusk-to-Dawn Gold Horizon Studio · **Cast:** Captain + Realist Heroine
 - **4 Standalone Reels:**
@@ -116,7 +116,7 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
   - **Reel C (System / Shift):** *វិធីសាងឡើងវិញ ៣ ដំណាក់កាល៖ ទទួលយក → រៀនមេរៀន → ជំហានតូចថ្មី* — Clean visual rebuild ladder.
   - **Reel D (Checklist & Tease):** *សញ្ញា ៣ យ៉ាងថាអ្នកកំពុងងើបឡើងវិញហើយ (ទោះអ្នកអត់ទាន់ឃើញលទ្ធផល)* — Encouraging closing Reel.
 
-### Topic #29 (`topic29/`) — AI-Proof Second Income Skills
+### Topic #39 (`topic39/`) — AI-Proof Second Income Skills
 - **Title (KH / EN):** **ជំនាញការពារអនាគតក្នុងយុគ AI — កុំពឹងតែប្រាក់ខែ ១ ប្រភព!** (*Building Unstoppable Career & Income Weapons in 2027*)
 - **Pillar:** Career & Income · **Visual Studio:** Futuristic Cobalt-Emerald Foundry · **Cast:** Architect + Doom Strategist
 - **4 Standalone Reels:**
@@ -125,18 +125,18 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
   - **Reel C (System / Shift):** *រូបមន្ត Skill Stack (ជំនាញស្នូល + AI + ការទំនាក់ទំនង)* — Multiply your hourly value 2–3×.
   - **Reel D (Checklist & Tease):** *ផែនការ ១ ម៉ោង/ថ្ងៃ ដើម្បីសាងចំណូលទី ២* — Practical evening habit blueprint + CTA.
 
-### Topic #30 (`topic30/`, Season 3 Finale) — Becoming the Shield Your Family Can Lean On
-- **Title (KH / EN):** **ក្លាយជាខែលដ៏រឹងមាំដែលគ្រួសារអាចពឹងផ្អែកបាន! (Season 3 Finale)** (*Strength, Stability & Purpose Beyond Yourself*)
+### Topic #40 (`topic40/`, Season 4 Finale) — Becoming the Shield Your Family Can Lean On
+- **Title (KH / EN):** **ក្លាយជាខែលដ៏រឹងមាំដែលគ្រួសារអាចពឹងផ្អែកបាន! (Season 4 Finale)** (*Strength, Stability & Purpose Beyond Yourself*)
 - **Pillar:** Family & Legacy · **Visual Studio:** Grand Golden-Emerald Hall Documentary · **Cast:** All 4 Doomsday Cast Members
 - **4 Standalone Reels:**
   - **Reel A (Wake-Up Hook):** *អំណាចពិតប្រាកដ មិនមែនជាការឲ្យគេខ្លាចទេ — តែជាការធ្វើឲ្យគ្រួសារមានសុវត្ថិភាព* — Emotional finale opener.
   - **Reel B (Hidden Trap):** *រឿង ៣ យ៉ាងដែលមនុស្សយល់ខុសពី «ភាពរឹងមាំ»* — Hiding pain, never asking for help, chasing ego over stability.
   - **Reel C (System / Shift):** *សសរទ្រូង ៤ ដើមនៃមនុស្សរឹងមាំ (លុយស្អាត • សុខភាព • ចិត្តស្ងប់ • វត្តមាន)* — Clean 4-pillar summary graphic.
-  - **Reel D (Checklist & Season Finale Tease):** *សារបិទរដូវកាលទី ៣ + ជំហានបន្ទាប់សម្រាប់អ្នកទស្សនា* — Inspiring finale + community question.
+  - **Reel D (Checklist & Season Finale Tease):** *សារបិទរដូវកាលទី ៤ + ជំហានបន្ទាប់សម្រាប់អ្នកទស្សនា* — Inspiring finale + community question.
 
 ---
 
-## 4. Standing Production Standards (Applied to Season 3)
+## 4. Standing Production Standards (Applied to Season 4)
 - **YouTube Long (`1920×1080`, `30 fps`, H.264 `yuv420p` `bt709`, CRF 18, AAC `256k` `48 kHz`, `-16 LUFS`):** Clean viewport, Safe Area `X: 160..1760`, `Y: 96..984`, no burned-in subtitles (`subtitles.srt` separate), CoreText `Battambang-Bold` (`_is_ascii_latin` excludes `"→"`).
-- **4 Synced Micro-Reels (`1080×1920`, `30 fps`, `45–65s`, `-16 LUFS`):** Standalone intro hook + self-contained core takeaway + closing CTA, vertical Safe Area `X: 84..948`, `Y: 216..1580`, stamped `SEASON 3 • EP NN • PART A/B/C/D`.
+- **4 Synced Micro-Reels (`1080×1920`, `30 fps`, `45–65s`, `-16 LUFS`):** Standalone intro hook + self-contained core takeaway + closing CTA, vertical Safe Area `X: 84..948`, `Y: 216..1580`, stamped `SEASON 4 • EP NN • PART A/B/C/D`.
 - **Voiceovers:** Local MLX `VoxCPM2-8bit` (every number spelled out in Khmer words inside `tts_text`).
