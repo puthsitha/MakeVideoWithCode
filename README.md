@@ -64,11 +64,14 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │       │   ├── topic4/              # Ep 4: លុយតូចៗដែលស៊ីលុយធំ (Micro-Leaks & Smart Swaps, 1080p)
 │       │   ├── topic5/              # Ep 5: ក្តីស្រឡាញ់មិនមែនទាល់តែរបស់ថ្លៃ (True Love vs Price Tags, 1080p)
 │       │   └── topic6/              # Ep 6: សម្បកក្រៅអ្នកមាន vs អ្នកមានពិតប្រាកដ (Looking vs Being Rich, 1080p)
-│       └── season_2/
-│           ├── SEASON2_PLAN.md      # Season 2 Roadmap (Topics #11–#20)
-│           ├── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
-│           ├── topic12/             # EP 12: Mobile System Design (Dark-Green Chalkboard)
-│           └── topic13/             # EP 13: Mobile App Security (Cyber-Noir Thriller)
+│       ├── season_2/
+│       │   ├── SEASON2_PLAN.md      # Season 2 Roadmap (Topics #11–#20)
+│       │   ├── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
+│       │   ├── topic12/             # EP 12: Mobile System Design (Dark-Green Chalkboard)
+│       │   └── topic13/             # EP 13: Mobile App Security (Cyber-Noir Thriller)
+│       └── season_3/
+│           ├── SEASON3_PLAN.md      # Season 3 Doomsday Roadmap & 4-Reel Atomization (Topics #21–#30)
+│           └── character_sheets/    # Avengers: Doomsday-inspired 2D character reference sheets (4 archetypes)
 ├── tech/                            # Niche 2: Mobile Development (Flutter, React Native, iOS, Android)
 │   ├── reels/                       # 9:16 Short-Form Tech Reels (1080×1920)
 │   │   ├── season_1/
@@ -188,6 +191,10 @@ Mirrors all 10 Tech YouTube Season 2 episodes (`topic11`–`topic20`) with disti
 
 #### Season 2 (`personal/youtube/season_2/`)
 - Full 10-episode production roadmap (**Topics #11–#20**): see [`personal/youtube/season_2/SEASON2_PLAN.md`](personal/youtube/season_2/SEASON2_PLAN.md).
+
+#### Season 3 (`personal/youtube/season_3/`)
+- **Doomsday Mindset** roadmap & **1-Topic → 1 YT Long + 4 Standalone Micro-Reels** blueprint (**Topics #21–#30**): see [`personal/youtube/season_3/SEASON3_PLAN.md`](personal/youtube/season_3/SEASON3_PLAN.md).
+- Synced weekly posting flow (`GMT+7`): see [`personal/POSTING_SCHEDULE.md`](personal/POSTING_SCHEDULE.md).
 
 ---
 
