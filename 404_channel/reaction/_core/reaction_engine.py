@@ -15,6 +15,7 @@ and YouTube, featuring:
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import shutil
@@ -174,9 +175,17 @@ def _render_youtube_evidence_card(ep: dict, out_dir: Path, cache_dir: Path) -> I
     card = Image.new("RGBA", (MV_W, MV_H), (18, 20, 28, 255))
     d = ImageDraw.Draw(card)
 
+    ev = ep.get("youtube_evidence") if isinstance(ep.get("youtube_evidence"), dict) else {}
+    duration_str = str(ev.get("duration", "03:58"))
+    title_str = str(ev.get("title", "All3rgy ft. Songha & Khat Sokhim - 2000s [Official Music Video]"))
+    channel_str = str(ev.get("channel", "ALL3RGY  •  Songha Official  •  Khat Sokhim"))
+    views_str = str(ev.get("views", "1,564,606 VIEWS (1.5M+)"))
+    likes_str = str(ev.get("likes", "13.4K LIKES"))
+    date_str = str(ev.get("date", "NOV 24, 2026"))
+
     thumb_p = out_dir / "source_mv.png"
     if not thumb_p.exists():
-        thumb_p = out_dir / "mv_frames" / "03_khat_sokhim.png"
+        thumb_p = out_dir / "mv_frames" / str(ep.get("thumb_mv_still", "03_khat_sokhim.png"))
 
     th_h = 392
     if thumb_p.exists():
@@ -198,37 +207,62 @@ def _render_youtube_evidence_card(ep: dict, out_dir: Path, cache_dir: Path) -> I
 
     # Duration pill on thumbnail bottom-right
     f_dur = _pil_font(18, bold=True)
-    d.rounded_rectangle([MV_W - 88, th_h - 42, MV_W - 16, th_h - 12], radius=8, fill=(10, 12, 18, 228))
-    d.text((MV_W - 72, th_h - 37), "03:58", font=f_dur, fill=(255, 255, 255, 255))
+    tb_d = d.textbbox((0, 0), duration_str, font=f_dur)
+    dw = tb_d[2] - tb_d[0]
+    dp_w = max(72, dw + 26)
+    d.rounded_rectangle([MV_W - dp_w - 16, th_h - 42, MV_W - 16, th_h - 12], radius=8, fill=(10, 12, 18, 228))
+    d.text((MV_W - dp_w - 16 + (dp_w - dw) // 2 - tb_d[0], th_h - 37), duration_str, font=f_dur, fill=(255, 255, 255, 255))
 
     # Metadata panel (Y: 392..567)
     d.rectangle([0, th_h, MV_W, MV_H], fill=(20, 23, 33, 255))
+    t_h6 = hashlib.md5(title_str.encode("utf-8")).hexdigest()[:6]
     title_im = render_khmer_flex(
-        "All3rgy ft. Songha & Khat Sokhim - 2000s [Official Music Video]",
+        title_str,
         cache_dir,
-        "yt_ev_title",
-        font_size=28,
-        max_width=950,
+        f"yt_ev_title_v2_{t_h6}",
+        font_size=23,
+        max_width=956,
         hex_color="FFFFFF",
         align="left",
         shadow=0,
         font_name="Battambang-Bold",
     )
-    card.alpha_composite(title_im, (26, th_h + 12))
+    title_y = th_h + 12
+    card.alpha_composite(title_im, (26, title_y))
 
-    f_chan = _pil_font(20, bold=True)
-    d.text((28, th_h + 68), "ALL3RGY  •  Songha Official  •  Khat Sokhim", font=f_chan, fill=(182, 192, 214, 255))
+    chan_y = max(th_h + 58, title_y + title_im.height + 4)
+    c_h6 = hashlib.md5(channel_str.encode("utf-8")).hexdigest()[:6]
+    chan_im = render_khmer_flex(
+        channel_str,
+        cache_dir,
+        f"yt_ev_chan_v2_{c_h6}",
+        font_size=19,
+        max_width=950,
+        hex_color="B6C0D6",
+        align="left",
+        shadow=0,
+        font_name="Battambang-Bold",
+    )
+    card.alpha_composite(chan_im, (26, chan_y))
 
-    # Evidence stat pills (1.5M+ views highlight)
+    # Evidence stat pills dynamically sized via textbbox so nothing clips or overlaps
     f_stat = _pil_font(21, bold=True)
-    d.rounded_rectangle([26, th_h + 108, 366, th_h + 150], radius=21, fill=(255, 72, 28, 245), outline=(255, 224, 130, 255), width=2)
-    d.text((46, th_h + 117), "1,564,606 VIEWS (1.5M+)", font=f_stat, fill=(255, 255, 255, 255))
-
-    d.rounded_rectangle([382, th_h + 108, 594, th_h + 150], radius=21, fill=(36, 42, 60, 255), outline=(105, 118, 152, 210), width=2)
-    d.text((406, th_h + 117), "13.4K LIKES", font=f_stat, fill=(235, 240, 252, 255))
-
-    d.rounded_rectangle([610, th_h + 108, 842, th_h + 150], radius=21, fill=(36, 42, 60, 255), outline=(105, 118, 152, 210), width=2)
-    d.text((634, th_h + 117), "NOV 24, 2026", font=f_stat, fill=(208, 216, 236, 255))
+    pills = [
+        (views_str, (255, 72, 28, 245), (255, 224, 130, 255), (255, 255, 255, 255)),
+        (likes_str, (36, 42, 60, 255), (105, 118, 152, 210), (235, 240, 252, 255)),
+        (date_str, (36, 42, 60, 255), (105, 118, 152, 210), (208, 216, 236, 255)),
+    ]
+    pill_h = 42
+    pill_top = min(MV_H - pill_h - 12, max(th_h + 108, chan_y + chan_im.height + 10))
+    px_cur = 26
+    for txt_p, fill_p, out_p, col_p in pills:
+        tb_p = d.textbbox((0, 0), txt_p, font=f_stat)
+        tw_p = tb_p[2] - tb_p[0]
+        th_p = tb_p[3] - tb_p[1]
+        pill_w = tw_p + 40
+        d.rounded_rectangle([px_cur, pill_top, px_cur + pill_w, pill_top + pill_h], radius=21, fill=fill_p, outline=out_p, width=2)
+        d.text((px_cur + 20 - tb_p[0], pill_top + (pill_h - th_p) // 2 - tb_p[1]), txt_p, font=f_stat, fill=col_p)
+        px_cur += pill_w + 16
     return card
 
 

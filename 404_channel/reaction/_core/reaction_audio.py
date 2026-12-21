@@ -144,6 +144,7 @@ def _apply_vocal_tune(
     sr: int,
     tune: str = "normal",
     is_unison: bool = False,
+    rate_override: Optional[float] = None,
 ) -> np.ndarray:
     """Apply subtle expressive pitch/tempo/EQ character tune, then re-lock active RMS."""
     if wav.size == 0:
@@ -151,7 +152,7 @@ def _apply_vocal_tune(
 
     prof = get_tune_profile(tune)
     semitones = float(prof.get("semitones", 0.0))
-    rate = float(prof.get("rate", 1.00))
+    rate = float(rate_override) if rate_override is not None else float(prof.get("rate", 1.00))
     eq = str(prof.get("eq", "")).strip()
 
     filters: List[str] = []
@@ -506,6 +507,69 @@ def _synth_warm_studio_bed(n_samples: int) -> np.ndarray:
     return _synth_mood_studio_bed(n_samples, mood="chill")
 
 
+def _probe_audio_duration(src_path: Path) -> float:
+    """Return audio duration in seconds via ffprobe, or 0.0 on failure."""
+    try:
+        ffprobe = shutil.which("ffprobe") or "/opt/homebrew/bin/ffprobe"
+        out = subprocess.check_output(
+            [
+                ffprobe, "-v", "error",
+                "-show_entries", "format=duration",
+                "-of", "default=noprint_wrappers=1:nokey=1",
+                str(src_path),
+            ],
+            text=True,
+        ).strip()
+        return float(out)
+    except Exception:
+        return 0.0
+
+
+def _load_bgm_instrument_loop(
+    src_path: Path,
+    n_samples: int,
+    start_sec: float = 0.0,
+    target_dbfs: float = -24.5,
+) -> np.ndarray:
+    """Load real instrumental audio loop at 48kHz stereo with speech-pocket EQ."""
+    if n_samples <= 0:
+        return np.zeros((0, 2), dtype=np.float32)
+    dur_sec = n_samples / float(SR)
+    src_dur = _probe_audio_duration(src_path)
+    eff_start = (float(start_sec) % src_dur) if src_dur > 1.0 else max(0.0, float(start_sec))
+    raw = subprocess.check_output([
+        FFMPEG, "-hide_banner", "-loglevel", "error",
+        "-stream_loop", "-1",
+        "-i", str(src_path),
+        "-ss", f"{eff_start:.3f}",
+        "-t", f"{dur_sec:.3f}",
+        "-vn",
+        "-af", "highpass=f=40,equalizer=f=2200:t=q:w=1.0:g=-2.5",
+        "-ar", str(SR), "-ac", "2", "-f", "f32le", "pipe:1",
+    ])
+    audio = np.frombuffer(raw, dtype=np.float32).copy()
+    if audio.size % 2 != 0:
+        audio = audio[:-1]
+    stereo = audio.reshape(-1, 2) if audio.size else np.zeros((0, 2), dtype=np.float32)
+    if len(stereo) == 0:
+        return np.zeros((n_samples, 2), dtype=np.float32)
+    if len(stereo) < n_samples:
+        reps = (n_samples // len(stereo)) + 1
+        stereo = np.tile(stereo, (reps, 1))
+    stereo = stereo[:n_samples]
+
+    mono_sq = np.mean(stereo * stereo, axis=1)
+    active = mono_sq[mono_sq > (10 ** (-45 / 10))]
+    rms = float(np.sqrt(np.mean(active))) if active.size > SR * 0.1 else float(np.sqrt(np.mean(mono_sq)))
+    if rms > 1e-6:
+        gain = float(np.clip((10 ** (target_dbfs / 20.0)) / rms, 0.05, 4.0))
+        stereo = stereo * gain
+    peak = float(np.max(np.abs(stereo))) if stereo.size else 0.0
+    if peak > 0.85:
+        stereo = stereo * (0.85 / peak)
+    return stereo.astype(np.float32)
+
+
 def _synth_mood_stinger(tune: str) -> np.ndarray:
     """Subtle musical mood stinger (~-22 dBFS) tailored per expression cue."""
     if tune == "greeting":
@@ -665,6 +729,7 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
         text: str,
         tune: str = "normal",
         is_unison: bool = False,
+        rate_override: Optional[float] = None,
     ) -> np.ndarray:
         nonlocal tts_bundle
         tune_key = resolve_tune_key(tune)
@@ -683,9 +748,33 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                 tts_bundle = _load_tts_model()
             print(f"[TTS:{speaker.upper()}] {cache_key} [tune={tune_key}] -> {text}")
             raw_wav = _synthesize_line(tts_bundle, text, ref_map[speaker], tune=tune_key)
+            if len(text.strip()) <= 20 and (len(raw_wav) / float(SR)) > 3.2:
+                best_wav = raw_wav
+                for _ in range(2):
+                    cand = _synthesize_line(tts_bundle, text, ref_map[speaker], tune=tune_key)
+                    if 0.45 * SR <= len(cand) < len(best_wav):
+                        best_wav = cand
+                    if (len(best_wav) / float(SR)) <= 2.6:
+                        break
+                raw_wav = best_wav
+                if (len(raw_wav) / float(SR)) > 3.2:
+                    abs_w = np.abs(raw_wav)
+                    thr = max(0.015, float(np.max(abs_w)) * 0.08)
+                    idx_hi = np.where(abs_w > thr)[0]
+                    i_start = int(idx_hi[0]) if len(idx_hi) > 0 else 0
+                    win = int(0.35 * SR)
+                    cut_i = min(len(raw_wav), i_start + int(2.2 * SR))
+                    for p in range(i_start + int(0.45 * SR), cut_i - win, int(0.05 * SR)):
+                        if float(np.mean(abs_w[p : p + win])) < thr * 0.45:
+                            cut_i = p + int(0.08 * SR)
+                            break
+                    raw_wav = raw_wav[:cut_i].copy()
+                    fo = min(int(0.08 * SR), len(raw_wav) // 3)
+                    if fo > 0:
+                        raw_wav[-fo:] *= np.linspace(1.0, 0.0, fo, dtype=np.float32)
             sf.write(str(raw_p), raw_wav, samplerate=SR, subtype="PCM_16")
 
-        tuned_wav = _apply_vocal_tune(raw_wav, SR, tune=tune_key, is_unison=is_unison)
+        tuned_wav = _apply_vocal_tune(raw_wav, SR, tune=tune_key, is_unison=is_unison, rate_override=rate_override)
         sf.write(str(wav_p), tuned_wav, samplerate=SR, subtype="PCM_16")
         return tuned_wav
 
@@ -728,7 +817,8 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                 spk = str(ov["speaker"])
                 txt = str(ov["text"])
                 tune_key = str(ov.get("tune", "normal"))
-                wav = get_voice_line(f"{sid}_ov{idx:02d}", spk, txt, tune=tune_key, is_unison=False)
+                rate_ovr = float(ov["rate"]) if ov.get("rate") is not None else None
+                wav = get_voice_line(f"{sid}_ov{idx:02d}", spk, txt, tune=tune_key, is_unison=False, rate_override=rate_ovr)
                 at_s = float(ov.get("at_sec", 0.5))
                 dur_s = len(wav) / float(SR)
                 over_turns.append({
@@ -767,9 +857,10 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                 spk = str(d["speaker"])
                 txt = str(d["text"])
                 tune_key = str(d.get("tune", seg.get("bgm_mood", "normal")))
+                rate_ovr = float(d["rate"]) if d.get("rate") is not None else None
                 if spk == "both":
-                    wav_r = get_voice_line(f"{sid}_d{idx:02d}", "reaksa", txt, tune=tune_key, is_unison=True)
-                    wav_s = get_voice_line(f"{sid}_d{idx:02d}", "sitha", txt, tune=tune_key, is_unison=True)
+                    wav_r = get_voice_line(f"{sid}_d{idx:02d}", "reaksa", txt, tune=tune_key, is_unison=True, rate_override=rate_ovr)
+                    wav_s = get_voice_line(f"{sid}_d{idx:02d}", "sitha", txt, tune=tune_key, is_unison=True, rate_override=rate_ovr)
                     dur_s = max(len(wav_r), len(wav_s)) / float(SR)
                     t_start = seg_start + local_t
                     t_end = t_start + dur_s
@@ -790,7 +881,7 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                         "sfx": d.get("sfx"),
                     })
                 else:
-                    wav = get_voice_line(f"{sid}_d{idx:02d}", spk, txt, tune=tune_key, is_unison=False)
+                    wav = get_voice_line(f"{sid}_d{idx:02d}", spk, txt, tune=tune_key, is_unison=False, rate_override=rate_ovr)
                     dur_s = len(wav) / float(SR)
                     t_start = seg_start + local_t
                     t_end = t_start + dur_s
@@ -815,6 +906,7 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
                 "id": sid,
                 "type": "comment",
                 "bgm_mood": str(seg.get("bgm_mood", "chill")),
+                "bgm_start_sec": seg.get("bgm_start_sec"),
                 "section_label": str(seg.get("section_label", "404 TALK")),
                 "mv_frame_sec": float(seg.get("mv_frame_sec", 0.0)),
                 "is_rating": bool(seg.get("is_rating", False)),
@@ -972,7 +1064,26 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
 
         prev_type = seg["type"]
 
-    # Mood-adaptive studio BGM per comment segment with 0.35s smooth crossfade envelopes
+    # Mood-adaptive studio BGM (or real extracted instrumental track) per comment segment with 0.35s smooth crossfades
+    bgm_inst_raw = ep.get("bgm_instrument")
+    bgm_path: Optional[Path] = None
+    if bgm_inst_raw:
+        cand_ep = ep_dir / str(bgm_inst_raw)
+        cand_root = ROOT_DIR / str(bgm_inst_raw)
+        if Path(str(bgm_inst_raw)).is_absolute() and Path(str(bgm_inst_raw)).exists():
+            bgm_path = Path(str(bgm_inst_raw))
+        elif cand_ep.exists():
+            bgm_path = cand_ep
+        elif cand_root.exists():
+            bgm_path = cand_root
+        else:
+            print(f"[WARN] bgm_instrument not found ({bgm_inst_raw}); falling back to synth studio bed.")
+    use_real_bgm = bgm_path is not None
+    if use_real_bgm:
+        print(f"[BGM] Using real instrumental track -> {bgm_path}")
+    bgm_target_dbfs = float(ep.get("bgm_target_dbfs", -24.5))
+    default_bgm_offset = 12.0
+
     studio_bed_raw = np.zeros((total_samples, 2), dtype=np.float32)
     bed_weight = np.zeros(total_samples, dtype=np.float32)
     xfade_n = int(0.35 * SR)
@@ -985,7 +1096,12 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
         if seg_n <= 0:
             continue
         mood = str(seg.get("bgm_mood", "chill"))
-        seg_bed = _synth_mood_studio_bed(seg_n, mood=mood)
+        if use_real_bgm and bgm_path is not None:
+            seg_start_s = float(seg["bgm_start_sec"]) if seg.get("bgm_start_sec") is not None else default_bgm_offset
+            seg_bed = _load_bgm_instrument_loop(bgm_path, seg_n, start_sec=seg_start_s, target_dbfs=bgm_target_dbfs)
+            default_bgm_offset += 35.0
+        else:
+            seg_bed = _synth_mood_studio_bed(seg_n, mood=mood)
         win = np.ones(seg_n, dtype=np.float32)
         edge = min(xfade_n, seg_n // 3)
         if edge > 0:
@@ -1001,13 +1117,13 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
     bed_mask = uniform_filter1d(bed_mask, size=int(0.25 * SR))
     studio_bed = studio_bed_raw * bed_mask[:, None]
 
-    # Voice-synced ducking on MV music & subtle ducking on instrumental talk BGM
+    # Voice-synced ducking on MV music & ducking on instrumental talk BGM
     vo_mono = reaksa_mono + sitha_mono
     vo_env = maximum_filter1d(np.abs(vo_mono), size=int(0.24 * SR))
     vo_env = uniform_filter1d(vo_env, size=int(0.28 * SR))
     duck = np.clip(vo_env / 0.025, 0.0, 1.0)
     mv_gain = 1.0 - 0.80 * duck   # -14 dB duck during over-talk
-    bed_gain = 1.0 - 0.30 * duck  # -3 dB gentle dip under active speech so BGM stays audible
+    bed_gain = 1.0 - (0.42 if use_real_bgm else 0.30) * duck
 
     vo_stereo = np.stack([vo_mono, vo_mono], axis=1)
     mixed = vo_stereo * 1.32 + mv_stereo * mv_gain[:, None] + studio_bed * bed_gain[:, None] + sfx_stereo
@@ -1059,7 +1175,7 @@ def build_episode_audio(ep_dir: Path, reuse_vo: bool = False) -> Dict[str, Any]:
     cue_idx = 1
     for seg in resolved_segments:
         for turn in seg["turns"]:
-            spk_label = "រក្សា & ស៊ីថា" if turn["speaker"] == "both" else ("រក្សា" if turn["speaker"] == "reaksa" else "ស៊ីថា")
+            spk_label = "Alex & ស៊ីថា" if turn["speaker"] == "both" else ("Alex" if turn["speaker"] == "reaksa" else "ស៊ីថា")
             sents = _split_khmer_sentences(turn["text"])
             if not sents:
                 continue

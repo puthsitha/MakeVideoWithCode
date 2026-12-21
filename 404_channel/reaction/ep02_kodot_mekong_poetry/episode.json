@@ -1,0 +1,344 @@
+{
+  "episode_id": "ep02_kodot_mekong_poetry",
+  "title": "404 REACTION | KODOT - កំណាព្យទន្លេមេគង្គ | MEKONG POETRY (សិល្បៈកម្រិតកំពូល!)",
+  "track_display": "KODOT — កំណាព្យទន្លេមេគង្គ | MEKONG POETRY [Official MV]",
+  "mv_url": "https://www.youtube.com/watch?v=9d1hD4QbgKI",
+  "mv_duration_sec": 214.74,
+  "background_image": "assets/background/img034.jpg",
+  "bgm_instrument": "output/source_mv_instrumental.wav",
+  "thumb_bg_left": "assets/background/img022.jpg",
+  "thumb_bg_right": "assets/background/img034.jpg",
+  "thumb_bg_reel": "assets/background/img023.jpg",
+  "thumb_mv_still": "frame_13_02m41s.png",
+  "thumb_mv_still_alt": "frame_16_03m20s.png",
+  "thumb_hook_km": "ព្រឺសម្បុរ!",
+  "thumb_artist_line": "KODOT • HEANG SOPHY",
+  "thumb_song_title": "MEKONG POETRY",
+  "youtube_evidence": {
+    "duration": "03:35",
+    "title": "KODOT - កំណាព្យទន្លេមេគង្គ | MEKONG POETRY [Official MV]",
+    "channel": "Kodot-គោដុត  •  Heang Sophy  •  Dir. Lazyboy",
+    "views": "25.9K+ VIEWS",
+    "likes": "1.97K LIKES",
+    "date": "DEC 19, 2026"
+  },
+  "voice_samples": {
+    "reaksa": "assets/voices/reactions/reaksa404.wav",
+    "sitha": "assets/voices/reactions/sitha404.wav"
+  },
+  "segments": [
+    {
+      "id": "01_intro",
+      "type": "comment",
+      "bgm_mood": "greeting",
+      "bgm_start_sec": 100.0,
+      "section_label": "404 INTRO",
+      "chapter_title": "បើកឆាក & ណែនាំបទ កំណាព្យទន្លេមេគង្គ",
+      "mv_frame_sec": 161.0,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bone-crack.mp3", "at_sec": 0.05, "max_dur": 0.85, "gain": 0.45 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "greeting",
+          "emotion": "happy",
+          "react_emotion": "happy",
+          "text": "សួស្តីអ្នកទាំងអស់គ្នា! ស្វាគមន៍មកកាន់ឆានែល បួនសូន្យបួន រីអ៊ែកសិន! ខ្ញុំ អាឡិច!",
+          "caption": "សួស្តី! ស្វាគមន៍មកកាន់ 404 REACTION — ខ្ញុំ Alex!",
+          "sfx": { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.60, "gain": 0.50 }
+        },
+        {
+          "speaker": "sitha",
+          "tune": "greeting",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ហើយខ្ញុំស៊ីថា! ថ្ងៃនេះយើងមក រីអ៊ែក បទថ្មីដ៏មានអត្ថន័យ គឺបទ កំណាព្យទន្លេមេគង្គ ឬ មេគង្គ ផូទ្រី របស់ កូដុត ដែលយកសំនៀងដើមពីអ្នកស្រី ហឿង សុភី!",
+          "caption": "ខ្ញុំ ស៊ីថា! ថ្ងៃនេះ React បទ «កំណាព្យទន្លេមេគង្គ | MEKONG POETRY» — KODOT (Sample: Heang Sophy)!",
+          "sfx": { "file": "assets/sound_meme/bing-bing-bing.mp3", "offset_sec": 0.0, "max_dur": 0.90, "gain": 0.44 }
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "laugh",
+          "text": "ពួកយើងដឹងថាអ្នកខ្លះបានស្តាប់បទនេះហើយ ចឹងយើងសូមកាត់យកតែកន្លែង រីអ៊ែក បានហើយ។ តោះចុចស្តាប់ទាំងអស់គ្នា!",
+          "caption": "ពួកយើងដឹងថាអ្នកខ្លះបានស្តាប់បទនេះហើយ ចឹងសូមកាត់យកតែកន្លែង React បានហើយ!"
+        }
+      ]
+    },
+    {
+      "id": "02_watch_intro_golden_era",
+      "type": "watch",
+      "section_label": "GOLDEN ERA SAMPLE",
+      "chapter_title": "បើកឆាកជញ្ជាំងវីរៈសិល្បករ & សំនៀងដើម Heang Sophy",
+      "mv_start": 4.0,
+      "mv_end": 34.0,
+      "banner_text": "🎧 កំពុងស្តាប់... KODOT — កំណាព្យទន្លេមេគង្គ (Sample: Heang Sophy)",
+      "emotion_cues": [
+        { "at_sec": 0.0, "reaksa": "happy", "sitha": "cool" },
+        { "at_sec": 8.0, "reaksa": "amazing", "sitha": "happy" },
+        { "at_sec": 20.0, "reaksa": "amazing", "sitha": "amazing" }
+      ],
+      "over_lines": [
+        {
+          "at_sec": 4.5,
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "វ៉ាវ! មើលជញ្ជាំងពេញដោយរូបវីរៈសិល្បករ ស៊ីន ស៊ីសាមុត រស់ សេរីសុទ្ធា និង ប៉ែន រ៉ន ហើយសំនៀងដើម ហឿង សុភី ចូលមកព្រឺសម្បុរហ្មង!",
+          "caption": "ជញ្ជាំងវីរៈសិល្បករជំនាន់មាស + សំនៀងដើម Heang Sophy ព្រឺសម្បុរហ្មង!"
+        }
+      ]
+    },
+    {
+      "id": "03_talk_golden_era_hustle",
+      "type": "comment",
+      "bgm_mood": "wow",
+      "bgm_start_sec": 132.0,
+      "section_label": "404 BREAKDOWN",
+      "chapter_title": "ជញ្ជាំងវីរៈសិល្បករជំនាន់មាស & ក្រដាសព្រាងពេញបន្ទប់",
+      "mv_frame_sec": 5.0,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/metal-gear-alert-sound.mp3", "at_sec": 0.15, "max_dur": 1.1, "gain": 0.56 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "amazing",
+          "text": "វ៉ាវ! ឈប់សិនឈប់សិន! គ្រាន់តែបើកឆាកដាក់រូបវីរៈសិល្បករជំនាន់មាសពេញជញ្ជាំង ហើយកម្រិតហ្វីល បួនទល់បី បែបវីនថេច គឺមានអារម្មណ៍ដូចកំពុងមើលភាពយន្តអ៊ីចឹង!",
+          "caption": "បើកឆាកបែប Film 4:3 Vintage + រូបវីរៈសិល្បករជំនាន់មាស ដូចភាពយន្ត!",
+          "sfx": { "file": "assets/sound_meme/anime-wow-sound.mp3", "offset_sec": 0.0, "max_dur": 1.9, "gain": 0.50 }
+        },
+        {
+          "speaker": "sitha",
+          "tune": "storytelling",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ហើយមើលក្រដាសដែលគាត់សរសេរហើយច្របាច់ចោលពេញបន្ទប់នោះ! វាបង្ហាញពីការតស៊ូ និងភាពព្យាយាមរបស់អ្នកនិពន្ធមុននឹងចេញបទមួយដ៏ល្អ!",
+          "caption": "ភ្នំក្រដាសព្រាងពេញបន្ទប់ — ឆ្លុះបញ្ចាំងការតស៊ូរបស់អ្នកនិពន្ធ!"
+        }
+      ]
+    },
+    {
+      "id": "04_watch_bw_and_drop",
+      "type": "watch",
+      "section_label": "B&W & BEAT DROP",
+      "chapter_title": "ឈុតស-ខ្មៅ & Beat Drop ចូលពន្លឺព្រះអាទិត្យ",
+      "clips": [
+        { "mv_start": 55.0, "mv_end": 74.0 },
+        { "mv_start": 98.0, "mv_end": 125.0 }
+      ],
+      "banner_text": "🔥 ឈុតស-ខ្មៅ & Beat Drop — KODOT (MEKONG POETRY)",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/vine-boom-meme_cCCpxZG.mp3", "at_sec": 21.2, "max_dur": 1.15, "gain": 0.55 }
+      ],
+      "emotion_cues": [
+        { "at_sec": 0.0, "reaksa": "cool", "sitha": "cool" },
+        { "at_sec": 19.0, "reaksa": "amazing", "sitha": "amazing" },
+        { "at_sec": 30.0, "reaksa": "amazing", "sitha": "happy" }
+      ],
+      "over_lines": [
+        {
+          "at_sec": 23.5,
+          "speaker": "reaksa",
+          "tune": "wow",
+          "rate": 0.90,
+          "emotion": "amazing",
+          "react_emotion": "amazing",
+          "text": "អូហូ! ប៊ីតទម្លាក់មកភ្លាម! កាត់ពីឈុត ស ខ្មៅ ។ ចូលប្លង់ពន្លឺព្រះអាទិត្យ លើឥដ្ឋខ្មែរ ។ ញាក់សាច់មែនទែន!",
+          "caption": "Beat Drop កាត់ពី B&W ចូលពន្លឺព្រះអាទិត្យលើឥដ្ឋខ្មែរ — ញាក់សាច់!"
+        }
+      ]
+    },
+    {
+      "id": "05_talk_production_selfmade",
+      "type": "comment",
+      "bgm_mood": "comedy",
+      "bgm_start_sec": 150.0,
+      "section_label": "SELF-MADE ARTIST",
+      "chapter_title": "KODOT ផលិតភ្លេង និពន្ធ & ម៉ាស្ទ័រដោយខ្លួនឯង",
+      "mv_frame_sec": 122.0,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bone-crack.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.45 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "សំខាន់បំផុត បទ កំណាព្យទន្លេមេគង្គ នេះ ទាំងផលិតភ្លេង និពន្ធប៉ារ៉ូល មិច និងម៉ាស្ទ័រ គឺ កូដុត ធ្វើដោយខ្លួនឯងទាំងអស់តែម្តង!",
+          "caption": "Beat, Lyrics, Mix & Master — KODOT ផលិតដោយខ្លួនឯងទាំងអស់!"
+        },
+        {
+          "speaker": "reaksa",
+          "tune": "comedy",
+          "emotion": "laugh",
+          "react_emotion": "laugh",
+          "text": "ហើយឈុតហូបមីពេលយប់អង្គុយគិតប៉ារ៉ូលនោះ ពិតជាជីវិតពិតរបស់អ្នកធ្វើភ្លេងឯករាជ្យហ្មង! ទាំងរ៉េបផង ផលិតខ្លួនឯងផង គុណភាពពេញដៃ!",
+          "caption": "ឈុតហូបមីគិតប៉ារ៉ូលពេលយប់ — ជីវិតពិតរបស់ Independent Artist!",
+          "sfx": { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.60, "gain": 0.48 }
+        }
+      ]
+    },
+    {
+      "id": "06_watch_climax_fire",
+      "type": "watch",
+      "section_label": "CLIMAX & FINALE",
+      "chapter_title": "ឈុត Climax & ដុតក្រដាសកំណាព្យចុងបទ",
+      "clips": [
+        { "mv_start": 158.0, "mv_end": 174.0 },
+        { "mv_start": 184.0, "mv_end": 206.0 }
+      ],
+      "banner_text": "🎬 ឈុត Climax & ដុតក្រដាសកំណាព្យ — MEKONG POETRY",
+      "sfx_cues": [
+        { "file": "assets/sound_meme/oh-my-god.mp3", "at_sec": 31.5, "max_dur": 1.35, "gain": 0.42 }
+      ],
+      "emotion_cues": [
+        { "at_sec": 0.0, "reaksa": "amazing", "sitha": "happy" },
+        { "at_sec": 20.0, "reaksa": "amazing", "sitha": "amazing" }
+      ],
+      "over_lines": [
+        {
+          "at_sec": 33.0,
+          "speaker": "sitha",
+          "tune": "wow",
+          "emotion": "amazing",
+          "react_emotion": "amazing",
+          "text": "មើលឈុតដុតក្រដាសកំណាព្យក្បែររូបលោកតា ស៊ីន ស៊ីសាមុត នោះមើល! សិល្បៈកម្រិតកំពូល!",
+          "caption": "ឈុតដុតក្រដាសកំណាព្យក្បែររូប Sinn Sisamouth — សិល្បៈកម្រិតកំពូល!"
+        }
+      ]
+    },
+    {
+      "id": "07_talk_visual_direction",
+      "type": "comment",
+      "bgm_mood": "chill",
+      "bgm_start_sec": 174.0,
+      "section_label": "MV DIRECTION",
+      "chapter_title": "សរសើរ Director Lazyboy & Colorist Nick.",
+      "mv_frame_sec": 200.0,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bone-crack.mp3", "at_sec": 0.08, "max_dur": 0.85, "gain": 0.45 }
+      ],
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "chill",
+          "emotion": "cool",
+          "react_emotion": "happy",
+          "text": "ការដឹកនាំរបស់ ឡេស៊ីប៊យ និងពណ៌ហ្វីលរបស់ និក គឺស៊ីជាមួយអារម្មណ៍បទខ្លាំងណាស់! ឈុតដុតក្រដាសចុងបទដូចជានិមិត្តរូបនៃការឆេះឈួលដោយក្តីស្រលាញ់ចំពោះសិល្បៈខ្មែរ!",
+          "caption": "Dir. Lazyboy & Colorist Nick. — ពណ៌ហ្វីល និងឈុតដុតក្រដាសមានអត្ថន័យជ្រៅ!"
+        },
+        {
+          "speaker": "sitha",
+          "tune": "chill",
+          "emotion": "laugh",
+          "react_emotion": "cool",
+          "text": "ការយកសំនៀងដើមជំនាន់មាសមកច្នៃជាហ៊ីបហបសម័យថ្មីបែបនេះ ជួយឱ្យក្មេងជំនាន់ក្រោយនៅតែចងចាំមរតកតន្ត្រីខ្មែរ!",
+          "caption": "ភ្ជាប់សំនៀងជំនាន់មាសមកហ៊ីបហបសម័យថ្មី — រក្សាមរតកតន្ត្រីខ្មែរ!",
+          "sfx": { "file": "assets/sound_meme/uhh-oof.mp3", "at_end": true, "offset_sec": -0.10, "max_dur": 0.60, "gain": 0.45 }
+        }
+      ]
+    },
+    {
+      "id": "08_rating_outro",
+      "type": "comment",
+      "bgm_mood": "byebye",
+      "bgm_start_sec": 190.0,
+      "section_label": "404 SCORE CARD",
+      "chapter_title": "ដាក់ពិន្ទុ 404 & លាអ្នកទស្សនា",
+      "mv_frame_sec": 161.0,
+      "is_rating": true,
+      "sfx_cues": [
+        { "file": "assets/sound_meme/bing-bing-bing.mp3", "at_sec": 0.10, "max_dur": 1.1, "gain": 0.52 }
+      ],
+      "subscribe_overlay": {
+        "at_turn_idx": 1,
+        "offset_sec": 0.40,
+        "video": "assets/socail-medais/subscribe_green_screen.mp4",
+        "sfx_hits": [
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.00, "max_dur": 0.45, "gain": 0.62 },
+          { "file": "assets/sound_meme/click.mp3", "at_sec": 1.67, "max_dur": 0.45, "gain": 0.66 },
+          { "file": "assets/sound_meme/whatsapp-notification.mp3", "at_sec": 2.33, "max_dur": 0.85, "gain": 0.58 }
+        ]
+      },
+      "rating_card": {
+        "heading": "404 SCORE CARD — MEKONG POETRY",
+        "rows": [
+          { "label": "ភ្លេង & Sample ហឿង សុភី (Beat & Sample)", "score": "9.5 / 10" },
+          { "label": "ទំនុកច្រៀង & អារម្មណ៍ (Lyrics & Flow)", "score": "9.5 / 10" },
+          { "label": "ពណ៌ហ្វីល & សាច់រឿង MV (Direction)", "score": "10 / 10" }
+        ],
+        "overall": "ពិន្ទុសរុប: 9.7 / 10  •  សិល្បៈកម្រិតកំពូល!"
+      },
+      "dialogue": [
+        {
+          "speaker": "reaksa",
+          "tune": "hype",
+          "emotion": "amazing",
+          "react_emotion": "happy",
+          "text": "សម្រាប់ពួកយើង ឆានែល បួនសូន្យបួន សូមដាក់ពិន្ទុបទ កំណាព្យទន្លេមេគង្គ របស់ កូដុត ប្រាំបួនចុចប្រាំពីរលើដប់ សិល្បៈកម្រិតកំពូល!",
+          "caption": "404 Score: 9.7 / 10 — សិល្បៈកម្រិតកំពូល!",
+          "sfx": { "file": "assets/sound_meme/children-yaysound.mp3", "offset_sec": 2.2, "max_dur": 2.4, "gain": 0.42 }
+        },
+        {
+          "speaker": "sitha",
+          "tune": "byebye",
+          "emotion": "happy",
+          "react_emotion": "cool",
+          "text": "កុំភ្លេចចុច ឡៃ ស៊ែរ និង សាប់ស្ក្រែប ឆានែល បួនសូន្យបួន ហើយខំមិនប្រាប់ថាចង់ឱ្យយើង រីអ៊ែក បទណាបន្ទាប់ទៀត! ជួបគ្នាភាគក្រោយ!",
+          "caption": "Like, Share & Subscribe 404 Channel! Comment បទបន្ទាប់ខាងក្រោមផង!"
+        },
+        {
+          "speaker": "both",
+          "tune": "byebye",
+          "emotion": "laugh",
+          "react_emotion": "laugh",
+          "text": "បាយៗ!",
+          "caption": "បាយៗ! (Goodbye!) — 404 CHANNEL"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "title_options": [
+      "ព្រឺសម្បុរ! 404 REACTION | KODOT - កំណាព្យទន្លេមេគង្គ | MEKONG POETRY [Alex & Sitha]",
+      "សិល្បៈកម្រិតកំពូល! Alex & ស៊ីថា Reaction បទ កំណាព្យទន្លេមេគង្គ - KODOT (Sample: Heang Sophy)",
+      "404 Channel Reacting to KODOT - កំណាព្យទន្លេមេគង្គ | MEKONG POETRY [Official MV]"
+    ],
+    "description_intro": "🔥 សិល្បៈកម្រិតកំពូល! Alex និង ស៊ីថា មក Reaction និងវិភាគបទ «កំណាព្យទន្លេមេគង្គ | MEKONG POETRY» របស់ KODOT ដែលយកសំនៀងដើមពីអ្នកស្រី ហឿង សុភី (Heang Sophy) មកច្នៃជា Hip-Hop បែបកំណាព្យ អមដោយ MV Film 4:3 ដឹកនាំដោយ Lazyboy និង Colorist Nick.!",
+    "original_mv_credit": "🎵 ទស្សនា Official MV ដើម៖\nKODOT - កំណាព្យទន្លេមេគង្គ | MEKONG POETRY (OFFICIAL MUSIC VIDEO)\nhttps://www.youtube.com/watch?v=9d1hD4QbgKI",
+    "cta_line": "តើអ្នកដាក់ពិន្ទុបទ «កំណាព្យទន្លេមេគង្គ» នេះប៉ុន្មានលើ ១០? ហើយចង់ឱ្យ Alex & ស៊ីថា Reaction បទណាបន្ទាប់ទៀត? Comment ខាងក្រោមផង!",
+    "hashtags": [
+      "#404Channel",
+      "#Universe404",
+      "#KhmerReaction",
+      "#KODOT",
+      "#MekongPoetry",
+      "#កំណាព្យទន្លេមេគង្គ",
+      "#HeangSophy",
+      "#KhmerHipHop",
+      "#KhmerMusic",
+      "#MusicReaction"
+    ],
+    "tags": [
+      "404 Channel",
+      "Universe 404",
+      "404 Reaction",
+      "Alex Sitha Reaction",
+      "KODOT Mekong Poetry reaction",
+      "KODOT កំណាព្យទន្លេមេគង្គ",
+      "Heang Sophy sample",
+      "Khmer music reaction",
+      "Khmer rap reaction",
+      "Khmer hip hop reaction",
+      "Lazyboy director",
+      "ប្រតិកម្មបទចម្រៀងខ្មែរ"
+    ]
+  }
+}

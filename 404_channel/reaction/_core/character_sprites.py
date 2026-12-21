@@ -214,7 +214,7 @@ def build_contact_sheet(out_path: Path) -> Path:
     bg = Image.new("RGBA", (w, h), (22, 24, 34, 255))
     draw = ImageDraw.Draw(bg)
 
-    for block_idx, (name, sprites) in enumerate([("REAKSA (ALEX)", reaksa), ("SITHA", sitha)]):
+    for block_idx, (name, sprites) in enumerate([("ALEX", reaksa), ("SITHA", sitha)]):
         ox = pad + block_idx * (cols * cell + 48)
         draw.text((ox, pad), name, fill=(255, 200, 90, 255))
         for i, expr in enumerate(EXPRESSIONS):

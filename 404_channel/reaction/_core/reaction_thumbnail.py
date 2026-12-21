@@ -236,15 +236,27 @@ def generate_thumbnails(ep_dir: Path) -> Dict[str, Path]:
     mv_sh.alpha_composite(mv_box, (8, 8))
     yt.alpha_composite(mv_sh, (split_x + 22, 92))
 
-    # Bottom-right: Big "2000s" + "REACTION" stamp
+    # Bottom-right: Big song title + "REACTION" stamp (auto-stack if title is longer than "2000s")
+    rw = W16 - split_x
     song_im = _render_outlined_text_pil(f"\"{song_title}\"", 56, fill=(255, 220, 55, 255), outline_px=6, outline_rgba=(20, 20, 28, 255))
-    react_im = _render_outlined_text_pil("REACTION", 92, fill=(240, 42, 30, 255), outline_px=8, outline_rgba=(255, 255, 255, 255))
-    yt.alpha_composite(song_im, (split_x + 28, 492))
-    yt.alpha_composite(react_im, (split_x + 206, 514))
+    if song_im.width <= 172:
+        react_im = _render_outlined_text_pil("REACTION", 92, fill=(240, 42, 30, 255), outline_px=8, outline_rgba=(255, 255, 255, 255))
+        yt.alpha_composite(song_im, (split_x + 28, 492))
+        yt.alpha_composite(react_im, (split_x + 206, 514))
+    else:
+        sz_s = 42
+        while sz_s >= 24:
+            song_im = _render_outlined_text_pil(f"\"{song_title}\"", sz_s, fill=(255, 220, 55, 255), outline_px=5, outline_rgba=(20, 20, 28, 255))
+            if song_im.width <= rw - 48:
+                break
+            sz_s -= 3
+        react_im = _render_outlined_text_pil("REACTION", 82, fill=(240, 42, 30, 255), outline_px=8, outline_rgba=(255, 255, 255, 255))
+        yt.alpha_composite(song_im, (split_x + (rw - song_im.width) // 2, 470))
+        yt.alpha_composite(react_im, (split_x + (rw - react_im.width) // 2, 528))
 
     # Bottom-right subtle Khmer credit strip
-    km_sub = render_khmer_flex("រក្សា (Alex) & ស៊ីថា • 404 CHANNEL", cache_dir, "yt_sub", font_size=26, max_width=640, hex_color="E8ECF5", align="center", shadow=1, font_name="Battambang-Bold")
-    yt.alpha_composite(km_sub, (split_x + (W16 - split_x - km_sub.width) // 2, 650))
+    km_sub = render_khmer_flex("Alex & ស៊ីថា • 404 CHANNEL", cache_dir, "yt_sub_alex", font_size=26, max_width=640, hex_color="E8ECF5", align="center", shadow=1, font_name="Battambang-Bold")
+    yt.alpha_composite(km_sub, (split_x + (rw - km_sub.width) // 2, 650))
 
     # Left half foreground: Reaksa (AMAZING) & Sitha (LAUGH) busts (clean lower-left)
     _draw_host_bust(yt, reaksa["amazing"], cx=168, bottom_y=692, head_size=268, shoulder_color=(42, 46, 58, 255), vest_color=(28, 32, 44, 255))
@@ -279,7 +291,7 @@ def generate_thumbnails(ep_dir: Path) -> Dict[str, Path]:
 
     # Artist & Song banner
     r_art = _render_outlined_text_pil(artist_line, 36, fill=(255, 132, 28, 255), outline_px=6, outline_rgba=(255, 255, 255, 255))
-    r_song = _render_outlined_text_pil(f"2000s  •  OFFICIAL MV", 44, fill=(255, 222, 65, 255), outline_px=6, outline_rgba=(18, 20, 28, 255))
+    r_song = _render_outlined_text_pil(f"{song_title}  •  OFFICIAL MV", 44, fill=(255, 222, 65, 255), outline_px=6, outline_rgba=(18, 20, 28, 255))
     r45.alpha_composite(r_art, ((W45 - r_art.width) // 2, 138))
     r45.alpha_composite(r_song, ((W45 - r_song.width) // 2, 198))
 
