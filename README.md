@@ -70,9 +70,16 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │       │   └── topic10/             # Ep 10 (Finale): ទម្ងន់ដែលអ្នកផ្ទះមិនបានឃើញ (Silent Weight, 1080p)
 │       ├── season_2/
 │       │   ├── SEASON2_PLAN.md      # Season 2 Roadmap (Topics #11–#20)
-│       │   ├── topic11/             # EP 11: Production Crash Debugging (Crime-Board Forensics)
-│       │   ├── topic12/             # EP 12: Mobile System Design (Dark-Green Chalkboard)
-│       │   └── topic13/             # EP 13: Mobile App Security (Cyber-Noir Thriller)
+│       │   ├── topic11/             # EP 11: 0% Installment & BNPL Trap (Midnight Cobalt Audit Lab)
+│       │   ├── topic12/             # EP 12: Working Hard vs. High-Value Impact (Warm Walnut Blueprint)
+│       │   ├── topic13/             # EP 13: Lending Money to Friends (Olive-Parchment Dialogue Table)
+│       │   ├── topic14/             # EP 14: Renting vs. Buying a Home (Architectural Cream Blueprint)
+│       │   ├── topic15/             # EP 15: Burnout vs. Laziness (Dusk Lavender-Mist Tea Sanctuary)
+│       │   ├── topic16/             # EP 16: 5 Green Flags Before Marriage (Apricot-Ivory & Burgundy)
+│       │   ├── topic17/             # EP 17: 6-Month Emergency Fund (Slate-Teal & Gold Vault Shield)
+│       │   ├── topic18/             # EP 18: How to Say No Without Guilt (Sand-Paper & Deep Indigo)
+│       │   ├── topic19/             # EP 19: Supporting Parents Without Going Broke (Hearth Amber & Sage)
+│       │   └── topic20/             # EP 20 (Finale): 5 Decisions in Your 20s (Golden-Hour Documentary)
 │       └── season_4/
 │           ├── SEASON4_PLAN.md      # Season 4 Doomsday Roadmap & 4-Reel Atomization (Topics #31–#40)
 │           └── character_sheets/    # Avengers: Doomsday-inspired 2D character reference sheets (4 archetypes)
@@ -199,6 +206,19 @@ Mirrors all 10 Tech YouTube Season 2 episodes (`topic11`–`topic20`) with disti
 
 #### Season 2 (`personal/youtube/season_2/`)
 - Full 10-episode production roadmap (**Topics #11–#20**): see [`personal/youtube/season_2/SEASON2_PLAN.md`](personal/youtube/season_2/SEASON2_PLAN.md).
+
+| Episode | Folder | Title (Khmer / English) | Visual Style / Engine | Voice Sample(s) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Topic #11** | `topic11/` | បង់រំលស់ 0% ពិតជាចំណេញមែនឬ?! អន្ទាក់លាក់ខ្លួន & របៀបកុំឲ្យបាត់បង់លុយចុងខែ (*The 0% Installment & BNPL Trap — Season 2 Premiere*, 3:21) | Midnight Cobalt & Coral Receipt Audit Lab (`engine_audit_lab.py`) | `aba_male` + `khunneary_female` |
+| **Topic #12** | `topic12/` | ខំធ្វើការចង់ស្លាប់ តែហេតុអ្វីមិនឡើងប្រាក់ខែ? ក្បួនបង្កើនតម្លៃខ្លួន & ប្រាក់ខែ ២–៣ ដង (*Working Hard vs. High-Value Impact — Earning Raises in Cambodia*, 3:52) | Warm Walnut & Amber Career Blueprint Studio (`engine_career_blueprint.py`) | `king_male` + `chavchet_male` |
+| **Topic #13** | `topic13/` | មិត្តភក្តិខ្ចីលុយ៖ ឲ្យខ្ចីក៏ពិបាក មិនឲ្យក៏ខ្លាចបាត់មិត្ត! (*Lending Money to Friends & Relatives Without Ruining Trust*, 3:34) | Soft Olive-Parchment & Terracotta Dialogue Table (`engine_dialogue_table.py`) | `chavchet_male` + `khunneary_female` |
+| **Topic #14** | `topic14/` | ទិញផ្ទះបង់រំលស់ ឬ ជួលផ្ទះសិន? គណនាលេខពិត ១០ ឆ្នាំនៅកម្ពុជា! (*Renting vs. Buying a Borey/Home in Cambodia — Real 10-Year Math*, 3:30) | Architectural Cream & Forest-Green Blueprint Studio (`engine_arch_blueprint.py`) | `king_male` + `aba_male` |
+| **Topic #15** | `topic15/` | អស់កម្លាំងផ្លូវចិត្ត (Burnout)៖ មិនមែនខ្ជិលទេ តែខួរក្បាលសុំជំនួយ! (*Burnout vs. Laziness — 5 Silent Signs & Weekend Recovery Reset*, 3:34) | Soft Dusk Lavender-Mist & Warm Tea Sanctuary (`engine_tea_sanctuary.py`) | `khunneary_female` + `chavchet_male` |
+| **Topic #16** | `topic16/` | ជ្រើសរើសដៃគូជីវិត៖ សញ្ញា ៥ យ៉ាងដែលត្រូវមើលមុនរៀបការ! (*5 Green Flags Before Marriage — Money, Conflict & Respect Under Stress*, 3:32) | Warm Apricot-Ivory & Burgundy Editorial Studio (`engine_apricot_studio.py`) | `chavchet_male` + `khunneary_female` |
+| **Topic #17** | `topic17/` | មូលនិធិបម្រុង ៦ ខែ៖ ហេតុអ្វីអ្នកប្រាក់ខែ \$1,000 ក៏នៅតែខ្លាចឈឺ? (*Building a 6-Month Emergency Fund from \$0 in Cambodia*, 3:33) | Crisp Slate-Teal & Gold Vault Shield Studio (`engine_vault_shield.py`) | `king_male` + `khunneary_female` |
+| **Topic #18** | `topic18/` | ចេះនិយាយពាក្យ «ទេ» ដោយមិនមានអារម្មណ៍ខុស! (*How to Say No Without Guilt — Escaping People-Pleasing*, 3:08) | Clean Sand-Paper & Deep Indigo Studio (`engine_sand_indigo.py`) | `khunneary_female` + `aba_male` |
+| **Topic #19** | `topic19/` | ផ្ញើលុយជួយគ្រួសារ យ៉ាងម៉េចកុំឲ្យខ្លួនឯងដួល? (*Supporting Parents Without Going Broke — Sustainable Filial Duty*, 3:22) | Warm Hearth Amber & Sage Family Ledger Studio (`engine_family_ledger.py`) | `chavchet_male` + `mom_female_old` |
+| **Topic #20** | `topic20/` | អាយុ ២០–៣០ ឆ្នាំ៖ រឿង ៥ យ៉ាងដែលមនុស្សស្ដាយក្រោយបំផុត! (*5 Decisions in Your 20s That Shape Your Entire 30s — Season 2 Finale*, 3:25) | Golden-Hour Editorial Documentary Studio (`engine_golden_hour.py`) | `king_male` + `khunneary_female` |
 
 #### Season 4 (`personal/youtube/season_4/`)
 - **Doomsday Mindset** roadmap & **1-Topic → 1 YT Long + 4 Standalone Micro-Reels** blueprint (**Topics #31–#40**): see [`personal/youtube/season_4/SEASON4_PLAN.md`](personal/youtube/season_4/SEASON4_PLAN.md).
