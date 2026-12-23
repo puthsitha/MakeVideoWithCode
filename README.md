@@ -80,6 +80,18 @@ Content is organized by **niche** (`personal/` vs `tech/`) → **format** (`reel
 │       │   ├── topic18/             # EP 18: How to Say No Without Guilt (Sand-Paper & Deep Indigo)
 │       │   ├── topic19/             # EP 19: Supporting Parents Without Going Broke (Hearth Amber & Sage)
 │       │   └── topic20/             # EP 20 (Finale): 5 Decisions in Your 20s (Golden-Hour Documentary)
+│       ├── season_3/
+│       │   ├── SEASON3_PLAN.md      # Season 3 Bubu & Dudu Edition Roadmap (Topics #21–#30, Colab T4)
+│       │   ├── topic21/             # EP 21: Lifestyle Inflation Trap (Warm Cream & Matcha Boba Studio)
+│       │   ├── topic22/             # EP 22: Stop Expecting Mind-Reading (Animated Blush Peach Cafe Studio)
+│       │   ├── topic23/             # EP 23: First 30 Minutes of Morning (Animated Sunrise Studio)
+│       │   ├── topic24/             # EP 24: Learn 2x Faster at Work (Animated Soft Oat & Periwinkle Studio)
+│       │   ├── topic25/             # EP 25: Couple Money Talk & 3 Pots (Animated Honey Linen Planner Studio)
+│       │   ├── topic26/             # EP 26: Stop Overthinking at Midnight (Animated Twilight Lavender Room)
+│       │   ├── topic27/             # EP 27: The '10% Extra' Habit at Work (Animated Caramel & Slate Craft Studio)
+│       │   ├── topic28/             # EP 28: Listen to Understand (Animated Rosewood Cream & Teal Tea Table)
+│       │   ├── topic29/             # EP 29: Asset or Liability? (Animated Warm Ivory & Forest-Olive Vault Studio)
+│       │   └── topic30/             # EP 30 (Finale): Growing Together (Animated Golden Sunset & Berry-Rose Finale Studio)
 │       └── season_4/
 │           ├── SEASON4_PLAN.md      # Season 4 Doomsday Roadmap & 4-Reel Atomization (Topics #31–#40)
 │           └── character_sheets/    # Avengers: Doomsday-inspired 2D character reference sheets (4 archetypes)
@@ -219,6 +231,22 @@ Mirrors all 10 Tech YouTube Season 2 episodes (`topic11`–`topic20`) with disti
 | **Topic #18** | `topic18/` | ចេះនិយាយពាក្យ «ទេ» ដោយមិនមានអារម្មណ៍ខុស! (*How to Say No Without Guilt — Escaping People-Pleasing*, 3:08) | Clean Sand-Paper & Deep Indigo Studio (`engine_sand_indigo.py`) | `khunneary_female` + `aba_male` |
 | **Topic #19** | `topic19/` | ផ្ញើលុយជួយគ្រួសារ យ៉ាងម៉េចកុំឲ្យខ្លួនឯងដួល? (*Supporting Parents Without Going Broke — Sustainable Filial Duty*, 3:22) | Warm Hearth Amber & Sage Family Ledger Studio (`engine_family_ledger.py`) | `chavchet_male` + `mom_female_old` |
 | **Topic #20** | `topic20/` | អាយុ ២០–៣០ ឆ្នាំ៖ រឿង ៥ យ៉ាងដែលមនុស្សស្ដាយក្រោយបំផុត! (*5 Decisions in Your 20s That Shape Your Entire 30s — Season 2 Finale*, 3:25) | Golden-Hour Editorial Documentary Studio (`engine_golden_hour.py`) | `king_male` + `khunneary_female` |
+
+#### Season 3 (`personal/youtube/season_3/`) — Bubu & Dudu Edition (Hybrid Colab T4 CUDA)
+- Full 10-episode production roadmap (**Topics #21–#30**): see [`personal/youtube/season_3/SEASON3_PLAN.md`](personal/youtube/season_3/SEASON3_PLAN.md).
+
+| Episode | Folder | Title (Khmer / English) | Visual Style / Engine | Voice Sample(s) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Topic #21** | `topic21/` | ប្រាក់ខែឡើង តែលុយសល់សូន្យ? អន្ទាក់ Lifestyle Inflation (*Salary Goes Up, Savings Stay Zero? — Season 3 Premiere*, 3:06) | Warm Cream & Matcha Boba Ledger Studio (`engine_matcha_boba.py` + Bubu & Dudu polaroid art) | `chavchet_male` (Bubu) + `khunneary_female` (Dudu) + `bubududu` SFX |
+| **Topic #22** | `topic22/` | កុំរំពឹងឱ្យដៃគូ «អានចិត្ត» អ្នក — និយាយត្រង់ៗដោយទន់ភ្លន់ (*Stop Expecting Your Partner to Read Your Mind*, 3:06) | Animated Blush Peach & Cocoa Cozy Cafe Studio (`engine_blush_cafe.py` — bokeh, hearts & sparkles) | `chavchet_male` + `khunneary_female` + `bubududu` & meme SFX |
+| **Topic #23** | `topic23/` | ៣០ នាទីដំបូងពេលព្រឹក កំណត់អារម្មណ៍ពេញមួយថ្ងៃ (*The First 30 Minutes of Your Morning*, 2:53) | Animated Sunrise & Morning Dew Studio (`engine_sunrise_morning.py` — clouds, sunrise glow & sparkles) | `chavchet_male` + `khunneary_female` + `bubududu` & meme SFX |
+| **Topic #24** | `topic24/` | កុំខ្លាចសួរ កុំខ្លាចខុស — របៀបរៀនលឿនជាងគេនៅកន្លែងធ្វើការ (*Learn 2x Faster at Work*, 2:39) | Animated Soft Oat & Periwinkle Desk Studio (`engine_oat_periwinkle.py` — bokeh motes, lamp glow & sparkles) | `chavchet_male` + `khunneary_female` + `bubududu` & meme SFX |
+| **Topic #25** | `topic25/` | គូស្នេហ៍និយាយរឿងលុយ មិនមែនអត់មនោសញ្ចេតនាទេ! (*Talking About Money as a Couple*, 2:32) | Animated Honey Linen & Sage Couple Planner Studio (`engine_honey_planner.py` — bokeh, hearts & sparkles) | `chavchet_male` + `khunneary_female` + `bubududu` & meme SFX |
+| **Topic #26** | `topic26/` | ឈប់គិតច្រើនពេក (Overthinking) — ក្បួន ២ ចំណុចឱ្យចិត្តស្ងប់ (*Stop Overthinking at Midnight*, 2:23) | Animated Soft Twilight Lavender & Moon-Cream Room (`engine_twilight_lavender.py` — clouds, moon glow & stars) | `chavchet_male` + `khunneary_female` + `bubududu` & night SFX |
+| **Topic #27** | `topic27/` | ទម្លាប់ «ធ្វើលើស ១០%» ដែលធ្វើឱ្យមេ និងភ្ញៀវចាំអ្នក (*The '10% Extra' Habit at Work*, 2:20) | Animated Warm Caramel & Slate Craft Studio (`engine_caramel_craft.py` — bokeh orbs, glow & sparkles) | `chavchet_male` + `khunneary_female` + `bubududu` & craft SFX |
+| **Topic #28** | `topic28/` | ស្តាប់ដើម្បីយល់ មិនមែនស្តាប់ដើម្បីតប (*Listen to Understand, Not Just to Reply*, 2:20) | Animated Rosewood Cream & Teal Tea Table Studio (`engine_rosewood_tea.py` — hearts, orbs & sparkles) | `chavchet_male` + `khunneary_female` + `bubududu` & cozy SFX |
+| **Topic #29** | `topic29/` | ទិញ «ទ្រព្យ» ឬទិញ «បន្ទុក»? សំណួរ ១ មុនចាយលុយធំ (*Asset or Liability? The 1 Question Before Every Big Purchase*, 2:28) | Animated Warm Ivory & Forest-Olive Vault Studio (`engine_olive_vault.py` — bokeh, scale & wealth curve) | `chavchet_male` + `khunneary_female` + `bubududu` & vault SFX |
+| **Topic #30** | `topic30/` | ក្តីសុខពិត គឺការរីកចម្រើនជាមួយគ្នា មួយជំហានម្តងៗ (*Growing Together Step by Step — Season 3 Finale*, 2:20) | Animated Golden Sunset Cream & Berry-Rose Finale Studio (`engine_sunset_finale.py` — hearts, bokeh, Y1→Y5 & recap) | `chavchet_male` + `khunneary_female` + `bubududu` & finale SFX |
 
 #### Season 4 (`personal/youtube/season_4/`)
 - **Doomsday Mindset** roadmap & **1-Topic → 1 YT Long + 4 Standalone Micro-Reels** blueprint (**Topics #31–#40**): see [`personal/youtube/season_4/SEASON4_PLAN.md`](personal/youtube/season_4/SEASON4_PLAN.md).
