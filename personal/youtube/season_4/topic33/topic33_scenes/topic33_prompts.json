@@ -1,0 +1,153 @@
+{
+  "topic_num": 33,
+  "season": 4,
+  "title": "បាត់ខ្លួន ៩០ ថ្ងៃ ដើម្បីត្រឡប់មកខ្លាំងជាងមុន ១០ ដង! (The 90-Day Monk Mode Protocol)",
+  "category": "Discipline & Focus (Season 4)",
+  "skill": "Atharva-Kanherkar/chalkboard",
+  "style": "Deep charcoal-mint minimalist vault & strategy chalkboard 2D cel-shaded explainer",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_martial_sheet.jpg",
+    "../../character_sheets/doomsday_architect_sheet.jpg",
+    "../../character_sheets/doomsday_visor_sheet.jpg"
+  ],
+  "voice_samples": {
+    "martial": "assets/voices/stories/chavchet_male.wav",
+    "architect": "assets/voices/stories/aba_male.wav",
+    "visor": "assets/voices/stories/4T5_Male.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: 90 Days From Now",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "martial", "vo_lead_in": 0.15,
+          "vo_text": "កៅសិបថ្ងៃពីថ្ងៃនេះទៅ អ្នកអាចក្លាយជាមនុស្សថ្មីទាំងស្រុង ឬនៅតែជាមនុស្សចាស់ដដែល!"
+        },
+        {
+          "id": "a1_drift", "file": "scene_a1_drift.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "visor", "vo_lead_in": 0.2,
+          "vo_text": "បើអ្នកបន្តអូសទូរស័ព្ទ គេងយប់ជ្រៅ និងរស់តាមទម្លាប់ចាស់ ពេលវេលាកៅសិបថ្ងៃនឹងកន្លងផុតទៅដោយគ្មានអ្វីផ្លាស់ប្តូរ។"
+        },
+        {
+          "id": "a2_locked", "file": "scene_a2_locked.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "តែបើអ្នកហ៊ានបិទសំឡេងរំខាន ហើយចាក់សោខ្លួនឯងក្នុងវិន័យតែកៅសិបថ្ងៃ រាងកាយ និងខួរក្បាលអ្នកនឹងលោតឡើងកម្រិតថ្មី។"
+        },
+        {
+          "id": "a3_power", "file": "scene_a3_power.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "martial", "vo_lead_in": 0.2,
+          "vo_text": "កៅសិបថ្ងៃគឺគ្រប់គ្រាន់ដើម្បីបង្កើតទម្លាប់រឹងមាំ ជំនាញរកលុយ និងភាពស្ងប់ចិត្តដែលគ្មានអ្នកណាអាចដកយកបាន។"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "visor", "vo_lead_in": 0.15,
+          "vo_text": "កុំចាំឆ្នាំក្រោយ! ចាប់ផ្តើមបាត់ខ្លួនដើម្បីខ្លួនឯងយប់នេះ ហើយទស្សនាវីដេអូពេញនៅថ្ងៃអាទិត្យណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: Why Resolutions Fail After 14 Days",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "visor", "vo_lead_in": 0.15,
+          "vo_text": "ហេតុអ្វីបានជាការតាំងចិត្តដើមឆ្នាំ ភាគច្រើនបរាជ័យត្រឹមតែដប់បួនថ្ងៃដំបូង?"
+        },
+        {
+          "id": "b1_toomany", "file": "scene_b1_toomany.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "អន្ទាក់ទីមួយ៖ អ្នកដាក់គោលដៅច្រើនពេកក្នុងពេលតែមួយ ធ្វើឱ្យខួរក្បាលអស់ថាមពល ហើយចង់បោះបង់មុនគេ។"
+        },
+        {
+          "id": "b2_noenv", "file": "scene_b2_noenv.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "martial", "vo_lead_in": 0.2,
+          "vo_text": "អន្ទាក់ទីពីរ៖ អ្នកពឹងផ្អែកតែលើឆន្ទៈ ប៉ុន្តែទុកទូរស័ព្ទ និងរបស់រំខាននៅជិតដៃគ្រប់ពេលវេលា។"
+        },
+        {
+          "id": "b3_fix", "file": "scene_b3_fix.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "visor", "vo_lead_in": 0.2,
+          "vo_text": "ដំណោះស្រាយគឺសាមញ្ញ៖ កាត់គោលដៅឱ្យតិច ហើយចាក់សោបរិយាកាសជុំវិញខ្លួន កុំឱ្យទម្លាប់ចាស់មានឱកាស។"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "ប្រព័ន្ធល្អ ឈ្នះឆន្ទៈខ្សោយជានិច្ច! ចុចរក្សាទុកវីដេអូនេះ ហើយជួបគ្នាក្នុងវីដេអូពេញថ្ងៃអាទិត្យ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System & Math: The Monk Mode 3+2 Rule",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "កុំទាយតាមអារម្មណ៍! ប្រើក្បួនប្រាំចំណុចនេះ៖ បីត្រូវធ្វើ និងពីរត្រូវកាត់ផ្តាច់។"
+        },
+        {
+          "id": "c1_three", "file": "scene_c1_three.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "martial", "vo_lead_in": 0.2,
+          "vo_text": "បីយ៉ាងដែលត្រូវធ្វើរាល់ថ្ងៃ៖ គេងឱ្យគ្រប់ម៉ោង រៀនជំនាញស្នូលមួយម៉ោង និងហាត់ប្រាណឱ្យបានទៀងទាត់។"
+        },
+        {
+          "id": "c2_two", "file": "scene_c2_two.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "visor", "vo_lead_in": 0.2,
+          "vo_text": "ពីរយ៉ាងដែលត្រូវកាត់ផ្តាច់ភ្លាម៖ ឈប់អូសទូរស័ព្ទគ្មានគោលដៅ និងឈប់ញ៉ាំអាហារមិនល្អយប់ជ្រៅ។"
+        },
+        {
+          "id": "c3_math", "file": "scene_c3_math.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ធ្វើតាមក្បួនបីបូកពីរនេះជាប់គ្នាកៅសិបថ្ងៃ អ្នកនឹងមានម៉ោងផ្តោតអារម្មណ៍កើនឡើងលើសពីដប់ដង។"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "martial", "vo_lead_in": 0.15,
+          "vo_text": "សាមញ្ញ តែខ្លាំងក្លាបំផុត! សាកអនុវត្តក្បួននេះត្រឹមសប្តាហ៍ទីមួយ អ្នកនឹងឃើញភាពខុសគ្នាភ្លាម!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "90-Day Calendar Checklist & Topic #34 Tease",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "martial", "vo_lead_in": 0.15,
+          "vo_text": "រក្សាទុកតារាងផែនទីកៅសិបថ្ងៃនេះ ដើម្បីចាប់ផ្តើមជីវិតថ្មីរបស់អ្នកនៅថ្ងៃស្អែក!"
+        },
+        {
+          "id": "d1_phase1", "file": "scene_d1_phase1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "សាមសិបថ្ងៃដំបូង គឺដំណាក់កាលសម្អាត៖ កាត់បន្ថយរបស់រំខាន ហើយបង្កើតម៉ោងគេង និងភ្ញាក់ឱ្យទៀង។"
+        },
+        {
+          "id": "d2_phase2", "file": "scene_d2_phase2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "visor", "vo_lead_in": 0.2,
+          "vo_text": "សាមសិបថ្ងៃបន្ទាប់ គឺដំណាក់កាលសាងសង់៖ ជំរុញជំនាញស្នូល និងហាត់ប្រាណឱ្យក្លាយជាទម្លាប់ស្វ័យប្រវត្តិ។"
+        },
+        {
+          "id": "d3_phase3", "file": "scene_d3_phase3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "martial", "vo_lead_in": 0.2,
+          "vo_text": "សាមសិបថ្ងៃចុងក្រោយ គឺដំណាក់កាលលោតផ្លោះ៖ វាស់លទ្ធផលពិត ហើយត្រឡប់មកវិញដោយកម្លាំងខ្លាំងជាងមុន។"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "visor", "vo_lead_in": 0.15,
+          "vo_text": "ចុចចែករំលែកឱ្យមិត្តភក្តិផង! ហើយសប្តាហ៍ក្រោយ៖ វិធីយកឈ្នះមនុស្សខ្ជិល និងសត្រូវនៅក្នុងចិត្តអ្នក!"
+        }
+      ]
+    }
+  ]
+}

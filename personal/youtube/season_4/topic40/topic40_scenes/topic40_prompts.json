@@ -1,0 +1,157 @@
+{
+  "topic_num": 40,
+  "season": 4,
+  "title": "ក្លាយជាខែលដ៏រឹងមាំដែលគ្រួសារអាចពឹងផ្អែកបាន! (Season 4 Finale)",
+  "category": "Strength, Stability & Purpose Beyond Yourself (Season 4 Finale)",
+  "skill": "vidraft-ai-cinematic-movie-engine",
+  "style": "Grand golden-emerald cinematic hall ensemble finale 2D cel-shaded explainer animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_doom_sheet.jpg",
+    "../../character_sheets/doomsday_captain_sheet.jpg",
+    "../../character_sheets/doomsday_heroine_sheet.jpg",
+    "../../character_sheets/doomsday_professor_sheet.jpg",
+    "../../character_sheets/doomsday_thunder_sheet.jpg"
+  ],
+  "voice_samples": {
+    "doom": "assets/voices/stories/king_male.wav",
+    "captain": "assets/voices/stories/chavchet_male.wav",
+    "heroine": "assets/voices/stories/khunneary_female.wav",
+    "professor": "assets/voices/stories/aba_male.wav",
+    "thunder": "assets/voices/stories/4T5_Male.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: True Strength & Family Safety",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ភាពរឹងមាំពិត មិនមែនធ្វើឱ្យអ្នកដទៃភ័យខ្លាចទេ — គឺធ្វើឱ្យគ្រួសារអ្នកមានអារម្មណ៍សុវត្ថិភាព!"
+        },
+        {
+          "id": "a1_fear", "file": "scene_a1_fear.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "ការស្រែកកំហឹង និងអំណាចរឹងរូស មិនមែនជាកម្លាំងទេ វាគ្រាន់តែរុញមនុស្សជាទីស្រឡាញ់ឱ្យឃ្លាតឆ្ងាយ។"
+        },
+        {
+          "id": "a2_shelter", "file": "scene_a2_shelter.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "មនុស្សរឹងមាំពិតប្រាកដ ប្រៀបដូចដំបូលផ្ទះដ៏មាំ ដែលបាំងភ្លៀង និងព្យុះឱ្យគ្រួសារដោយស្ងប់ស្ងាត់។"
+        },
+        {
+          "id": "a3_trust", "file": "scene_a3_trust.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "ពេលគ្រួសារអ្នកហ៊ានដកដង្ហើមធូរទ្រូង គេងលក់ស្កប់ និងហ៊ានចែករំលែកទុក្ខលំបាក នោះហើយជាអំណាចពិត!"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ចូរក្លាយជាខែលដែលគេពឹងផ្អែក មិនមែនជាព្យុះដែលគេខ្លាច! ទស្សនាភាគបញ្ចប់រដូវកាលទីបួនទាំងស្រុងណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: 3 Myths About Strength",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ជំនឿខុសបីយ៉ាងអំពីភាពរឹងមាំ កំពុងបំផ្លាញមនុស្សជាច្រើនដោយស្ងាត់ៗ!"
+        },
+        {
+          "id": "b1_myth1", "file": "scene_b1_myth1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "ទីមួយ៖ លាក់ទុក្ខ និងការឈឺចាប់តែម្នាក់ឯង។ សម្ពាធដែលមិនព្រមនិយាយ នឹងបំផ្លាញសុខភាពអ្នកនៅថ្ងៃក្រោយ។"
+        },
+        {
+          "id": "b2_myth2", "file": "scene_b2_myth2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "ទីពីរ៖ មិនព្រមសុំជំនួយពីអ្នកណា។ សូម្បីខែលដែកដ៏មាំ ក៏ត្រូវការដៃគូល្អដើម្បីឈររឹងមាំបានយូរដែរ។"
+        },
+        {
+          "id": "b3_myth3", "file": "scene_b3_myth3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "professor", "vo_lead_in": 0.2,
+          "vo_text": "ទីបី៖ ឱ្យតម្លៃមោទនភាពលើសស្ថិរភាព។ មោទនភាពធ្វើឱ្យអ្នកមើលទៅឡូយថ្ងៃនេះ តែស្ថិរភាពចិញ្ចឹមគ្រួសារអ្នកថ្ងៃស្អែក!"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "បោះបង់ជំនឿខុសតែមួយក្នុងសប្តាហ៍នេះ! ចែករំលែកវីដេអូនេះទៅមនុស្សដែលកំពុងលីបន្ទុកតែម្នាក់ឯងផង!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System / Shift: 4 Pillars of an Unbreakable Person",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "professor", "vo_lead_in": 0.15,
+          "vo_text": "ជីវិតដែលគ្មានព្យុះណាអាចផ្តួលបាន ឈរលើសសរស្តម្ភទាំងបួននេះ!"
+        },
+        {
+          "id": "c1_money", "file": "scene_c1_money.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "doom", "vo_lead_in": 0.2,
+          "vo_text": "សសរទីមួយ គឺលុយស្អាត៖ ចំណូលសុចរិត បំណុលតិច និងប្រាក់បម្រុង ដែលផ្ដល់សេរីភាពការពារគ្រួសារ។"
+        },
+        {
+          "id": "c2_health", "file": "scene_c2_health.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "សសរទីពីរ គឺសុខភាពមាំមួន៖ គេងគ្រប់គ្រាន់ ហាត់ប្រាណទៀងទាត់ ដើម្បីមានកម្លាំងឈរឆ្លងកាត់គ្រប់ឧបសគ្គ។"
+        },
+        {
+          "id": "c3_mind_presence", "file": "scene_c3_mind_presence.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "សសរទីបី គឺចិត្តស្ងប់។ សសរទីបួន គឺវត្តមានពិត៖ ដាក់ទូរស័ព្ទចុះ ហើយផ្ដល់ពេលវេលាពេញលេញឱ្យមនុស្សជាទីស្រឡាញ់!"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "ចុចរក្សាទុកសសរស្តម្ភទាំងបួននេះ ហើយពង្រឹងមួយចំណុចឱ្យកាន់តែរឹងមាំជារៀងរាល់ខែ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "Finale Closing & CTA: Season 4 Recap & Season 5 Tease",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "យើងមកដល់ភាគបញ្ចប់នៃរដូវកាលទីបួនហើយ! សូមអរគុណដែលបានដើរជាមួយពួកយើងតាំងពីដើមរហូតដល់ចប់!"
+        },
+        {
+          "id": "d1_recap", "file": "scene_d1_recap.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "professor", "vo_lead_in": 0.2,
+          "vo_text": "តាំងពីផែនការបម្រុង វិន័យជីវិត រហូតដល់ភាពរឹងមាំស្ងប់ស្ងាត់ អ្នកបានរៀនពីរបៀបរៀបចំខ្លួនមុនព្យុះមកដល់។"
+        },
+        {
+          "id": "d2_ensemble", "file": "scene_d2_ensemble.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "គោលបំណងជីវិតដ៏អស្ចារ្យ មិនមែនដើម្បីតែខ្លួនឯងទេ គឺដើម្បីសុវត្ថិភាព និងស្នាមញញឹមរបស់គ្រួសារអ្នក!"
+        },
+        {
+          "id": "d3_question", "file": "scene_d3_question.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "តើភាគណាមួយក្នុងរដូវកាលទីបួនដែលអ្នកចូលចិត្តជាងគេ? សូមខមិនប្រាប់ពួកយើងនៅខាងក្រោមផងណា!"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "អរគុណពីក្រុមការងារទាំងអស់គ្នា! ចុចជាវទុកជាមុន កុំឱ្យរំលងរដូវកាលទីប្រាំ ដែលកាន់តែធំ និងមានន័យជាងនេះ!"
+        }
+      ]
+    }
+  ]
+}

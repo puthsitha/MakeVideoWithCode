@@ -1,0 +1,153 @@
+{
+  "topic_num": 37,
+  "season": 4,
+  "title": "គ្រប់គ្រងកំហឹង & សម្ពាធដូចអ្នកដឹកនាំ — កុំឲ្យ ១០ វិនាទីបំផ្លាញ ១០ ឆ្នាំ! (Emotional Mastery Under Extreme Pressure — 4 Standalone Micro-Reels)",
+  "category": "Emotional Mastery & Calm Leadership (Season 4)",
+  "skill": "documentary-archival-film-grade",
+  "style": "Midnight-indigo & soft ice-gold calm prestige 2D cel-shaded explainer animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_professor_sheet.jpg",
+    "../../character_sheets/doomsday_tactician_sheet.jpg",
+    "../../character_sheets/doomsday_phantom_sheet.jpg"
+  ],
+  "voice_samples": {
+    "professor": "assets/voices/stories/aba_male.wav",
+    "tactician": "assets/voices/stories/king_male.wav",
+    "phantom": "assets/voices/stories/khunneary_female.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: Ten Seconds vs. Ten Years",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "professor", "vo_lead_in": 0.15,
+          "vo_text": "កុំឱ្យកំហឹងតែដប់វិនាទី មកបំផ្លាញកេរ្តិ៍ឈ្មោះ និងការជឿទុកចិត្តដប់ឆ្នាំរបស់អ្នកឡើយ!"
+        },
+        {
+          "id": "a1_crack", "file": "scene_a1_crack.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "tactician", "vo_lead_in": 0.2,
+          "vo_text": "ពាក្យសម្តីឆេវឆាវតែមួយម៉ាត់ពេលតានតឹង អាចធ្វើឱ្យមនុស្សជុំវិញខ្លួនចងចាំអ្នកក្នុងផ្លូវអាក្រក់អស់ជាច្រើនឆ្នាំ។"
+        },
+        {
+          "id": "a2_trust", "file": "scene_a2_trust.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "phantom", "vo_lead_in": 0.2,
+          "vo_text": "ទំនុកចិត្តត្រូវការពេលដប់ឆ្នាំដើម្បីកសាង ប៉ុន្តែវាអាចបាក់បែកក្នុងមួយប៉ប្រិចភ្នែក នៅពេលអ្នកបាត់បង់ភាពស្ងប់។"
+        },
+        {
+          "id": "a3_leader", "file": "scene_a3_leader.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "professor", "vo_lead_in": 0.2,
+          "vo_text": "អ្នកដឹកនាំពិតប្រាកដមិនមែនជាមនុស្សគ្មានកំហឹងទេ ប៉ុន្តែជាមនុស្សដែលមិនឱ្យកំហឹងបញ្ជាសកម្មភាពរបស់ខ្លួន។"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "tactician", "vo_lead_in": 0.15,
+          "vo_text": "ការគ្រប់គ្រងអារម្មណ៍គឺជាអំណាចពិត! ចុចរក្សាទុកវីដេអូនេះ ហើយទស្សនាមេរៀនពេញនៅថ្ងៃអាទិត្យ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: Why Hot-Headed People Lose Leverage",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "tactician", "vo_lead_in": 0.15,
+          "vo_text": "តើអ្នកដឹងទេ? នៅពេលអ្នកផ្ទុះកំហឹង អ្នកបានប្រគល់អំណាចគ្រប់គ្រងឱ្យគូប្រកួតភ្លាមៗ!"
+        },
+        {
+          "id": "b1_trap", "file": "scene_b1_trap.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "phantom", "vo_lead_in": 0.2,
+          "vo_text": "មនុស្សដែលចង់ញុះញង់អ្នក មិនចង់បានការពិតទេ — គេចង់ឃើញអ្នកឆេវឆាវ ដើម្បីឱ្យអ្នកបាត់បង់ភាពត្រជាក់ចិត្ត។"
+        },
+        {
+          "id": "b2_puppet", "file": "scene_b2_puppet.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "professor", "vo_lead_in": 0.2,
+          "vo_text": "ពេលអ្នកតបតដោយអារម្មណ៍ ខួរក្បាលឡូជីខលនឹងបិទដំណើរការ ហើយពាក្យសម្តីរបស់អ្នកក៏ក្លាយជាចំណុចខ្សោយ។"
+        },
+        {
+          "id": "b3_power", "file": "scene_b3_power.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "tactician", "vo_lead_in": 0.2,
+          "vo_text": "ផ្ទុយទៅវិញ មនុស្សដែលរក្សាភាពស្ងប់ស្ងាត់បានយូរជាងគេ គឺជាអ្នកកាន់ប្រៀប និងដឹកនាំសន្ទនានោះជានិច្ច។"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "phantom", "vo_lead_in": 0.15,
+          "vo_text": "កុំឱ្យនរណាម្នាក់ក្លាយជាអ្នកបញ្ជាអារម្មណ៍អ្នក! ចុចចែករំលែកឱ្យមិត្តភក្តិ ហើយជួបគ្នាថ្ងៃអាទិត្យ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System & Shift: 90-Second Rule & 4-4-6 Breathing Reset",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "phantom", "vo_lead_in": 0.15,
+          "vo_text": "ពេលកំហឹងឡើងដល់កំពូល កុំទាន់តបត! ប្រើច្បាប់កៅសិបវិនាទី និងដង្ហើម បួន បួន ប្រាំមួយ នេះ។"
+        },
+        {
+          "id": "c1_ninety", "file": "scene_c1_ninety.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "professor", "vo_lead_in": 0.2,
+          "vo_text": "រលកសារធាតុគីមីកំហឹងក្នុងរាងកាយ ត្រូវការពេលតែកៅសិបវិនាទីប៉ុណ្ណោះដើម្បីស្រកចុះ បើអ្នកមិនចិញ្ចឹមវាដោយគំនិត។"
+        },
+        {
+          "id": "c2_inhale", "file": "scene_c2_inhale.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "phantom", "vo_lead_in": 0.2,
+          "vo_text": "ជំហានដំបូង ដកដង្ហើមចូលជ្រៅៗតាមច្រមុះរាប់ដល់បួន បន្ទាប់មកទប់ដង្ហើមឱ្យនឹងរាប់ដល់បួន។"
+        },
+        {
+          "id": "c3_exhale", "file": "scene_c3_exhale.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "tactician", "vo_lead_in": 0.2,
+          "vo_text": "បន្ទាប់មកដកដង្ហើមចេញយឺតៗតាមមាត់រាប់ដល់ប្រាំមួយ ដើម្បីផ្តល់សញ្ញាឱ្យបេះដូង និងខួរក្បាលត្រឡប់មកស្ងប់វិញ។"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "professor", "vo_lead_in": 0.15,
+          "vo_text": "ផ្អាកតែមួយនាទីកន្លះ អ្នកអាចជួយសង្គ្រោះអនាគតទាំងមូលបាន! ចុចរក្សាទុកទុកអនុវត្តពេលមានសម្ពាធ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "Checklist & Tease: 3 Calm Response Lines & Topic #38 Tease",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "tactician", "vo_lead_in": 0.15,
+          "vo_text": "រក្សាទុកប្រយោគស្ងប់ស្ងាត់បីឃ្លានេះ ទុកប្រើភ្លាមៗនៅពេលមានគេវាយប្រហារអ្នកដោយពាក្យសម្តី!"
+        },
+        {
+          "id": "d1_line1", "file": "scene_d1_line1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "phantom", "vo_lead_in": 0.2,
+          "vo_text": "ឃ្លាទីមួយ៖ ខ្ញុំយល់ពីចំណុចរបស់អ្នក តែខ្ញុំសុំពេលពិនិត្យទិន្នន័យឱ្យច្បាស់សិន មុននឹងឆ្លើយតប។"
+        },
+        {
+          "id": "d2_line2", "file": "scene_d2_line2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "professor", "vo_lead_in": 0.2,
+          "vo_text": "ឃ្លាទីពីរ៖ តើយើងអាចផ្តោតលើដំណោះស្រាយជំនួសឱ្យការបន្ទោសគ្នាបានទេ?"
+        },
+        {
+          "id": "d3_line3", "file": "scene_d3_line3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "tactician", "vo_lead_in": 0.2,
+          "vo_text": "ឃ្លាទីបី៖ ទុកឱ្យខ្ញុំគិតរឿងនេះបន្តិច ហើយយើងនឹងពិភាក្សាគ្នាដោយស្ងប់ស្ងាត់នៅថ្ងៃស្អែក។"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "professor", "vo_lead_in": 0.15,
+          "vo_text": "ចុចចែករំលែកឱ្យអ្នកដែលអ្នកស្រឡាញ់! ហើយសប្តាហ៍ក្រោយ៖ ផែនការក្រោកឈរឡើងវិញបន្ទាប់ពីដួលរលំ!"
+        }
+      ]
+    }
+  ]
+}

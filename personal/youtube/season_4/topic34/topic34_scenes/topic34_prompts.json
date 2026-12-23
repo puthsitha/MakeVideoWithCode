@@ -1,0 +1,153 @@
+{
+  "topic_num": 34,
+  "season": 4,
+  "title": "សត្រូវធំបំផុតមិនមែនអ្នកដទៃទេ — គឺទម្លាប់បំផ្លាញខ្លួនឯង! (Defeating Self-Sabotage & Comfort Addiction)",
+  "category": "Psychology & Habits (Season 4)",
+  "skill": "2d-horror-story-video-engine",
+  "style": "High-tension crimson-vs-emerald mirror duel psychological 2D cel-shaded explainer",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_doom_sheet.jpg",
+    "../../character_sheets/doomsday_trickster_sheet.jpg",
+    "../../character_sheets/doomsday_heroine_sheet.jpg"
+  ],
+  "voice_samples": {
+    "doom": "assets/voices/stories/king_male.wav",
+    "trickster": "assets/voices/stories/tena_male.wav",
+    "heroine": "assets/voices/stories/khunneary_female.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: Comfort Addiction Loop",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "សត្រូវធំបំផុតក្នុងជីវិតអ្នក មិនមែនអ្នកដទៃទេ — គឺខ្លួនអ្នកដែលជ្រើសរើសភាពស្រណុករាល់ថ្ងៃ!"
+        },
+        {
+          "id": "a1_know", "file": "scene_a1_know.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "trickster", "vo_lead_in": 0.2,
+          "vo_text": "អ្នកដឹងច្បាស់ថាអ្វីល្អសម្រាប់អនាគត ដឹងថាត្រូវរៀន ត្រូវហាត់ប្រាណ តែខួរក្បាលបែរជាខ្សឹបថា «ចាំស្អែកទៅ!»"
+        },
+        {
+          "id": "a2_loop", "file": "scene_a2_loop.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "នេះជាវដ្តញៀនភាពស្រណុក៖ ពេលតានតឹង អ្នករត់ទៅអូសទូរស័ព្ទ បានសប្បាយមួយភ្លែត តែស្តាយក្រោយពេញមួយយប់។"
+        },
+        {
+          "id": "a3_cost", "file": "scene_a3_cost.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "trickster", "vo_lead_in": 0.2,
+          "vo_text": "រាល់ដងដែលអ្នកជ្រើសភាពស្រណុកបណ្តោះអាសន្ន អ្នកកំពុងចុះហត្ថលេខាខ្ចីក្តីសុខពីអនាគតខ្លួនឯង។"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "សត្រូវពិតកំពុងញញឹមក្នុងកញ្ចក់! បំបែកវដ្តនេះយប់នេះ ហើយទស្សនាវីដេអូពេញនៅថ្ងៃអាទិត្យណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: The 'Wait for Motivation' Lie",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "trickster", "vo_lead_in": 0.15,
+          "vo_text": "ពាក្យកុហកដ៏ផ្អែមបំផុតដែលបំផ្លាញមនុស្សរាប់លាននាក់ គឺ៖ «ចាំខ្ញុំមានអារម្មណ៍ចង់ធ្វើសិន!»"
+        },
+        {
+          "id": "b1_trap", "file": "scene_b1_trap.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "អារម្មណ៍ជំរុញចិត្ត មិនមែនជាម៉ាស៊ីនចាប់ផ្តើមទេ — បើចាំទាល់តែមានអារម្មណ៍ល្អ អ្នកអាចចាំមួយឆ្នាំក៏មិនបានធ្វើដែរ។"
+        },
+        {
+          "id": "b2_truth", "file": "scene_b2_truth.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "doom", "vo_lead_in": 0.2,
+          "vo_text": "ការពិតបញ្ច្រាសគ្នាទាំងស្រុង៖ សកម្មភាពតូចមួយបង្កើតលទ្ធផល ហើយលទ្ធផលទើបបង្កើតកម្លាំងចិត្តឱ្យអ្នកធ្វើបន្ត។"
+        },
+        {
+          "id": "b3_switch", "file": "scene_b3_switch.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "ដូច្នេះ កុំសួរខ្លួនឯងថា «ខ្ញុំមានអារម្មណ៍ចង់ធ្វើទេ?» សួរតែមួយម៉ាត់៖ «តើខ្ញុំអាចចាប់ផ្តើមដប់ភាគរយបានទេ?»"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ឈប់ចាំកម្លាំងចិត្តធ្លាក់ពីលើមេឃ! ចាប់ផ្តើមទាំងមិនទាន់ចង់មួយដង ហើយជួបគ្នាក្នុងវីដេអូពេញថ្ងៃអាទិត្យ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System & Shift: 2-Minute Rule + Friction Design",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "កុំប្រើកម្លាំងចិត្តប្រយុទ្ធនឹងទម្លាប់អាក្រក់! ប្រើក្បួនពីរនាទី និងការរចនាឧបសគ្គនេះវិញ។"
+        },
+        {
+          "id": "c1_two_min", "file": "scene_c1_two_min.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "ទីមួយ គឺក្បួនពីរនាទី៖ បង្រួមទម្លាប់ល្អឱ្យតូចបំផុត ដូចជាអានសៀវភៅតែមួយទំព័រ ឬពាក់ស្បែកជើងហាត់ប្រាណ។"
+        },
+        {
+          "id": "c2_hard", "file": "scene_c2_hard.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "trickster", "vo_lead_in": 0.2,
+          "vo_text": "ទីពីរ ធ្វើឱ្យទម្លាប់អាក្រក់ពិបាកដប់ជំហាន៖ ដាក់ទូរស័ព្ទឆ្ងាយពីគ្រែ លុបកម្មវិធីរំខាន និងបិទការជូនដំណឹងទាំងអស់។"
+        },
+        {
+          "id": "c3_easy", "file": "scene_c3_easy.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "ទីបី ធ្វើឱ្យទម្លាប់ល្អងាយតែមួយជំហាន៖ ដាក់សៀវភៅលើខ្នើយ រៀបកែវទឹក និងសម្លៀកបំពាក់ហាត់ប្រាណទុកពីយប់។"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ប្តូរបរិយាកាសជុំវិញខ្លួនតែម្តង អ្នកនឹងឈ្នះសង្គ្រាមក្នុងចិត្តដោយមិនបាច់ហត់! ចុចរក្សាទុកវីដេអូនេះផង!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "3-Sign Checklist & Topic #35 Tease",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "trickster", "vo_lead_in": 0.15,
+          "vo_text": "រក្សាទុកសញ្ញាទាំងបីនេះភ្លាម បើអ្នកចង់ដឹងថាខ្លួនឯងកំពុងរត់គេចពីជីវិតឬអត់!"
+        },
+        {
+          "id": "d1_signs", "file": "scene_d1_signs.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "ទីមួយ រវល់រឿងតូចតាចតែគេចពីរឿងសំខាន់។ ទីពីរ ទិញរបស់ ឬញ៉ាំលួងចិត្ត។ ទីបី អូសទូរស័ព្ទដល់យប់ជ្រៅ។"
+        },
+        {
+          "id": "d2_reset", "file": "scene_d2_reset.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "doom", "vo_lead_in": 0.2,
+          "vo_text": "ពេលចាប់បានសញ្ញាទាំងនេះ ធ្វើបីជំហានភ្លាម៖ ផ្អាកប្រាំវិនាទី ហៅឈ្មោះលេសនោះឱ្យចំ រួចធ្វើជំហានតូចមួយភ្លាម។"
+        },
+        {
+          "id": "d3_identity", "file": "scene_d3_identity.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "អ្នកដែលយកឈ្នះខ្លួនឯងបាន គឺជាមនុស្សតែម្នាក់ដែលគ្មានឧបសគ្គណាអាចបញ្ឈប់បានឡើយ។"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ចុចចែករំលែកឱ្យមិត្តភក្តិផង! ហើយសប្តាហ៍ក្រោយ៖ ជ្រើសរើសមនុស្សជុំវិញខ្លួនអ្នក ឱ្យដូចក្រុមវីរបុរសជួយទាញជីវិតឡើង!"
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@
 
 ## 1. Avengers: Doomsday Cast Roster (`character_sheets/`)
 
-Every Season 4 episode pulls from 4 cohesive 2D cel-shaded reference sheets (`16:9` off-white studio sheet, 1 full-body + 6 expressive busts, ZERO text):
+Every Season 4 episode pulls from **16 cohesive 2D cel-shaded reference sheets** (`16:9` off-white studio sheet, 1 full-body + 6 expressive busts, ZERO text):
 
 | Archetype | File Path | Visual Signature | Role / Personality | Suggested Khmer Voice(s) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -17,6 +17,18 @@ Every Season 4 episode pulls from 4 cohesive 2D cel-shaded reference sheets (`16
 | **The Rugged Bearded Protector** *(Captain archetype)* | `personal/youtube/season_4/character_sheets/doomsday_captain_sheet.jpg` | Swept brown hair, short beard, dark navy-charcoal tactical henley | Grounded leader, resilience, family duty & comeback grit | `chavchet_male.wav` |
 | **The Calm Tech Strategist** *(Reed / F4 archetype)* | `personal/youtube/season_4/character_sheets/doomsday_architect_sheet.jpg` | Silver-streaked temples, sleek white & cobalt-blue zip jacket | Systems thinker breaking down math, debt plans & AI skills | `aba_male.wav` |
 | **The Fearless Realist Heroine** *(Yelena / IW archetype)* | `personal/youtube/season_4/character_sheets/doomsday_heroine_sheet.jpg` | Blonde shoulder-length hair, dark-slate & emerald-trimmed vest | Sharp emotional clarity, boundaries, toxic-circle audits | `khunneary_female.wav` |
+| **The Bold Northern Adventurer** *(Thor-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_thunder_sheet.jpg` | Medium-long golden-blonde hair & beard, slate utility vest, crimson shoulder scarf | Big-energy motivator, courage, action & storm resilience | `4T5_Male.wav` *(or `pu_nouy_male.wav`)* |
+| **The Sharp-Witted Trickster** *(Loki-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_trickster_sheet.jpg` | Slicked-back jet-black hair, emerald-and-gold trimmed dark coat, black turtleneck | Clever devil's advocate exposing blind spots & mind games | `tena_male.wav` |
+| **The Disciplined Martial Master** *(Shang-Chi-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_martial_sheet.jpg` | Neat short black hair, crimson-and-black mandarin jacket with gold seams | Monk-mode focus, habits, consistency & self-mastery | `chavchet_male.wav` |
+| **The Wise Silver Mentor** *(Professor X-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_professor_sheet.jpg` | Distinguished bald elder, slate-blue suit, muted navy tie | Calm mentor, long-term perspective, emotional wisdom | `aba_male.wav` *(or `angry_male_old.wav`)* |
+| **The Boisterous Heavy-Hitter** *(Red Guardian-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_guardian_sheet.jpg` | Thick reddish-brown beard, crimson-white-navy utility jacket | Warm comic relief, relatable mistakes & loyal friend | `Neay_Kroeun_Pity_male.wav` *(or `pu_nouy_male.wav`)* |
+| **The Quiet Agile Specialist** *(Ghost-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_phantom_sheet.jpg` | Wavy dark-brown hair, frost-grey cowl turtleneck, charcoal utility vest | Quiet observer, privacy, stealth wealth & smart boundaries | `khunneary_female.wav` |
+| **The Obsidian Tech Warrior** *(Black Panther-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_panther_sheet.jpg` | Dark braided hair, obsidian-black bomber jacket with brushed-gold seams | Sharp innovation, financial defense & composure | `khunneary_female.wav` |
+| **The Silver-Haired Strategist** *(Magneto-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_tactician_sheet.jpg` | Swept silver-white hair, charcoal long coat with burgundy lapel lining | High-stakes strategy, leverage & uncompromising standards | `king_male.wav` |
+| **The Focused Field Leader** *(Cyclops-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_visor_sheet.jpg` | Red-tinted rectangular sunglasses, deep-navy zip field jacket with gold seams | Precision planning, tunnel-vision focus & team execution | `4T5_Male.wav` |
+| **The Confident Aerial Lead** *(Falcon-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_wings_sheet.jpg` | Short fade & goatee, navy-crimson-white paneled bomber jacket | Optimistic momentum, career growth & uplifting leadership | `chavchet_male.wav` |
+| **The Smooth Card Tactician** *(Gambit-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_rogue_sheet.jpg` | Tousled chestnut hair, weathered tan trench coat over charcoal henley | Street-smart negotiation, risk-reward & charming realism | `tena_male.wav` |
+| **The Quiet Lone Operative** *(Bucky-inspired)* | `personal/youtube/season_4/character_sheets/doomsday_winter_sheet.jpg` | Medium-length swept dark-brown hair, matte obsidian leather jacket | Stoic comeback grit, quiet loyalty & emotional resilience | `aba_male.wav` |
 
 ---
 
@@ -139,4 +151,26 @@ Instead of running separate disconnected Reel topics, **every single weekly topi
 ## 4. Standing Production Standards (Applied to Season 4)
 - **YouTube Long (`1920×1080`, `30 fps`, H.264 `yuv420p` `bt709`, CRF 18, AAC `256k` `48 kHz`, `-16 LUFS`):** Clean viewport, Safe Area `X: 160..1760`, `Y: 96..984`, no burned-in subtitles (`subtitles.srt` separate), CoreText `Battambang-Bold` (`_is_ascii_latin` excludes `"→"`).
 - **4 Synced Micro-Reels (`1080×1920`, `30 fps`, `45–65s`, `-16 LUFS`):** Standalone intro hook + self-contained core takeaway + closing CTA, vertical Safe Area `X: 84..948`, `Y: 216..1580`, stamped `SEASON 4 • EP NN • PART A/B/C/D`.
+  - **Scene Assets & Animation Workflow:** Preserve the proven `topic[number]_scenes/` folder structure (`scene_*.jpg`, `*_prompts.md`, `*_prompts.json`, `*_gemini_video_prompts.md`, `*_vo_script.md`) and animated **video clip assembly** just like Seasons 1–3 Reels, casting from our **16 Season 4 Doomsday character sheets**.
 - **Voiceovers:** Local MLX `VoxCPM2-8bit` (every number spelled out in Khmer words inside `tts_text`).
+
+---
+
+## 5. Visual Engine Skill Mapping (from `video-skill-links.txt`)
+
+Every Season 4 episode pairs a **distinct visual engine skill** with our **16 character sheets**, plus two shared cross-cutting skills:
+- **Reels Hook System (all 40 Micro-Reels):** `viral-tiktok-reels-hooks` (`https://vidraft-ai.com/skills/viral-tiktok-reels-hooks`)
+- **Character Continuity (all 16 Sheets):** `cinematic-character-continuity-bible` (`https://vidraft-ai.com/skills/cinematic-character-continuity-bible`)
+
+| # | Topic | Primary Skill (`video-skill-links.txt`) | Visual Direction |
+| :-: | :--- | :--- | :--- |
+| **31** | Doomsday Plan | `vox-style-crime-video-engine` | Obsidian-emerald war-room evidence board & red-string survival timeline |
+| **32** | No One Is Coming | `modern-stickman-documentary-engine` | Stark obsidian-amber dramatic ownership & Circle of Control |
+| **33** | 90-Day Monk Mode | `Atharva-Kanherkar/chalkboard` | Minimalist chalkboard with 3+2 rules & 90-day streak math |
+| **34** | Inner Villain | `2d-horror-story-video-engine` | High-tension crimson-vs-emerald mirror duel psychology |
+| **35** | Avengers Circle | `sanskarprajapati/parallax-doc` | 2.5D multi-layer tactical roundtable spotlighting the 4 archetypes |
+| **36** | Debt Escape Protocol | `HeyChengC/wallstreet-explainer` | Broadcast finance telemetry: Snowball vs Avalanche curves |
+| **37** | Calm Under Fire | `documentary-archival-film-grade` | Calm prestige pacing for the 90-Second Rule & response scripts |
+| **38** | Comeback Blueprint | `stickman-hand-inked-true-story-video-maker` | Hand-inked emotional storytelling of falling & rebuilding |
+| **39** | AI-Proof Second Income | `zack-d-films-like-3d-video-prompt-engine` | High-retention cutaway breakdowns of 2027 Skill Stacks |
+| **40** | Season 4 Finale | `vidraft-ai-cinematic-movie-engine` | Trailer-grade ensemble finale uniting all 16 archetypes |

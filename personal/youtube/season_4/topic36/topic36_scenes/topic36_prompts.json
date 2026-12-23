@@ -1,0 +1,153 @@
+{
+  "topic_num": 36,
+  "season": 4,
+  "title": "ផែនការរត់គេចពីបំណុលម្តងមួយជំហាន — កុំឲ្យការប្រាក់លេបអនាគត! (Snowball vs. Avalanche Debt Escape System)",
+  "category": "Crisis-Proof Money",
+  "skill": "HeyChengC/wallstreet-explainer",
+  "style": "Clean 2D cel-shaded slate-amber vault payoff lab & broadcast telemetry explainer animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_architect_sheet.jpg",
+    "../../character_sheets/doomsday_rogue_sheet.jpg",
+    "../../character_sheets/doomsday_guardian_sheet.jpg"
+  ],
+  "voice_samples": {
+    "architect": "assets/voices/stories/aba_male.wav",
+    "rogue": "assets/voices/stories/tena_male.wav",
+    "guardian": "assets/voices/stories/pu_nouy_male.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: Calm 3-Step Debt Triage",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "ជាប់បំណុលច្រើនផ្លូវ រហូតមិនដឹងត្រូវសងមួយណាមុនមែនទេ? ឈប់ភ័យសិន! ធ្វើតាមបីជំហាននេះយប់នេះ។"
+        },
+        {
+          "id": "a1_list", "file": "scene_a1_list.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "guardian", "vo_lead_in": 0.2,
+          "vo_text": "ជំហានទីមួយ៖ កុំគេចវេស! កត់ត្រាបំណុលទាំងអស់ ចំនួនទឹកប្រាក់ អត្រាការប្រាក់ និងថ្ងៃដល់កំណត់នៅលើក្រដាសមួយសន្លឹក។"
+        },
+        {
+          "id": "a2_minimums", "file": "scene_a2_minimums.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "rogue", "vo_lead_in": 0.2,
+          "vo_text": "ជំហានទីពីរ៖ ការពារជម្រក និងចំណាយស្នូលជាមុន រួចបង់ប្រាក់អប្បបរមាឱ្យទាន់ពេលលើគ្រប់បំណុលទាំងអស់។"
+        },
+        {
+          "id": "a3_target", "file": "scene_a3_target.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ជំហានទីបី៖ រើសបំណុលតែមួយគត់ជាគោលដៅវាយប្រហារ ដើម្បីប្រមូលលុយលើសទាំងអស់បាញ់ផ្តាច់វាម្តងមួយៗ។"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "guardian", "vo_lead_in": 0.15,
+          "vo_text": "ពេលអ្នកឃើញតួលេខច្បាស់ បំណុលលែងគួរឱ្យខ្លាចទៀតហើយ! ជួបគ្នាក្នុងផែនការពេញនៅថ្ងៃអាទិត្យណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: Minimum-Payment & Debt-Loop Trap",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "rogue", "vo_lead_in": 0.15,
+          "vo_text": "អន្ទាក់ស្ងៀមស្ងាត់ដែលធ្វើឱ្យមនុស្សជាប់បំណុលរាប់ឆ្នាំ គឺការសងតែប្រាក់អប្បបរមា! មើលល្បិចនេះឱ្យច្បាស់។"
+        },
+        {
+          "id": "b1_min_trap", "file": "scene_b1_min_trap.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ពេលអ្នកបង់តែប្រាក់អប្បបរមា ភាគច្រើននៃលុយនោះរត់ចូលហោប៉ៅការប្រាក់ ចំណែកប្រាក់ដើមស្ទើរតែមិនថយឡើយ។"
+        },
+        {
+          "id": "b2_rollover", "file": "scene_b2_rollover.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "guardian", "vo_lead_in": 0.2,
+          "vo_text": "អន្ទាក់ទីពីរ គឺខ្ចីបំណុលថ្មីមកបិទបំណុលចាស់! វាមិនបានដោះស្រាយបញ្ហាទេ តែបន្ថែមអត្រាការប្រាក់កាន់តែធ្ងន់។"
+        },
+        {
+          "id": "b3_snowball_bad", "file": "scene_b3_snowball_bad.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "rogue", "vo_lead_in": 0.2,
+          "vo_text": "បើទុកឱ្យការប្រាក់ឡើងបន្តរាល់ខែ ពីបំណុលតូចមួយ នឹងរីកធំក្លាយជាបន្ទុកស៊ីអនាគតរបស់អ្នកទាំងស្រុង។"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "ឈប់ខ្ចីថ្មីបិទចាស់នៅថ្ងៃនេះ ហើយបន្ថែមប្រាក់សងលើសបន្តិចរាល់ខែ! ជួបគ្នាក្នុងវីដេអូពេញថ្ងៃអាទិត្យ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System & Math: Snowball vs. Avalanche",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "មានលុយលើសសម្រាប់សងបំណុល តើគួរប្រើវិធីបាល់ព្រិល ឬវិធីបាក់ផ្ទាំងទឹកកក? មកប្រៀបធៀបគ្នា!"
+        },
+        {
+          "id": "c1_snowball", "file": "scene_c1_snowball.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "guardian", "vo_lead_in": 0.2,
+          "vo_text": "វិធីទីមួយ គឺបាល់ព្រិល៖ សងបំណុលតូចបំផុតមុនគេ! បិទបានមួយដង អ្នកមានកម្លាំងចិត្ត និងជំនឿចិត្តកើនឡើងភ្លាម។"
+        },
+        {
+          "id": "c2_avalanche", "file": "scene_c2_avalanche.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "វិធីទីពីរ គឺបាក់ផ្ទាំងទឹកកក៖ សងបំណុលដែលមានការប្រាក់ខ្ពស់បំផុតមុន! វិធីនេះចំណេញលុយការប្រាក់ច្រើនបំផុត។"
+        },
+        {
+          "id": "c3_compare", "file": "scene_c3_compare.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "rogue", "vo_lead_in": 0.2,
+          "vo_text": "សង្ខេបងាយៗ៖ បើអ្នកត្រូវការឈ្នះចិត្តរហ័ស រើសបាល់ព្រិល។ បើអ្នកចង់ចំណេញគ្រប់ដុល្លារ រើសបាក់ផ្ទាំងទឹកកក។"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "វិធីដែលល្អបំផុត គឺវិធីដែលអ្នកអាចធ្វើជាប់រហូតដល់បំណុលស្មើសូន្យ! ចុចរក្សាទុកវីដេអូនេះផង!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "4-Step Payoff Checklist & Topic #37 Tease",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "guardian", "vo_lead_in": 0.15,
+          "vo_text": "រក្សាទុកជំហានបិទបំណុលទាំងបួននេះទុក ដើម្បីឱ្យអ្នកត្រឡប់មកគេងលក់ស្រួលវិញ!"
+        },
+        {
+          "id": "d1_step12", "file": "scene_d1_step12.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "rogue", "vo_lead_in": 0.2,
+          "vo_text": "ទីមួយ បញ្ឈប់ការបង្កើតបំណុលថ្មីភ្លាមៗ។ ទីពីរ កត់តារាងបំណុល និងអត្រាការប្រាក់ទាំងអស់ឱ្យច្បាស់។"
+        },
+        {
+          "id": "d2_step34", "file": "scene_d2_step34.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ទីបី ដាក់ការបង់ប្រាក់លើសដោយស្វ័យប្រវត្តិលើគោលដៅតែមួយ។ ទីបួន អបអរសាទររាល់ពេលបិទដាច់បានមួយ។"
+        },
+        {
+          "id": "d3_peace", "file": "scene_d3_peace.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "guardian", "vo_lead_in": 0.2,
+          "vo_text": "សេរីភាពពិតប្រាកដ មិនមែនទាន់មានលុយរាប់លានទេ — តែជាថ្ងៃដែលប្រាក់ខែអ្នក ជារបស់អ្នកទាំងស្រុង!"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "rogue", "vo_lead_in": 0.15,
+          "vo_text": "ចុចចែករំលែកឱ្យមិត្តភក្តិផង! ហើយសប្តាហ៍ក្រោយ៖ កុំឱ្យកំហឹងដប់វិនាទី បំផ្លាញអនាគតដប់ឆ្នាំ!"
+        }
+      ]
+    }
+  ]
+}

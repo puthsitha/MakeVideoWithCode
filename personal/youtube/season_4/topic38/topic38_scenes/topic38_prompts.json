@@ -1,0 +1,153 @@
+{
+  "topic_num": 38,
+  "season": 4,
+  "title": "ពេលជីវិតដួល ងើបឡើងវិញយ៉ាងម៉េចឲ្យរឹងមាំជាងមុន? (Rising After Failure, Loss, or Breakup — 4 Standalone Micro-Reels)",
+  "category": "Comeback Power (Season 4)",
+  "skill": "stickman-hand-inked-true-story-video-maker",
+  "style": "Dusk-to-dawn gold horizon emotional 2D cel-shaded explainer",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_winter_sheet.jpg",
+    "../../character_sheets/doomsday_captain_sheet.jpg",
+    "../../character_sheets/doomsday_thunder_sheet.jpg"
+  ],
+  "voice_samples": {
+    "winter": "assets/voices/stories/aba_male.wav",
+    "captain": "assets/voices/stories/chavchet_male.wav",
+    "thunder": "assets/voices/stories/4T5_Male.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: Falling Doesn't Mean Losing",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "អ្នកមិនចាញ់ទេពេលជីវិតដួល — អ្នកចាញ់តែពេលដែលអ្នកឈប់ងើបឡើងវិញប៉ុណ្ណោះ!"
+        },
+        {
+          "id": "a1_fall", "file": "scene_a1_fall.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "winter", "vo_lead_in": 0.2,
+          "vo_text": "បរាជ័យ ការបាត់បង់ ឬការបែកបាក់ មិនមែនជាទីបញ្ចប់ទេ តែវាជាព្យុះងងឹតមុនពេលព្រឹកមកដល់។"
+        },
+        {
+          "id": "a2_breathe", "file": "scene_a2_breathe.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "មនុស្សរឹងមាំមិនមែនជាមនុស្សដែលមិនដែលយំទេ តែជាមនុស្សដែលអនុញ្ញាតឱ្យខ្លួនឯងសម្រាកបន្តិច រួចដកដង្ហើមឡើងវិញ។"
+        },
+        {
+          "id": "a3_rise", "file": "scene_a3_rise.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "ទោះថ្ងៃនេះអ្នកងើបបានតែមួយជំហានតូច នោះក៏ជាជ័យជម្នះធំជាងការដេកអស់សង្ឃឹមនៅកន្លែងដដែលដែរ!"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "ជូតទឹកភ្នែក រួចក្រោកឈរឡើងម្តងទៀត! ចុចរក្សាទុកវីដេអូនេះ ហើយទស្សនាផែនការពេញនៅថ្ងៃអាទិត្យណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: Looking Backward & Comparing Timelines",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "winter", "vo_lead_in": 0.15,
+          "vo_text": "ហេតុអ្វីអ្នកខំប្រឹងងើបឡើងវិញដែរ តែអារម្មណ៍នៅតែជាប់គាំងដដែល?"
+        },
+        {
+          "id": "b1_trap1", "file": "scene_b1_trap1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "winter", "vo_lead_in": 0.2,
+          "vo_text": "អន្ទាក់ទីមួយ៖ ងាកក្រោយស្តាយអតីតកាល ហើយសួរខ្លួនឯងម្តងហើយម្តងទៀតថា ហេតុអ្វីបានជារឿងនេះកើតឡើង?"
+        },
+        {
+          "id": "b2_trap2", "file": "scene_b2_trap2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "អន្ទាក់ទីពីរ៖ ប្រៀបធៀបជីវិតខ្លួនឯងជាមួយអ្នកដទៃ ភ្លេចថាគ្រប់គ្នាមានពេលវេលារីកចម្រើនខុសៗគ្នា។"
+        },
+        {
+          "id": "b3_cost", "file": "scene_b3_cost.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "ពេលភ្នែកអ្នកជាប់នឹងកញ្ចក់មើលក្រោយ ជើងរបស់អ្នកនឹងដើរទៅមុខមិនរួចឡើយ — វាបង្កកការសាងជីវិតថ្មីរបស់អ្នក!"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "winter", "vo_lead_in": 0.15,
+          "vo_text": "បិទកញ្ចក់អតីតកាលយប់នេះ ហើយមើលតែផ្លូវខាងមុខ! ជួបគ្នាក្នុងវីដេអូពេញថ្ងៃអាទិត្យ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System & Shift: The 3-Step Rebuild Ladder",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "កុំទាយទាំងភ័យពេលជីវិតបាក់បែក! ប្រើជណ្តើរសាងឡើងវិញបីដំណាក់កាលនេះជំនួស។"
+        },
+        {
+          "id": "c1_accept", "file": "scene_c1_accept.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "winter", "vo_lead_in": 0.2,
+          "vo_text": "ដំណាក់កាលទីមួយ៖ ទទួលយកការពិតទាំងស្ងប់ចិត្ត។ ឈប់ប្រកែកជាមួយអ្វីដែលបានកើតឡើងហើយ ដើម្បីកាត់បន្ថយការឈឺចាប់។"
+        },
+        {
+          "id": "c2_lesson", "file": "scene_c2_lesson.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "ដំណាក់កាលទីពីរ៖ ទាញយកមេរៀនតែមួយគត់ពីបរាជ័យនោះ។ កុំដកហូតទំនុកចិត្ត — ដកហូតតែចំណេះដឹង។"
+        },
+        {
+          "id": "c3_step", "file": "scene_c3_step.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "ដំណាក់កាលទីបី៖ ធ្វើជំហានតូចថ្មីតែមួយថ្ងៃនេះ ទោះជាតូចប៉ុណ្ណាក៏ដោយ ដើម្បីឱ្យខួរក្បាលមានកម្លាំងបន្តដំណើរ!"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "ទទួលយក រៀនមេរៀន ហើយឈានជំហានថ្មី! ចុចរក្សាទុកជណ្តើរនេះទុកប្រើពេលចាំបាច់!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "Checklist & Tease: 3 Quiet Signs of Recovery & Topic #39 Tease",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "thunder", "vo_lead_in": 0.15,
+          "vo_text": "រក្សាទុកសញ្ញាស្ងាត់បីយ៉ាងនេះ ដែលបញ្ជាក់ថាអ្នកកំពុងងើបឡើងវិញហើយ ទោះមិនទាន់ឃើញលទ្ធផលធំ!"
+        },
+        {
+          "id": "d1_sign1", "file": "scene_d1_sign1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "winter", "vo_lead_in": 0.2,
+          "vo_text": "សញ្ញាទីមួយ៖ អ្នកលែងចង់បកស្រាយ ឬខឹងឆេវឆាវដូចមុន — អ្នករើសយកភាពស្ងប់ស្ងាត់ជំនួស។"
+        },
+        {
+          "id": "d2_sign2", "file": "scene_d2_sign2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "សញ្ញាទីពីរ៖ អ្នកចាប់ផ្តើមមើលថែរាងកាយ គេងឱ្យគ្រប់គ្រាន់ និងត្រឡប់មករក្សាទម្លាប់តូចៗប្រចាំថ្ងៃ។"
+        },
+        {
+          "id": "d3_sign3", "file": "scene_d3_sign3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "សញ្ញាទីបី៖ អ្នកហ៊ានសុបិន និងរៀបចំផែនការថ្មីម្តងទៀត — នោះហើយជាភ្លើងសង្ឃឹមដែលត្រឡប់មកវិញ!"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "ចុចចែករំលែកឱ្យមិត្តភក្តិដែលកំពុងឆ្លងកាត់ថ្ងៃលំបាកផង! ហើយសប្តាហ៍ក្រោយ៖ ជំនាញការពារអនាគត និងចំណូលទីពីរក្នុងយុគបញ្ញាសិប្បនិម្មិត!"
+        }
+      ]
+    }
+  ]
+}

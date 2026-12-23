@@ -1,0 +1,153 @@
+{
+  "topic_num": 39,
+  "season": 4,
+  "title": "ជំនាញការពារអនាគតក្នុងយុគ AI — កុំពឹងតែប្រាក់ខែ ១ ប្រភព! (Building Unstoppable Career & Income Weapons in 2027)",
+  "category": "Career & Income (Season 4)",
+  "skill": "zack-d-films-like-3d-video-prompt-engine",
+  "style": "Clean 2D cel-shaded futuristic cobalt-emerald cutaway foundry explainer animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_architect_sheet.jpg",
+    "../../character_sheets/doomsday_visor_sheet.jpg",
+    "../../character_sheets/doomsday_panther_sheet.jpg"
+  ],
+  "voice_samples": {
+    "architect": "assets/voices/stories/aba_male.wav",
+    "visor": "assets/voices/stories/4T5_Male.wav",
+    "panther": "assets/voices/stories/khunneary_female.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: Which Jobs AI Won't Replace in 5 Years",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "ក្នុងប្រាំឆ្នាំខាងមុខ តើការងារប្រភេទណា ដែលអេអាយមិនងាយជំនួសអ្នកបាន?"
+        },
+        {
+          "id": "a1_edge1", "file": "scene_a1_edge1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "visor", "vo_lead_in": 0.2,
+          "vo_text": "ចំណុចទីមួយ គឺការវិនិច្ឆ័យ៖ អេអាយផ្តល់ចម្លើយលឿន តែមនុស្សជាអ្នកសម្រេចចិត្ត និងទទួលខុសត្រូវលើលទ្ធផល។"
+        },
+        {
+          "id": "a2_edge2", "file": "scene_a2_edge2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "panther", "vo_lead_in": 0.2,
+          "vo_text": "ចំណុចទីពីរ គឺទំនុកចិត្ត៖ អតិថិជនមិនចង់ចំណាយលុយឱ្យម៉ាស៊ីនទេ គេជឿជាក់លើមនុស្សដែលយល់ចិត្ត និងមានទំនួលខុសត្រូវ។"
+        },
+        {
+          "id": "a3_edge3", "file": "scene_a3_edge3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ចំណុចទីបី គឺការអនុវត្តពិតប្រាកដ៖ អ្នកដែលយកគំនិតទៅបញ្ចប់ជាស្នាដៃជាក់ស្តែង តែងតែឈ្នះអ្នកដែលគ្រាន់តែនិយាយ។"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "visor", "vo_lead_in": 0.15,
+          "vo_text": "កុំភ័យខ្លាចអេអាយ តែត្រូវបង្កើនជំនាញមនុស្សទាំងបីនេះ! ហើយទស្សនាផែនការពេញនៅថ្ងៃអាទិត្យណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: Learning 10 Skills Superficially vs Mastering 1",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "visor", "vo_lead_in": 0.15,
+          "vo_text": "កំហុសធំបំផុតក្នុងយុគអេអាយ គឺរៀនជំនាញដប់មុខ តែមិនចេះច្បាស់សូម្បីតែមួយមុខ!"
+        },
+        {
+          "id": "b1_trap1", "file": "scene_b1_trap1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "panther", "vo_lead_in": 0.2,
+          "vo_text": "មនុស្សជាច្រើនចូលចិត្តរក្សាទុកវីដេអូបង្រៀនរាប់សិបឃ្លីប តែមិនដែលអនុវត្តចេញជាស្នាដៃពិតម្តងណាឡើយ។"
+        },
+        {
+          "id": "b2_trap2", "file": "scene_b2_trap2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ការដឹងតែសំបកក្រៅ ធ្វើឱ្យអ្នកចំណាយពេលច្រើនតែគ្មានតម្លៃទីផ្សារ ព្រោះគ្មានក្រុមហ៊ុនណាទិញចំណេះដឹងពាក់កណ្តាលកណ្តាលទេ។"
+        },
+        {
+          "id": "b3_trap3", "file": "scene_b3_trap3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "visor", "vo_lead_in": 0.2,
+          "vo_text": "ផ្ទុយទៅវិញ អ្នកដែលជ្រើសរើសជំនាញស្នូលតែមួយ រួចអនុវត្តបង្កើតលទ្ធផលជាប់ៗគ្នា នឹងត្រូវគេស្វែងរកមុនគេ។"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "panther", "vo_lead_in": 0.15,
+          "vo_text": "ឈប់ប្រមូលមេរៀនទុកចោល! ជ្រើសជំនាញតែមួយក្នុងសប្តាហ៍នេះ រួចបញ្ចប់ស្នាដៃដំបូងរបស់អ្នកឱ្យបាន!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System & Math: The Skill Stack Formula",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "ចង់បង្កើនតម្លៃម៉ោងធ្វើការពីរទៅបីដង? កុំខំប្រឹងតែឯង ប្រើរូបមន្តបូកជំនាញបីជាន់នេះ!"
+        },
+        {
+          "id": "c1_layer1", "file": "scene_c1_layer1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "panther", "vo_lead_in": 0.2,
+          "vo_text": "ជាន់ទីមួយ គឺជំនាញស្នូល៖ ធ្វើឱ្យច្បាស់ជំនាញមួយដែលដោះស្រាយបញ្ហាពិត ដូចជាការលក់ ការរចនា ឬការគ្រប់គ្រង។"
+        },
+        {
+          "id": "c2_layer2", "file": "scene_c2_layer2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ជាន់ទីពីរ គឺបូកបញ្ចូលអេអាយ៖ ប្រើវាជួយកាត់បន្ថយពេលវេលាការងារដដែលៗ ឱ្យអ្នកធ្វើបានលឿន និងច្រើនជាងមុនទ្វេដង។"
+        },
+        {
+          "id": "c3_layer3", "file": "scene_c3_layer3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "visor", "vo_lead_in": 0.2,
+          "vo_text": "ជាន់ទីបី គឺការទំនាក់ទំនង៖ ចេះពន្យល់ ចរចា និងបង្ហាញតម្លៃស្នាដៃឱ្យអ្នកដទៃយល់ភ្លាមៗ និងទុកចិត្ត។"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "ជំនាញស្នូល បូកអេអាយ បូកការទំនាក់ទំនង ស្មើនឹងអាវុធចំណូលដែលពិបាកជំនួស! ចុចរក្សាទុកវីដេអូនេះផង!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "1-Hour-a-Day Evening Plan & Topic #40 Finale Tease",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "panther", "vo_lead_in": 0.15,
+          "vo_text": "រក្សាទុកផែនការមួយម៉ោងពេលល្ងាចនេះ ដើម្បីចាប់ផ្តើមសាងចំណូលទីពីរដោយមិនប៉ះពាល់ការងារពេញម៉ោង!"
+        },
+        {
+          "id": "d1_step1", "file": "scene_d1_step1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ម្ភៃនាទីដំបូង៖ សិក្សាជំនាញស្នូលតែមួយមុខ ផ្តោតលើអ្វីដែលអ្នកអាចយកទៅប្រើដោះស្រាយបញ្ហាបានភ្លាមៗ។"
+        },
+        {
+          "id": "d2_step2", "file": "scene_d2_step2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "visor", "vo_lead_in": 0.2,
+          "vo_text": "ម្ភៃនាទីទីពីរ៖ ប្រើអេអាយជួយអនុវត្តបង្កើតស្នាដៃគំរូពិតប្រាកដ កុំគ្រាន់តែមើលមេរៀនរហូតងងុយគេង។"
+        },
+        {
+          "id": "d3_step3", "file": "scene_d3_step3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "panther", "vo_lead_in": 0.2,
+          "vo_text": "ម្ភៃនាទីចុងក្រោយ៖ ចែករំលែកស្នាដៃរបស់អ្នកជាសាធារណៈ ដើម្បីទាក់ទាញឱកាស និងអតិថិជនដំបូង។"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "ចុចចែករំលែកឱ្យមិត្តភក្តិផង! ហើយសប្តាហ៍ក្រោយជាភាគបញ្ចប់រដូវកាលទីបួន៖ ក្លាយជាខែលរឹងមាំដែលគ្រួសារពឹងផ្អែកបាន!"
+        }
+      ]
+    }
+  ]
+}

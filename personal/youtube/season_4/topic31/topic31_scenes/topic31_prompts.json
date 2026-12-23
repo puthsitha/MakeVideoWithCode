@@ -1,0 +1,155 @@
+{
+  "topic_num": 31,
+  "season": 4,
+  "title": "ផែនការការពារខ្លួនមុនវិបត្តិ (Your Personal 'Doomsday Plan' — 4 Standalone Micro-Reels)",
+  "category": "Crisis-Proof Money (Season 4 Premiere)",
+  "skill": "vox-style-crime-video-engine",
+  "style": "Clean 2D cel-shaded obsidian-emerald tactical war-room explainer animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_doom_sheet.jpg",
+    "../../character_sheets/doomsday_architect_sheet.jpg",
+    "../../character_sheets/doomsday_heroine_sheet.jpg",
+    "../../character_sheets/doomsday_captain_sheet.jpg"
+  ],
+  "voice_samples": {
+    "doom": "assets/voices/stories/king_male.wav",
+    "architect": "assets/voices/stories/aba_male.wav",
+    "heroine": "assets/voices/stories/khunneary_female.wav",
+    "captain": "assets/voices/stories/chavchet_male.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: Survival Clock Check",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "បើថ្ងៃស្អែកក្រុមហ៊ុនកាត់បុគ្គលិក តើលុយសន្សំរបស់អ្នក ទប់ទល់បានប៉ុន្មានខែ?"
+        },
+        {
+          "id": "a1_tier1", "file": "scene_a1_tier1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "បើក្រោមមួយខែ អ្នកកំពុងស្ថិតក្នុងតំបន់គ្រោះថ្នាក់ ព្រោះតែបាត់ប្រាក់ខែមួយដង ក៏រង្គោះរង្គើអស់ហើយ។"
+        },
+        {
+          "id": "a2_tier2", "file": "scene_a2_tier2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "បើមានបីខែ អ្នកមានពេលដកដង្ហើម ស្វែងរកការងារថ្មី ដោយមិនបាច់តក់ស្លុត ឬខ្ចីលុយគេទាំងបង្ខំ។"
+        },
+        {
+          "id": "a3_tier3", "file": "scene_a3_tier3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "បើមានប្រាំមួយខែឡើងទៅ នោះជាខែលដែកពិតប្រាកដ ដែលឱ្យអ្នកជ្រើសរើសផ្លូវបន្ទាប់ដោយចិត្តស្ងប់។"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "កុំចាំព្យុះមកដល់ទើបរៀបចំ! គណនាលេខរបស់អ្នកយប់នេះ ហើយទស្សនាផែនការពេញនៅថ្ងៃអាទិត្យណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: 3 Mistakes in a Slow Economy",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ពេលសេដ្ឋកិច្ចយឺត មនុស្សភាគច្រើនបង្កើតគ្រោះថ្នាក់ឱ្យខ្លួនឯង ដោយកំហុសបីយ៉ាងនេះ!"
+        },
+        {
+          "id": "b1_mistake1", "file": "scene_b1_mistake1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "កំហុសទីមួយ៖ ចាយលុយតាមអារម្មណ៍ពេលតានតឹង ទិញរបស់មិនចាំបាច់ ដើម្បីលួងចិត្តខ្លួនឯង។"
+        },
+        {
+          "id": "b2_mistake2", "file": "scene_b2_mistake2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "កំហុសទីពីរ៖ ទុកបំណុលការប្រាក់ខ្ពស់ចោល ឱ្យវាស៊ីលំហូរសាច់ប្រាក់របស់អ្នករាល់ខែ។"
+        },
+        {
+          "id": "b3_mistake3", "file": "scene_b3_mistake3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "កំហុសទីបី៖ ពឹងផ្អែកតែប្រាក់ខែប្រភពមួយ ដោយគ្មានជំនាញបម្រុង ឬផ្លូវចំណូលទីពីរឡើយ។"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "បញ្ឈប់កំហុសតែមួយក្នុងសប្តាហ៍នេះ អ្នកនឹងឈានមុខគេឆ្ងាយ! ជួបគ្នាក្នុងវីដេអូពេញថ្ងៃអាទិត្យ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System & Math: Shelter • Core • Reserve",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "architect", "vo_lead_in": 0.15,
+          "vo_text": "ពេលមានអាសន្ន កុំទាយទាំងភ័យ! ប្រើប្រព័ន្ធបែងចែកលុយបីកញ្ចប់នេះជំនួស។"
+        },
+        {
+          "id": "c1_shelter", "file": "scene_c1_shelter.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "កញ្ចប់ទីមួយ គឺជម្រក និងអាហារ៖ ថ្លៃផ្ទះ ទឹកភ្លើង និងអាហារមូលដ្ឋាន ត្រូវការពារមុនគេបំផុត។"
+        },
+        {
+          "id": "c2_core", "file": "scene_c2_core.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "កញ្ចប់ទីពីរ គឺចំណាយស្នូល៖ ថ្លៃធ្វើដំណើរ និងការបង់បំណុលអប្បបរមា ដើម្បីកុំឱ្យខូចប្រវត្តិឥណទាន។"
+        },
+        {
+          "id": "c3_reserve", "file": "scene_c3_reserve.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "កញ្ចប់ទីបី គឺផ្អាករបស់ហ៊ឺហាភ្លាមៗ ដើម្បីឱ្យលុយមួយរយដុល្លាររបស់អ្នក ប្រើបានយូរជាងមុនពីរដង!"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "រៀបប្រព័ន្ធនេះទុកតែម្តង អ្នកនឹងការពារភាពស្ងប់ចិត្តបានគ្រប់វិបត្តិ! ចុចរក្សាទុកវីដេអូនេះផង!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "Action Checklist & Topic #32 Tease",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "រក្សាទុកតារាងការពារខ្លួនបួនចំណុចនេះ មុនពេលអ្នកអូសរំលងវីដេអូ!"
+        },
+        {
+          "id": "d1_step12", "file": "scene_d1_step12.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "architect", "vo_lead_in": 0.2,
+          "vo_text": "ទីមួយ ដឹងពីចំណាយអប្បបរមាប្រចាំខែរបស់អ្នក។ ទីពីរ កាត់បន្ថយការចាយលុយលើសភ្លាមៗមួយមុខ។"
+        },
+        {
+          "id": "d2_step34", "file": "scene_d2_step34.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "heroine", "vo_lead_in": 0.2,
+          "vo_text": "ទីបី ដាក់ប្រាក់សន្សំបម្រុងដោយស្វ័យប្រវត្តិ។ ទីបួន រៀបចំប្រវត្តិរូប និងស្នាដៃការងារឱ្យទាន់សម័យ។"
+        },
+        {
+          "id": "d3_calm", "file": "scene_d3_calm.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "មនុស្សដែលត្រៀមខ្លួនរួច មិនរស់ក្នុងការភ័យខ្លាចទេ — គេដើរឆ្លងព្យុះដោយភាពស្ងប់ស្ងាត់។"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ចុចចែករំលែកឱ្យមិត្តភក្តិផង! ហើយសប្តាហ៍ក្រោយ៖ គ្មាននរណាមកជួយសង្គ្រោះអ្នកទេ ក្រៅពីខ្លួនអ្នកផ្ទាល់!"
+        }
+      ]
+    }
+  ]
+}

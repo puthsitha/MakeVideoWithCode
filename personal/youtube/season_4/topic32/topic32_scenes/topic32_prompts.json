@@ -1,0 +1,153 @@
+{
+  "topic_num": 32,
+  "season": 4,
+  "title": "គ្មាននរណាមកជួយសង្គ្រោះអ្នកទេ — ក្រៅពីខ្លួនអ្នកផ្ទាល់! (Radical Ownership vs. Victim Mindset — 4 Standalone Micro-Reels)",
+  "category": "Crisis-Proof Mindset (Season 4)",
+  "skill": "modern-stickman-documentary-engine",
+  "style": "Stark obsidian-slate & amber spotlight dramatic 2D cel-shaded explainer animation",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "reel_duration_sec": 38,
+  "character_references": [
+    "../../character_sheets/doomsday_doom_sheet.jpg",
+    "../../character_sheets/doomsday_captain_sheet.jpg",
+    "../../character_sheets/doomsday_thunder_sheet.jpg"
+  ],
+  "voice_samples": {
+    "doom": "assets/voices/stories/king_male.wav",
+    "captain": "assets/voices/stories/chavchet_male.wav",
+    "thunder": "assets/voices/stories/4T5_Male.wav"
+  },
+  "negative_prompt": "STRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere.",
+  "reels": [
+    {
+      "reel_id": "reel_a",
+      "title": "Wake-Up Hook: Nobody Is Coming to Save Your 20s",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "a0_hook", "file": "scene_a0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "បើអ្នកនៅតែរង់ចាំមេ គ្រួសារ ឬសំណាងមកជួយសង្គ្រោះវ័យម្ភៃរបស់អ្នក អ្នកនឹងត្រូវរង់ចាំជារៀងរហូត!"
+        },
+        {
+          "id": "a1_boss", "file": "scene_a1_boss.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "មេរបស់អ្នកគិតតែពីប្រាក់ចំណេញក្រុមហ៊ុន មិនមែនអង្គុយគិតពីអនាគត ឬក្តីស្រមៃរបស់អ្នកឡើយ។"
+        },
+        {
+          "id": "a2_family", "file": "scene_a2_family.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "គ្រួសារអាចស្រឡាញ់ និងផ្តល់កម្លាំងចិត្ត តែគ្មាននរណាអាចហ្វឹកហាត់ជំនាញ ឬដើរជំនួសជើងរបស់អ្នកបានទេ។"
+        },
+        {
+          "id": "a3_luck", "file": "scene_a3_luck.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "សំណាងមិនមែនជាផែនការជីវិតទេ — វាចូលចិត្តរត់ទៅរកតែមនុស្សដែលខិតខំត្រៀមខ្លួនជាស្រេចប៉ុណ្ណោះ។"
+        },
+        {
+          "id": "a4_outro", "file": "scene_a4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "កាត់ផ្តាច់ការរង់ចាំចាប់ពីយប់នេះ ហើយកាន់ចង្កូតជីវិតដោយខ្លួនឯង! ទស្សនាវីដេអូពេញនៅថ្ងៃអាទិត្យណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_b",
+      "title": "Hidden Trap: 3 Excuses Stealing Youth's Future",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "b0_hook", "file": "scene_b0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "មានលេសបីយ៉ាង ដែលកំពុងលួចអនាគតយុវជនស្ទើរតែរាល់ថ្ងៃ ដោយពួកគេមិនដឹងខ្លួន!"
+        },
+        {
+          "id": "b1_excuse1", "file": "scene_b1_excuse1.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "លេសទីមួយ៖ «ខ្ញុំគ្មានពេលទេ» — តែពេលពិនិត្យទូរសព្ទ មើលវីដេអូអូសលេងអស់បីបួនម៉ោងក្នុងមួយថ្ងៃ។"
+        },
+        {
+          "id": "b2_excuse2", "file": "scene_b2_excuse2.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "លេសទីពីរ៖ «ទីផ្សារមិនល្អទេ» — តែក្នុងវិបត្តិដូចគ្នា នៅតែមានអ្នកអភិវឌ្ឍជំនាញ និងរកចំណូលបាន។"
+        },
+        {
+          "id": "b3_excuse3", "file": "scene_b3_excuse3.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "លេសទីបី៖ «ខ្ញុំគ្មានអ្នកជួយគាំទ្រ» — ការពឹងតែលើកម្លាំងអ្នកដទៃ គឺប្រគល់អំណាចជីវិតទៅឱ្យគេ។"
+        },
+        {
+          "id": "b4_outro", "file": "scene_b4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "បោះចោលលេសតែមួយក្នុងសប្តាហ៍នេះ ជីវិតអ្នកនឹងផ្លាស់ប្តូរ! ជួបគ្នាក្នុងវីដេអូពេញថ្ងៃអាទិត្យ!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_c",
+      "title": "System & Shift: The Circle of Control",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "c0_hook", "file": "scene_c0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "ហេតុអ្វីអ្នកហត់ខ្លាំង តែជីវិតនៅទ្រឹង? ព្រោះអ្នកចំណាយថាមពលខុសកន្លែង!"
+        },
+        {
+          "id": "c1_outside", "file": "scene_c1_outside.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "មនុស្សភាគច្រើនខ្ជះខ្ជាយថាមពលប៉ែតសិបភាគរយ ទៅលើរឿងដែលគ្រប់គ្រងមិនបាន ដូចជាសេដ្ឋកិច្ច និងពាក្យសម្តីអ្នកដទៃ។"
+        },
+        {
+          "id": "c2_inside", "file": "scene_c2_inside.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "ចំណែករឿងក្នុងរង្វង់គ្រប់គ្រងរបស់អ្នក គឺទម្លាប់ប្រចាំថ្ងៃ ការរៀនជំនាញថ្មី និងប្រតិកម្មចិត្តរបស់អ្នកផ្ទាល់។"
+        },
+        {
+          "id": "c3_focus", "file": "scene_c3_focus.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "doom", "vo_lead_in": 0.2,
+          "vo_text": "បង្វែរថាមពលមួយរយភាគរយមកដាក់លើសកម្មភាពប្រចាំថ្ងៃ អ្នកនឹងឈប់ត្អូញត្អែរ ហើយចាប់ផ្តើមឃើញលទ្ធផលពិត។"
+        },
+        {
+          "id": "c4_outro", "file": "scene_c4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "គ្រប់គ្រងអ្វីដែលនៅក្នុងដៃអ្នក នោះអនាគតនឹងផ្លាស់ប្តូរ! ចុចរក្សាទុកវីដេអូនេះទុកមើលណា!"
+        }
+      ]
+    },
+    {
+      "reel_id": "reel_d",
+      "title": "Checklist & Tease: 7-Day No-Complaining Contract",
+      "duration_sec": 38,
+      "scenes": [
+        {
+          "id": "d0_hook", "file": "scene_d0_hook.jpg", "status": "pending", "start": 0, "end": 6,
+          "vo_voice": "captain", "vo_lead_in": 0.15,
+          "vo_text": "ហ៊ានទទួលយកកិច្ចសន្យាម្ចាស់ការលើខ្លួនឯង រយៈពេលប្រាំពីរថ្ងៃនេះទេ?"
+        },
+        {
+          "id": "d1_contract", "file": "scene_d1_contract.jpg", "status": "pending", "start": 6, "end": 14,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "ចាប់ពីថ្ងៃស្អែក ហាមត្អូញត្អែរ ហាមបន្ទោសមេ ហាមបន្ទោសសំណាង រយៈពេលប្រាំពីរថ្ងៃជាប់គ្នា!"
+        },
+        {
+          "id": "d2_replace", "file": "scene_d2_replace.jpg", "status": "pending", "start": 14, "end": 22,
+          "vo_voice": "captain", "vo_lead_in": 0.2,
+          "vo_text": "រាល់ពេលចង់ត្អូញត្អែរ ចូរប្តូរសំណួរទៅជា៖ តើខ្ញុំអាចធ្វើសកម្មភាពតូចអ្វីខ្លះនៅថ្ងៃនេះ?"
+        },
+        {
+          "id": "d3_power", "file": "scene_d3_power.jpg", "status": "pending", "start": 22, "end": 30,
+          "vo_voice": "thunder", "vo_lead_in": 0.2,
+          "vo_text": "ពេលអ្នកឈប់ដើរតួជាជនរងគ្រោះ អ្នកនឹងក្លាយជាមេបញ្ជាការពិតប្រាកដនៃជីវិតខ្លួនឯង។"
+        },
+        {
+          "id": "d4_outro", "file": "scene_d4_outro.jpg", "status": "pending", "start": 30, "end": 38,
+          "vo_voice": "doom", "vo_lead_in": 0.15,
+          "vo_text": "ចែករំលែកវីដេអូនេះដើម្បីសន្យា! សប្តាហ៍ក្រោយជួបគ្នាជាមួយ៖ ផែនការបិទទ្វារកែប្រែខ្លួនកៅសិបថ្ងៃ!"
+        }
+      ]
+    }
+  ]
+}
